@@ -1,0 +1,9 @@
+# Python dependencies used in the Google Colab SIBI & BISINDO training notebooks
+mediapipe
+opencv-python-headless
+scikit-learn
+pandas
+numpy
+matplotlib
+seaborn
+tqdm

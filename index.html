@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sistem Penerjemah Bahasa Isyarat Indonesia — Alfabet SIBI &amp; Gerakan BISINDO</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f172a'/%3E%3Ctext x='50%25' y='53%25' dominant-baseline='middle' text-anchor='middle' fill='%23ffffff' font-family='Inter,Arial,sans-serif' font-weight='700' font-size='28'%3ESL%3C/text%3E%3C/svg%3E" />
+    <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/hands@0.4.1675469240/hands.js"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="./assets/css/style.css" />
+</head>
+
+<body class="min-h-screen flex flex-col antialiased selection:bg-slate-900 selection:text-white">
+
+    <!-- Navigation bar -->
+    <header class="bg-white/95 backdrop-blur border-b border-slate-200 sticky top-0 z-30 w-full">
+        <div class="w-full px-4 sm:px-6 lg:px-10 h-16 flex items-center justify-between gap-4">
+            <div class="flex items-center gap-3">
+                <div
+                    class="w-9 h-9 rounded-lg bg-slate-900 text-white flex items-center justify-center font-bold text-xs tracking-wider shrink-0">
+                    SL
+                </div>
+                <div>
+                    <span class="font-bold text-sm sm:text-base text-slate-900 tracking-tight block leading-tight">
+                        Sistem Penerjemah Isyarat Indonesia
+                    </span>
+                    <span class="text-[11px] text-slate-500 hidden sm:block">
+                        Mode Alfabet SIBI (A–Z) &bull; Mode Gerak BISINDO (40 Kata, 2-Fase) &bull; Hybrid (Dalam Perbaikan)
+                    </span>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 sm:gap-5">
+                <button id="btnToggleManual" type="button"
+                    class="text-xs font-medium text-slate-600 hover:text-slate-900 px-2.5 py-1.5 rounded-lg hover:bg-slate-100 transition">
+                    Panduan Singkat
+                </button>
+                <a href="#panduan-isyarat"
+                    class="text-xs sm:text-sm font-medium text-slate-600 hover:text-slate-900 transition">
+                    Kamus SIBI &amp; BISINDO
+                </a>
+                <div class="h-4 w-px bg-slate-200 hidden sm:block"></div>
+                <button id="btnMirror" type="button"
+                    class="px-3 py-1.5 rounded-lg text-xs font-medium bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+                    Cermin: Aktif
+                </button>
+                <button id="btnToggleCamera" type="button"
+                    class="px-4 py-2 rounded-lg text-xs sm:text-sm font-semibold bg-slate-900 hover:bg-slate-800 text-white shadow-sm transition">
+                    Nyalakan Kamera
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Toast notification -->
+    <div id="statusNotice"
+        class="hidden fixed bottom-5 right-5 z-40 max-w-sm bg-slate-900 text-white px-4 py-3 rounded-xl shadow-lg text-xs sm:text-sm border border-slate-700">
+        <span id="statusNoticeText"></span>
+    </div>
+
+    <!-- Main workspace -->
+    <main class="flex-1 w-full px-4 sm:px-6 lg:px-10 py-5 space-y-5">
+
+        <!-- Quick usage guide -->
+        <section id="manualBanner" class="bg-white border border-slate-200/90 rounded-2xl p-4 sm:p-5 shadow-sm">
+            <div class="flex items-center justify-between gap-4 mb-3">
+                <div class="flex items-center gap-2">
+                    <span class="px-2 py-0.5 rounded-md bg-slate-900 text-white text-[11px] font-semibold">Cara
+                        Kerja</span>
+                    <h2 class="text-xs sm:text-sm font-bold text-slate-900">Panduan Singkat Alfabet SIBI, Gerak BISINDO 2-Fase, &amp; Pintasan Kamera</h2>
+                </div>
+                <button id="btnCloseManual" type="button"
+                    class="text-xs text-slate-400 hover:text-slate-700 font-medium">
+                    Tutup
+                </button>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+                    <div class="font-semibold text-slate-900">1. Fokus Alfabet SIBI (A–Z)</div>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Mendeteksi objek bentuk satu tangan yang mencakup 24 huruf statis A sampai Y dengan cara ditahan
+                        diam sekitar satu detik, serta huruf dinamis J dan Z dengan menggerakkan jari mengikuti arah
+                        panah panduan.
+                    </p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+                    <div class="font-semibold text-slate-900">2. Pelacakan Gerakan 2-Fase</div>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Selama tangan bergerak aktif, indikator berwarna biru akan merekam lintasan tanpa memotong
+                        gerakan. Setelah gerakan selesai dan tangan ditahan tenang sejenak di posisi akhir, indikator
+                        berubah hijau lalu mengeluarkan kata beserta spasi otomatis.
+                    </p>
+                </div>
+                <div class="p-3.5 rounded-xl bg-slate-50 border border-slate-200/70 space-y-1.5">
+                    <div class="font-semibold text-slate-900">3. Tiga Pintasan Kamera Atas</div>
+                    <p class="text-slate-600 leading-relaxed text-justify">
+                        Sentuhkan ujung jari selama 0,4 detik pada kotak Kiri (<strong>Spasi</strong>) untuk mengakhiri
+                        ejaan kata, kotak Tengah (<strong>Mode Alfabet SIBI / Mode Gerak BISINDO</strong>) untuk
+                        berpindah mode, atau kotak Kanan (<strong>Suara</strong>) untuk membacakan kalimat.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mode selector & vocabulary scope -->
+        <section class="bg-white border border-slate-200 rounded-2xl p-2.5 shadow-sm space-y-2.5">
+            <div class="flex flex-col lg:flex-row items-stretch lg:items-center justify-between gap-2">
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-1.5 flex-1">
+                    <button id="btnModeAlphabet" type="button"
+                        class="mode-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2">
+                        <span class="w-2 h-2 rounded-full"></span>
+                        <span>1. Fokus Alfabet (SIBI A–Z)</span>
+                    </button>
+                    <button id="btnModeMotion" type="button"
+                        class="mode-tab-btn px-4 py-2.5 rounded-xl text-xs sm:text-sm font-semibold transition flex items-center justify-center gap-2">
+                        <span class="w-2 h-2 rounded-full"></span>
+                        <span>2. Fokus Gerakan (Kata BISINDO)</span>
+                    </button>
+                    <div class="relative flex items-center gap-1.5 group">
+                        <button id="btnModeHybrid" type="button" aria-disabled="true"
+                            class="mode-tab-btn flex-1 px-3.5 py-2.5 rounded-xl text-xs sm:text-sm font-semibold bg-slate-100/80 text-slate-400 border border-dashed border-slate-300 cursor-not-allowed transition flex items-center justify-center gap-2">
+                            <span class="w-2 h-2 rounded-full bg-slate-300 hidden"></span>
+                            <svg class="w-3.5 h-3.5 text-slate-400 shrink-0" viewBox="0 0 20 20" fill="currentColor"
+                                aria-hidden="true">
+                                <path fill-rule="evenodd"
+                                    d="M10 1a4.5 4.5 0 00-4.5 4.5V9H5a2 2 0 00-2 2v6a2 2 0 002 2h10a2 2 0 002-2v-6a2 2 0 00-2-2h-.5V5.5A4.5 4.5 0 0010 1zm3 8V5.5a3 3 0 10-6 0V9h6z"
+                                    clip-rule="evenodd" />
+                            </svg>
+                            <span>3. Mode Campuran (Hybrid)</span>
+                        </button>
+                        <button id="btnHybridInfo" type="button" aria-label="Informasi Mode Campuran Hybrid"
+                            aria-expanded="false" aria-controls="hybridInfoPopover"
+                            title="Info status Mode Campuran (Hybrid)"
+                            class="w-7 h-7 rounded-full border border-slate-300 bg-white hover:bg-slate-900 hover:text-white hover:border-slate-900 text-slate-600 text-xs font-serif font-bold italic flex items-center justify-center shrink-0 transition shadow-xs cursor-pointer">
+                            i
+                        </button>
+
+                        <!-- Hybrid mode info popover -->
+                        <div id="hybridInfoPopover" role="tooltip"
+                            class="hidden group-hover:block absolute right-0 top-full mt-2 w-80 max-w-[calc(100vw-2rem)] z-40 bg-white border border-slate-200 rounded-xl shadow-lg p-3.5 text-left">
+                            <div class="flex items-start gap-2.5">
+                                <span
+                                    class="w-5 h-5 rounded-full bg-amber-100 text-amber-800 text-[11px] font-serif font-bold italic flex items-center justify-center shrink-0 mt-0.5">
+                                    i
+                                </span>
+                                <div class="space-y-1.5 text-xs leading-relaxed">
+                                    <p class="font-semibold text-slate-900">
+                                        Mode Campuran (Hybrid) — Dalam Tahap Perbaikan
+                                    </p>
+                                    <p class="text-slate-600">
+                                        Mode campuran untuk menggabungkan deteksi alfabet SIBI dan gerakan kata BISINDO
+                                        secara bersamaan saat ini sedang dalam tahap perbaikan dan penyempurnaan.
+                                    </p>
+                                    <p class="text-emerald-700 font-medium bg-emerald-50 border border-emerald-200/80 rounded-lg px-2.5 py-1.5">
+                                        Sementara itu, <strong>Mode 1 (Fokus Alfabet SIBI A–Z)</strong> dan
+                                        <strong>Mode 2 (Fokus Gerakan Kata BISINDO)</strong> sudah berjalan dengan baik
+                                        dan siap digunakan sepenuhnya.
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Vocabulary package filter -->
+                <div id="wordScopeControlWrap"
+                    class="px-2 py-1 flex items-center justify-between lg:justify-end gap-2 text-xs border-t lg:border-t-0 lg:border-l border-slate-100">
+                    <label for="selectWordScope" class="font-semibold text-slate-600 shrink-0">Cakupan Kata:</label>
+                    <select id="selectWordScope"
+                        class="px-3 py-1.5 rounded-lg border border-slate-300 text-xs font-medium text-slate-900 bg-slate-50 hover:bg-white cursor-pointer">
+                        <option value="PKG_1" selected>10 Kata Utama : Perkenalan dan Tanya</option>
+                        <option value="PKG_2">10 Kata Kedua : Kata Ganti dan Tanya</option>
+                        <option value="PKG_3">10 Kata Ketiga : Aktivitas Harian</option>
+                        <option value="PKG_4">10 Kata Keempat : Sapaan dan Sifat</option>
+                        <option value="ALL">Semua 40 Kata BISINDO</option>
+                    </select>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3-column workspace: Camera (6) | Detection & Sentence (4) | Word List (2) -->
+        <section class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-start">
+
+            <!-- Left column: Camera & reference preview -->
+            <div class="lg:col-span-6 space-y-3.5">
+                <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+                    <!-- Camera status bar -->
+                    <div
+                        class="px-4 py-2.5 border-b border-slate-200 flex items-center justify-between text-xs bg-slate-50/70">
+                        <div class="flex items-center gap-2">
+                            <span id="camDot" class="w-2.5 h-2.5 rounded-full bg-slate-400"></span>
+                            <span id="camStatusText" class="font-medium text-slate-700">Kamera belum aktif</span>
+                        </div>
+                        <div class="flex items-center gap-1.5">
+                            <span id="motionEnergyBadge"
+                                class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-100 text-slate-600 border border-slate-200">
+                                Status: Diam
+                            </span>
+                            <span id="handStatusBadge"
+                                class="px-2 py-0.5 rounded-md text-[11px] font-medium bg-slate-900 text-white">
+                                Mode 2: Fokus Gerakan
+                            </span>
+                        </div>
+                    </div>
+
+                    <!-- Camera viewport -->
+                    <div
+                        class="relative w-full aspect-[16/10] bg-slate-950 flex items-center justify-center overflow-hidden">
+                        <video id="webcamVideo" class="hidden" playsinline muted></video>
+                        <canvas id="visionCanvas" width="640" height="400"
+                            class="w-full h-full object-contain"></canvas>
+
+                        <div id="cameraPlaceholder"
+                            class="absolute inset-0 flex flex-col items-center justify-center p-6 text-center bg-slate-950/95 text-slate-300">
+                            <div
+                                class="w-11 h-11 rounded-2xl bg-slate-900 border border-slate-800 flex items-center justify-center text-white font-semibold text-xs mb-3">
+                                CAM
+                            </div>
+                            <p class="text-sm sm:text-base font-semibold text-white mb-1.5">Aktifkan Kamera untuk
+                                Memulai Deteksi</p>
+                            <p class="text-xs text-slate-400 max-w-md mb-4 leading-relaxed text-justify">
+                                Dilengkapi tiga shortcut ringkas di bagian atas layar kamera untuk menambahkan spasi,
+                                memindahkan mode Fokus Gerakan ke Fokus Alfabet, serta mengucapkan kalimat secara
+                                langsung.
+                            </p>
+                            <button id="btnStartOverlay" type="button"
+                                class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-medium bg-white text-slate-900 hover:bg-slate-100 transition shadow">
+                                Nyalakan Kamera Sekarang
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Hold & motion progress bar -->
+                    <div class="px-4 py-3 border-t border-slate-200 bg-white space-y-1.5">
+                        <div class="flex items-center justify-between text-xs">
+                            <span id="holdStatusLabel" class="font-normal text-slate-700 truncate pr-2">Menunggu kamera
+                                diaktifkan...</span>
+                            <span id="holdPercentLabel" class="font-semibold text-slate-900 shrink-0">0%</span>
+                        </div>
+                        <div class="w-full h-2.5 bg-slate-100 rounded-full overflow-hidden">
+                            <div id="holdProgressBar" class="h-full bg-emerald-600 transition-all duration-75"
+                                style="width: 0%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Active sign reference preview -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-3.5 shadow-sm flex items-center gap-3.5">
+                    <div
+                        class="w-20 h-20 shrink-0 rounded-xl bg-slate-50 border border-slate-200 flex items-center justify-center p-1">
+                        <canvas id="activeGuideCanvas" width="140" height="140" class="w-full h-full"></canvas>
+                    </div>
+                    <div class="flex-1 min-w-0 space-y-1">
+                        <div class="flex items-center justify-between gap-2">
+                            <span id="activeGuideLetterTitle"
+                                class="text-xs sm:text-sm font-semibold text-slate-900 truncate">Kata: Apa</span>
+                            <span id="activeGuideTypeBadge"
+                                class="px-2 py-0.5 rounded text-[10px] font-medium bg-sky-50 text-sky-800 border border-sky-200 shrink-0">
+                                2 Tangan &bull; Paket 1
+                            </span>
+                        </div>
+                        <p id="activeGuideDesc" class="text-[11px] text-slate-600 leading-relaxed text-justify"></p>
+                        <div class="flex items-center gap-2 pt-0.5">
+                            <select id="selectGuideWord"
+                                class="px-2 py-1 rounded-lg border border-slate-300 text-[11px] font-normal text-slate-800 bg-white"></select>
+                            <select id="selectGuideLetter"
+                                class="px-2 py-1 rounded-lg border border-slate-300 text-[11px] font-normal text-slate-800 bg-white"></select>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Center column: Confidence, sentence builder & TTS -->
+            <div class="lg:col-span-4 flex flex-col gap-3.5">
+
+                <!-- Live detection & confidence -->
+                <div
+                    class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm flex items-center justify-between gap-3">
+                    <div class="space-y-1 min-w-0">
+                        <div class="flex items-center gap-2">
+                            <span class="text-[11px] font-semibold uppercase tracking-wider text-slate-400">Hasil
+                                Deteksi</span>
+                            <span id="detectedSourceBadge"
+                                class="px-2 py-0.5 rounded-md text-[10px] font-medium bg-slate-100 text-slate-700">
+                                Standby
+                            </span>
+                        </div>
+                        <p id="confidenceLabel" class="text-sm font-medium text-slate-800">Tingkat keyakinan: -</p>
+                        <p id="detectionModeLabel" class="text-xs text-slate-500 truncate">Menunggu input kamera</p>
+                    </div>
+                    <div id="detectedLetterBox"
+                        class="min-w-[84px] max-w-[160px] px-3 h-14 rounded-2xl bg-slate-900 text-white flex items-center justify-center text-center text-base sm:text-lg font-semibold shrink-0 leading-tight shadow-sm">
+                        -
+                    </div>
+                </div>
+
+                <!-- Sentence output & controls -->
+                <div class="bg-white border border-slate-200 rounded-2xl p-4 shadow-sm space-y-3.5">
+                    <div class="flex items-center justify-between">
+                        <div>
+                            <h2 class="text-sm font-semibold text-slate-900">Rangkaian Kata &amp; Kalimat</h2>
+                            <p class="text-[11px] text-slate-500">Kata gerakan otomatis spasi &bull; Alfabet dieja
+                                berurutan</p>
+                        </div>
+                        <span id="wordCountInfo"
+                            class="px-2.5 py-1 rounded-lg bg-slate-100 text-xs font-medium text-slate-700 shrink-0">
+                            0 kata
+                        </span>
+                    </div>
+
+                    <div class="space-y-2">
+                        <div id="translatedTextBox"
+                            class="min-h-[96px] p-3.5 rounded-xl bg-slate-50 border border-slate-200 text-lg sm:text-xl font-medium text-slate-900 break-words flex items-center leading-snug">
+                            <span class="text-xs sm:text-sm font-normal text-slate-400">Kalimat hasil terjemahan gerakan
+                                maupun ejaan alfabet akan tampil di sini...</span>
+                        </div>
+                        <div
+                            class="px-3 py-1.5 rounded-xl bg-slate-100/80 border border-slate-200/70 flex items-center justify-between text-xs gap-2">
+                            <span class="text-slate-500 shrink-0">Status rangkai:</span>
+                            <span id="activeWordBreakdown"
+                                class="font-mono font-medium text-slate-800 text-right truncate">-</span>
+                        </div>
+                    </div>
+
+                    <!-- Action buttons -->
+                    <div class="grid grid-cols-2 gap-2">
+                        <button id="btnSpeakSentence" type="button"
+                            class="px-3 py-2 rounded-xl text-xs font-medium bg-slate-900 hover:bg-slate-800 text-white transition shadow-sm">
+                            Ucapkan / Ulangi Suara
+                        </button>
+                        <button id="btnFinishWord" type="button"
+                            class="px-3 py-2 rounded-xl text-xs font-medium bg-emerald-700 hover:bg-emerald-800 text-white transition shadow-sm">
+                            Spasi Manual (Jentik)
+                        </button>
+                    </div>
+
+                    <div class="grid grid-cols-2 gap-2">
+                        <button id="btnBackspace" type="button"
+                            class="px-3 py-1.5 rounded-xl text-xs font-normal bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+                            Hapus Terakhir
+                        </button>
+                        <button id="btnClear" type="button"
+                            class="px-3 py-1.5 rounded-xl text-xs font-normal bg-slate-100 hover:bg-rose-50 hover:text-rose-700 text-slate-700 transition">
+                            Bersihkan Kalimat
+                        </button>
+                    </div>
+
+                    <!-- Timing & TTS settings -->
+                    <div class="pt-2.5 border-t border-slate-200 space-y-2.5 text-xs text-slate-700">
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <label for="holdDurationInput" class="font-normal text-slate-600">Tahan
+                                        Alfabet</label>
+                                    <span id="holdDurationValue" class="text-slate-900 font-medium">1.0 dtk</span>
+                                </div>
+                                <input id="holdDurationInput" type="range" min="0.6" max="2.0" step="0.1" value="1.0"
+                                    class="w-full accent-slate-900 cursor-pointer" />
+                            </div>
+                            <div>
+                                <div class="flex justify-between mb-1">
+                                    <label for="motionSettleInput" class="font-normal text-slate-600">Tahan Akhir
+                                        Gerak</label>
+                                    <span id="motionSettleValue" class="text-slate-900 font-medium">0.45 dtk</span>
+                                </div>
+                                <input id="motionSettleInput" type="range" min="0.30" max="0.80" step="0.05"
+                                    value="0.45" class="w-full accent-slate-900 cursor-pointer" />
+                            </div>
+                        </div>
+
+                        <div class="flex items-center justify-between pt-0.5">
+                            <label class="flex items-center gap-2 cursor-pointer select-none">
+                                <input id="autoSpeakWordCheckbox" type="checkbox"
+                                    class="rounded border-slate-300 text-slate-900 focus:ring-slate-900" />
+                                <span class="text-[11px] text-slate-600">Suara otomatis saat kata terkunci</span>
+                            </label>
+                            <span id="lastSpokenIndicator"
+                                class="text-[11px] text-emerald-700 font-normal truncate max-w-[110px]">Siap</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right column: Active vocabulary list -->
+            <div class="lg:col-span-2 flex flex-col">
+                <div class="bg-white border border-slate-200 rounded-2xl p-3.5 shadow-sm flex flex-col space-y-2.5">
+                    <div class="border-b border-slate-200 pb-2">
+                        <div class="flex items-center justify-between gap-1">
+                            <h2 class="text-xs font-semibold text-slate-900">Kata yang Bisa Digunakan</h2>
+                            <span id="activeScopeCountBadge"
+                                class="px-1.5 py-0.5 rounded bg-slate-100 text-[10px] font-medium text-slate-700 shrink-0">
+                                10
+                            </span>
+                        </div>
+                        <p id="activeScopeSubtitle" class="text-[10px] text-slate-500 mt-0.5 truncate">
+                            10 Kata Utama : Perkenalan dan Tanya
+                        </p>
+                    </div>
+
+                    <div id="activeScopeWordsList"
+                        class="grid grid-cols-2 lg:grid-cols-1 gap-1.5 max-h-[380px] overflow-y-auto custom-scrollbar pr-0.5">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <!-- Visual dictionary (BISINDO & SIBI) -->
+        <section id="panduan-isyarat"
+            class="bg-white border border-slate-200 rounded-2xl p-5 sm:p-6 shadow-sm space-y-5">
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 border-b border-slate-200 pb-4">
+                <div>
+                    <h2 class="text-base sm:text-lg font-bold text-slate-900">Panduan Visual Bahasa Isyarat (SIBI A–Z
+                        &amp; 40 Kata Gerakan BISINDO)</h2>
+                    <p class="text-xs sm:text-sm text-slate-500">
+                        Menampilkan jumlah tangan asli pada dataset (14 kata 2-tangan &amp; 26 kata 1-tangan) beserta
+                        cara peragaan gerakannya.
+                    </p>
+                </div>
+                <div class="flex items-center gap-2 shrink-0">
+                    <button id="btnTabWords" type="button"
+                        class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-900 text-white transition">
+                        Panduan 40 Kata BISINDO
+                    </button>
+                    <button id="btnTabAlphabet" type="button"
+                        class="px-4 py-2 rounded-xl text-xs font-semibold bg-slate-100 hover:bg-slate-200 text-slate-700 transition">
+                        Panduan Alfabet SIBI (A–Z)
+                    </button>
+                </div>
+            </div>
+
+            <!-- Tab 1: BISINDO vocabulary guide -->
+            <div id="tabPanelWords" class="space-y-4">
+                <div
+                    class="flex flex-wrap items-center justify-between gap-2 bg-slate-50 p-3 rounded-xl border border-slate-200/80 text-xs">
+                    <div class="flex flex-wrap items-center gap-1.5">
+                        <button type="button" data-cat="ALL"
+                            class="word-cat-btn px-3 py-1 rounded-lg font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">Semua
+                            (40)</button>
+                        <button type="button" data-cat="Kata Tanya"
+                            class="word-cat-btn px-3 py-1 rounded-lg font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">Kata
+                            Tanya</button>
+                        <button type="button" data-cat="Kata Ganti"
+                            class="word-cat-btn px-3 py-1 rounded-lg font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">Kata
+                            Ganti</button>
+                        <button type="button" data-cat="Sapaan"
+                            class="word-cat-btn px-3 py-1 rounded-lg font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">Sapaan</button>
+                        <button type="button" data-cat="Aktivitas"
+                            class="word-cat-btn px-3 py-1 rounded-lg font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">Aktivitas</button>
+                        <button type="button" data-cat="Sifat & Emosi"
+                            class="word-cat-btn px-3 py-1 rounded-lg font-medium bg-white text-slate-700 border border-slate-200 hover:bg-slate-100">Sifat
+                            &amp; Emosi</button>
+                        <div class="h-4 w-px bg-slate-300 mx-1 hidden sm:block"></div>
+                        <select id="selectGuidePackageFilter"
+                            class="px-2.5 py-1 rounded-lg border border-slate-300 text-xs font-medium bg-slate-900 text-white cursor-pointer">
+                            <option value="PKG_1" selected>10 Kata Utama : Perkenalan dan Tanya</option>
+                            <option value="PKG_2">10 Kata Kedua : Kata Ganti dan Tanya</option>
+                            <option value="PKG_3">10 Kata Ketiga : Aktivitas Harian</option>
+                            <option value="PKG_4">10 Kata Keempat : Sapaan dan Sifat</option>
+                        </select>
+                    </div>
+                    <span class="text-slate-500 font-normal">Klik kartu untuk melihat kerangka tangan</span>
+                </div>
+
+                <div id="wordGuideGrid" class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 lg:grid-cols-5 gap-3">
+                </div>
+            </div>
+
+            <!-- Tab 2: SIBI alphabet guide -->
+            <div id="tabPanelAlphabet" class="hidden space-y-4">
+                <div
+                    class="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-600 bg-slate-50 px-4 py-2.5 rounded-xl border border-slate-200/80">
+                    <div class="flex flex-wrap items-center gap-4">
+                        <span class="inline-flex items-center gap-1.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-emerald-600 inline-block"></span>
+                            <span><strong>24 Huruf Statis (A–Y):</strong> Tahan posisi 1 tangan diam</span>
+                        </span>
+                        <span class="inline-flex items-center gap-1.5">
+                            <span class="w-2.5 h-2.5 rounded-full bg-amber-600 inline-block"></span>
+                            <span><strong>2 Huruf Dinamis (J &amp; Z):</strong> Ikuti arah panah gerakan jari</span>
+                        </span>
+                    </div>
+                    <span class="text-slate-500">Klik kartu huruf untuk melihat pratinjau di samping kamera</span>
+                </div>
+
+                <div id="guideGrid" class="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-9 gap-3"></div>
+            </div>
+        </section>
+
+    </main>
+
+    <script type="module" src="./assets/js/main.js"></script>
+</body>
+
+</html>

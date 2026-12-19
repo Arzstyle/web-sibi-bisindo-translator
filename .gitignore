@@ -1,0 +1,32 @@
+# Environment Variables & Secrets (never commit credentials)
+.env
+.env.*
+!.env.example
+kaggle.json
+*.key
+*.pem
+
+# Python & Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# OS & Editor
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large Raw Datasets & Media (excluded to keep repository lightweight)
+*.zip
+*.mp4
+*.avi
+*.mov
+*.csv
+dataset/
+datasets/
+downloads/
+
+# Internal Research Notes (reference only, excluded from public repo)
+rekapan_arsitektur_riset_sibi_bisindo.md
