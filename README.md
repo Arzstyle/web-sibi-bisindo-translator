@@ -167,17 +167,7 @@ This study employs a **quantitative experimental approach** to evaluate classifi
 
 The overall research pipeline proceeds from requirement analysis and dataset collection into two parallel feature-extraction pipelines, followed by stratified model benchmarking, Int8-quantized JSON export, and client-side web deployment:
 
-```mermaid
-flowchart TD
-    A["Requirement Analysis & Kaggle Data Collection"] --> B["SIBI Pipeline: Static Images (63 Spatial Features)"]
-    A --> C["BISINDO Pipeline: Motion Videos (4x Augmentation, 378 3-Phase Temporal Features)"]
-    B --> D["Stratified 80:20 Split & 5-Fold Cross-Validation"]
-    C --> D
-    D --> E["Training & Comparison: SVM (RBF) vs. RF vs. MLP"]
-    E --> F["Evaluation: Confusion Matrices, Accuracy & Macro F1-Score"]
-    F --> G["Export Weights to Int8-Quantized JSON"]
-    G --> H["Client-Side Web App (MediaPipe Hands + Text + Web Speech API id-ID)"]
-```
+<img width="384" height="747" alt="image" src="https://github.com/user-attachments/assets/ec490917-15da-447d-bad4-94cfeda63585" />
 
 ### Data Sources & Split Summary
 Two public **Kaggle** datasets were utilized—one for static alphabet postures and one for dynamic vocabulary gestures:
