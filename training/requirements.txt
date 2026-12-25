@@ -1,9 +1,11 @@
-# Python dependencies used in the Google Colab SIBI & BISINDO training notebooks
-mediapipe
-opencv-python-headless
-scikit-learn
-pandas
-numpy
+# Exact Python dependencies from training/manifests/{sibi,bisindo}_environment_specs.csv
+# Verified runtime: Python 3.13.18 (Linux-6.6.159+-x86_64-with-glibc2.39, Random Seed: 42)
+mediapipe==1.5.0
+opencv-python-headless==5.1.0
+scikit-learn==1.6.1
+scipy==1.16.3
+numpy==2.4.6
+pandas==2.2.3
 matplotlib
 seaborn
 tqdm

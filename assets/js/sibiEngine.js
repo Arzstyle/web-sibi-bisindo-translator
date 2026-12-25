@@ -26,34 +26,71 @@ export function normalizeOneHand63(lms, flipX = false) {
     return feats;
 }
 
+function svmProba(x, m) {
+    const k = m.n_support.length;
+    const kv = m.sv.map(s => {
+        let q = 0;
+        for (let f = 0; f < 63; f++) {
+            const d = x[f] - s[f];
+            q += d * d;
+        }
+        return Math.exp(-m.gamma * q);
+    });
+    const start = [0];
+    for (let i = 0; i < k; i++) start.push(start[i] + m.n_support[i]);
+    const r = Array.from({ length: k }, () => new Float64Array(k));
+    let p = 0;
+    for (let i = 0; i < k; i++) {
+        for (let j = i + 1; j < k; j++, p++) {
+            let dec = m.intercept[p];
+            for (let s = start[i]; s < start[i + 1]; s++) dec += m.dual_coef[j - 1][s] * kv[s];
+            for (let s = start[j]; s < start[j + 1]; s++) dec += m.dual_coef[i][s] * kv[s];
+            const f = dec * m.probA[p] + m.probB[p];
+            let pr = f >= 0 ? Math.exp(-f) / (1 + Math.exp(-f)) : 1 / (1 + Math.exp(f));
+            pr = Math.min(Math.max(pr, 1e-7), 1 - 1e-7);
+            r[i][j] = pr;
+            r[j][i] = 1 - pr;
+        }
+    }
+    const Q = Array.from({ length: k }, () => new Float64Array(k));
+    const P = new Float64Array(k).fill(1 / k);
+    const Qp = new Float64Array(k);
+    for (let t = 0; t < k; t++) {
+        for (let j = 0; j < k; j++) {
+            if (j !== t) {
+                Q[t][t] += r[j][t] * r[j][t];
+                Q[t][j] = -r[j][t] * r[t][j];
+            }
+        }
+    }
+    for (let it = 0; it < Math.max(100, k); it++) {
+        let pQp = 0;
+        for (let t = 0; t < k; t++) {
+            Qp[t] = 0;
+            for (let j = 0; j < k; j++) Qp[t] += Q[t][j] * P[j];
+            pQp += P[t] * Qp[t];
+        }
+        let err = 0;
+        for (let t = 0; t < k; t++) err = Math.max(err, Math.abs(Qp[t] - pQp));
+        if (err < 0.005 / k) break;
+        for (let t = 0; t < k; t++) {
+            const d = (-Qp[t] + pQp) / Q[t][t];
+            P[t] += d;
+            pQp = (pQp + d * (d * Q[t][t] + 2 * Qp[t])) / (1 + d) / (1 + d);
+            for (let j = 0; j < k; j++) {
+                Qp[j] = (Qp[j] + d * Q[t][j]) / (1 + d);
+                P[j] /= (1 + d);
+            }
+        }
+    }
+    return P;
+}
+
 export function evaluateSingleOrientation(feats63) {
     const classes = SIBI_MODEL.classes;
     const nClasses = classes.length;
 
-    const svList = SIBI_MODEL.rbf.sv;
-    const dualW = SIBI_MODEL.rbf.dual_w;
-    const gamma = SIBI_MODEL.rbf.gamma;
-    const nSv = svList.length;
-    const kVals = new Float32Array(nSv);
-
-    for (let s = 0; s < nSv; s++) {
-        const sv = svList[s];
-        let sq = 0;
-        for (let f = 0; f < 63; f++) {
-            const diff = feats63[f] - sv[f];
-            sq += diff * diff;
-        }
-        kVals[s] = Math.exp(-gamma * sq);
-    }
-
-    const rbfScores = new Float32Array(nClasses);
-    for (let c = 0; c < nClasses; c++) {
-        let sum = 0;
-        for (let s = 0; s < nSv; s++) {
-            sum += kVals[s] * dualW[s][c];
-        }
-        rbfScores[c] = sum;
-    }
+    const rbfScores = svmProba(feats63, SIBI_MODEL.svm);
 
     let vec = feats63;
     const weights = SIBI_MODEL.mlp.weights;
@@ -257,6 +294,7 @@ export function classifyStaticSIBI(lms) {
     return refineWithAnatomyRules(bestRes.feats63, bestRes.letter, bestRes.confidence);
 }
 
+// Dynamic letter tracking for J (pinky trajectory) and Z (index-finger trajectory)
 export function detectDynamicJorZ(lms, nowMs, staticLetter) {
     const palmSize = Math.hypot(lms[9].x - lms[0].x, lms[9].y - lms[0].y) || 0.15;
 
@@ -265,6 +303,7 @@ export function detectDynamicJorZ(lms, nowMs, staticLetter) {
     const ringExtended = (lms[14].y - lms[16].y) > palmSize * 0.15;
     const pinkyExtended = (lms[18].y - lms[20].y) > palmSize * 0.15;
 
+    // Letter J: hold pose I (>= 240 ms) then track downward-curved pinky path (landmark 20)
     const isPurePoseI = (staticLetter === 'I') && !thumbSpreadOut && !middleExtended && !ringExtended;
     const isContinuingJ =
         state.jArmed &&
@@ -367,6 +406,7 @@ export function detectDynamicJorZ(lms, nowMs, staticLetter) {
         }
     }
 
+    // Letter Z: hold pose D (>= 200 ms) then track zig-zag index-finger path (landmark 8)
     const isPurePoseD = (staticLetter === 'D') && !thumbSpreadOut && !middleExtended && !ringExtended;
     const isContinuingZ =
         state.zArmed &&

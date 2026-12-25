@@ -15,9 +15,10 @@ A 100% client-side Indonesian Sign Language translator web application running d
 5. [Key Features & System Architecture](#key-features--system-architecture)
 6. [Repository Structure](#repository-structure)
 7. [Methodology & Dataset](#methodology--dataset)
-8. [Offline Model Evaluation Summary](#offline-model-evaluation-summary)
-9. [Citation](#citation)
-10. [License](#license)
+8. [Offline Model Evaluation Summary (v2.0)](#offline-model-evaluation-summary-v20)
+9. [Running Locally](#running-locally)
+10. [Citation](#citation)
+11. [License](#license)
 
 ---
 
@@ -106,12 +107,12 @@ Integrating static/dynamic fingerspelling (SIBI) with dynamic 1- and 2-handed wo
 The application runs 100% client-side using **Tailwind CSS `3.4.17`**, **MediaPipe Hands `@mediapipe/hands@0.4.1675469240`**, native **ES Modules**, and the **Web Speech API (`id-ID`)**:
 
 ### 1. Mode 1 — SIBI Alphabet (A–Z, Single Hand)
-- **24 Static Letters (`A–Y`, excluding `J` and `Z`)**: Normalizes 21 3D hand landmarks into a **63-dimensional spatial vector**, classified via an in-browser ensemble (`sibi_model.json`: **70% RBF-SVM** with 240 support vectors + **30% MLP**) refined by anatomical rules.
+- **24 Static Letters (`A–Y`, excluding `J` and `Z`)**: Normalizes 21 3D hand landmarks into a **63-dimensional spatial vector**, classified via an in-browser v2.0 float JSON ensemble (`sibi_model.json`: **70% multi-class RBF-SVC with Platt scaling** [`2,341` support vectors] + **30% MLP**) refined by anatomical rules.
 - **2 Dynamic Letters (`J` and `Z`)**: Recognized via real-time fingertip trajectory tracking of the pinky (`J`) and index finger (`Z`).
 
 ### 2. Mode 2 — BISINDO Vocabulary (40 Dynamic Words)
 - Covers **40 everyday Indonesian words** (14 two-handed and 26 one-handed signs), filterable across **4 structured 10-word packages** or all 40 words at once.
-- Powered by the **Tri-Modal BISINDO Engine** (`bisindo_motion_model.json`) and **2-Phase Motion Lifecycle** (active motion capture → `0.45 s` end-pose stabilization → automatic word lock with auto-spacing).
+- Powered by the **Tri-Modal BISINDO Engine** (`bisindo_motion_model.json`, trained under a leakage-safe `video_id`-grouped split; **Int8 storage quantization applied specifically to MLP weight matrices** and dequantized to `Float32Array` on load, while scaler, biases, and 3-phase prototypes remain float) and **2-Phase Motion Lifecycle** (active motion capture → `0.45 s` end-pose stabilization → automatic word lock with auto-spacing).
 
 ### 3. Mode 3 — Hybrid Mode *(Under Refinement — Locked in UI)*
 - Designed to merge simultaneous SIBI fingerspelling and BISINDO dynamic word detection; currently locked in the interface with a circular `(i)` status popover explaining that **Mode 1 (SIBI Alphabet)** and **Mode 2 (BISINDO Vocabulary)** are fully operational.
@@ -138,21 +139,27 @@ The application runs 100% client-side using **Tailwind CSS `3.4.17`**, **MediaPi
 │   │   ├── guide_poses.json             # 26 SIBI A–Z visual hand pose guides
 │   │   └── bisindo_word_guides.json     # 40 BISINDO vocabulary guides, packages & prototypes
 │   ├── models/
-│   │   ├── sibi_model.json              # SIBI RBF-SVM (240 SVs) + MLP ensemble weights
-│   │   └── bisindo_motion_model.json    # Quantized Dual-MLP & 3-phase symmetrized prototypes
+│   │   ├── sibi_model.json              # v2.0 SIBI RBF-SVC (Platt scaling) + MLP float JSON
+│   │   └── bisindo_motion_model.json    # v2.0 BISINDO Dual-MLP (Int8 weights) + float prototypes/scalers
 │   └── js/
 │       ├── config.js                    # Global constants, shortcut zones, runtime bindings & state
-│       ├── modelLoader.js               # Parallel JSON loader, Int8 MLP unpacker & file:// guard
-│       ├── sibiEngine.js                # 63-feature normalization, SIBI ensemble & dynamic J/Z tracker
+│       ├── modelLoader.js               # Parallel JSON loader, Int8 MLP dequantizer & file:// guard
+│       ├── sibiEngine.js                # 63-feature normalization, Platt SVC + MLP ensemble & J/Z tracker
 │       ├── bisindoEngine.js             # Tri-Modal BISINDO engine, 126/378-feature extraction & velocity
 │       ├── cameraMediaPipe.js           # MediaPipe Hands, anti-face filter, Adaptive EMA, HUD & loop
 │       ├── uiSpeech.js                  # 3-column UI sync, visual dictionary canvas, sentence & TTS
 │       └── main.js                      # ES Module entry point & DOMContentLoaded wiring
 ├── training/
+│   ├── manifests/
+│   │   ├── sibi_split_manifest.csv
+│   │   ├── sibi_group_manifest.csv
+│   │   ├── bisindo_split_manifest.csv
+│   │   ├── sibi_environment_specs.csv
+│   │   └── bisindo_environment_specs.csv
 │   ├── notebooks/
-│   │   ├── Training_SIBI_SCP_Riset_2.ipynb
-│   │   └── Training_Data_Gerakan_BISINDO_Riset_SCP_2.ipynb
-│   └── requirements.txt                 # Exact Python dependencies used in Colab training
+│   │   ├── 01_sibi_leakage_safe_experiment_v3.ipynb
+│   │   └── 02_bisindo_leakage_safe_experiment_v3.ipynb
+│   └── requirements.txt                 # Exact Python versions from *_environment_specs.csv
 ├── .gitignore
 ├── LICENSE
 └── README.md
@@ -169,51 +176,66 @@ The overall research pipeline proceeds from requirement analysis and dataset col
 
 <img width="384" height="747" alt="image" src="https://github.com/user-attachments/assets/ec490917-15da-447d-bad4-94cfeda63585" />
 
-### Data Sources & Split Summary
-Two public **Kaggle** datasets were utilized—one for static alphabet postures and one for dynamic vocabulary gestures:
-- **SIBI Alphabet Dataset** ([Kaggle: `alvinbintang/sibi-dataset`](https://www.kaggle.com/datasets/alvinbintang/sibi-dataset)): Static one-hand images across 24 letter classes, yielding **754 valid landmark samples** after MediaPipe Hands quality extraction (603 training / 151 test). The two directional dynamic letters (**J** and **Z**) are recognized in real time via temporal fingertip trajectory tracking.
-- **BISINDO Vocabulary Dataset** ([Kaggle: `anggiyohanespardede/bisindo-40-kata-mp4`](https://www.kaggle.com/datasets/anggiyohanespardede/bisindo-40-kata-mp4)): **2,000 original motion videos** across 40 vocabulary classes (50 videos/class, 1–3 seconds each; 14 two-handed and 26 one-handed signs), expanded 4× through sequence augmentation into **8,000 samples** (6,400 training / 1,600 test). For structured interface testing and guided learning, the 40 words are organized into **four focus packages of 10 words each**.
+### Data Sources & Leakage-Safe Split Summary (v2.0)
+Two public **Kaggle** datasets were utilized—one for static alphabet postures and one for dynamic vocabulary gestures—evaluated under a **leakage-safe experimental protocol** recorded in `training/manifests/`:
+- **SIBI Alphabet Dataset** ([Kaggle: `alvinbintang/sibi-dataset`](https://www.kaggle.com/datasets/alvinbintang/sibi-dataset)): Static one-hand images across 24 letter classes, yielding **2,849 valid landmark samples** after MediaPipe Hands quality extraction (stratified 80:20 split: **2,279 training / 570 test**, plus near-duplicate group-aware validation `N_test = 548` tracked in `sibi_group_manifest.csv` and `sibi_split_manifest.csv`). Dynamic letters **J** and **Z** are recognized in real time via fingertip trajectory tracking.
+- **BISINDO Vocabulary Dataset** ([Kaggle: `anggiyohanespardede/bisindo-40-kata-mp4`](https://www.kaggle.com/datasets/anggiyohanespardede/bisindo-40-kata-mp4)): **2,000 original motion videos** across 40 vocabulary classes (50 videos/class, 1–3 seconds each; 14 two-handed and 26 one-handed signs). To eliminate data leakage, splitting is performed strictly at the **`video_id` level before augmentation** (`bisindo_split_manifest.csv`, zero-overlap verified): **1,600 training videos** are augmented 4× into **6,400 training samples**, while **400 untouched original videos** (0 augmented copies) serve as the held-out test set.
 
-| Dataset | Public Source | Type | Classes | Raw Data | Total Final Samples | Training Data (80%) | Test Data (20%) |
-| :--- | :--- | :--- | :--- | :--- | :---: | :---: | :---: |
-| **SIBI alphabet** | [Kaggle (`sibi-dataset`)](https://www.kaggle.com/datasets/alvinbintang/sibi-dataset) | Static image (one hand) | 24 static + 2 dynamic (`J`, `Z`) | Images | 754 samples | 603 samples | 151 samples |
-| **BISINDO vocabulary** | [Kaggle (`bisindo-40-kata-mp4`)](https://www.kaggle.com/datasets/anggiyohanespardede/bisindo-40-kata-mp4) | Motion video (one and two hands) | 40 vocabulary items (14 two-handed, 26 one-handed) | 2,000 videos (50/class) | 8,000 samples (4× augmented) | 6,400 samples | 1,600 samples |
+| Dataset | Public Source | Type | Classes | Raw Data | Split Protocol | Training Set (80%) | Test Set (20%) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :---: | :---: |
+| **SIBI alphabet** | [Kaggle (`sibi-dataset`)](https://www.kaggle.com/datasets/alvinbintang/sibi-dataset) | Static image (one hand) | 24 static + 2 dynamic (`J`, `Z`) | Images (`2,849` valid landmarks) | Stratified & group-checked (`sibi_split_manifest.csv`, `sibi_group_manifest.csv`) | 2,279 samples | 570 samples |
+| **BISINDO vocabulary** | [Kaggle (`bisindo-40-kata-mp4`)](https://www.kaggle.com/datasets/anggiyohanespardede/bisindo-40-kata-mp4) | Motion video (one and two hands) | 40 vocabulary items (14 two-handed, 26 one-handed) | 2,000 videos (50/class) | `video_id`-grouped pre-augmentation (`bisindo_split_manifest.csv`) | 1,600 videos → 6,400 samples (4× aug) | 400 untouched videos |
 
 ---
 
-## Offline Model Evaluation Summary
+## Offline Model Evaluation Summary (v2.0)
 
-Offline feature extraction, augmentation, and stratified benchmarking were conducted in Google Colab comparing **Support Vector Machine (RBF Kernel)**, **Random Forest (RF)**, and **Multilayer Perceptron (MLP)** using confusion matrices, Accuracy, Macro Precision, Macro Recall, and Macro F1-Score.
+Offline feature extraction, leakage-safe splitting, 5-fold cross-validation, ablation studies, McNemar paired significance tests, and quantization verification were executed in Google Colab (`training/notebooks/01_sibi_leakage_safe_experiment_v3.ipynb` and `02_bisindo_leakage_safe_experiment_v3.ipynb`).
 
 ### 1. SIBI Static Alphabet (24 Classes, 63 Spatial Features)
-- **Dataset**: 754 valid samples extracted via MediaPipe Hands from `Citra_SIBI.zip` (24 static letters `A–Y`, excluding dynamic `J` and `Z`), evaluated using a stratified **80:20 train/test split** (603 training / 151 test samples) and **5-Fold Stratified Cross-Validation** (`training/notebooks/Training_SIBI_SCP_Riset_2.ipynb`).
+- **Protocol**: 5-Fold Stratified CV strictly on the 80% training set (`2,279` samples) and held-out evaluation on `N_test = 570` (`training/notebooks/01_sibi_leakage_safe_experiment_v3.ipynb`).
+- **Deployed Web Artifact (`assets/models/sibi_model.json`, float JSON, non-Int8)**: Symmetric-trained **70:30 RBF-SVC (Platt scaling) + MLP** browser ensemble achieves **`94.39%` Test Accuracy** (`538/570`, 95% CI `[92.28%, 96.32%]`, Macro-F1 **`94.37%`**). Under the near-duplicate group-aware split (`N_test = 548`), standalone SVM (RBF) and MLP both achieve `94.34%`.
 
-| Model | 5-Fold Stratified CV | Test Accuracy | Macro Precision | Macro Recall | Macro F1-Score | Training Time |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **SVM (RBF Kernel)** | **93.03% ± 2.41%** | **97.35%** | **97.38%** | **97.08%** | **96.96%** | **0.56 s** |
-| Random Forest | 87.39% ± 2.98% | 90.07% | 90.36% | 89.10% | 88.73% | 11.01 s |
-| MLP Neural Network | 72.31% ± 6.75% | 89.40% | 88.71% | 87.14% | 87.18% | 1.56 s |
+| Model | 5-Fold Stratified CV (Train) | Test Accuracy (`N = 570`) | 95% CI | Macro F1-Score | Training Time |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **SVM (RBF Kernel)** | 91.75% ± 1.16% | 92.81% (`529/570`) | `[90.70%, 94.91%]` | 92.86% | **2.00 s** |
+| Random Forest | 91.00% ± 0.50% | 92.28% (`526/570`) | `[90.00%, 94.21%]` | 92.30% | 7.31 s |
+| **MLP Neural Network** | **92.76% ± 1.12%** | **93.16%** (`531/570`) | `[91.05%, 95.09%]` | **93.25%** | 14.59 s |
+| **Deployed Ensemble (70:30 SVC + MLP, Sym)** | — | **94.39%** (`538/570`) | `[92.28%, 96.32%]` | **94.37%** | — |
 
 ### 2. BISINDO Dynamic Vocabulary (40 Classes, 378 Temporal Features)
-- **Dataset & Augmentation**: 2,000 original videos from `BISINDO_video.zip` (50 videos/word across 14 two-handed and 26 one-handed signs; mean duration `2.42 s`, mean `72.60 frames/video`) augmented **4×** (full original, 10%-trimmed fast original, full horizontal flip, fast horizontal flip) into **8,000 samples**, represented as **378 temporal features** (initial, middle, and final motion phases) with Z-score standardization (`training/notebooks/Training_Data_Gerakan_BISINDO_Riset_SCP_2.ipynb`).
-- **Split**: Stratified **80:20** split (6,400 training / 1,600 test samples). **33 out of 40 vocabulary classes** achieved a **100% F1-score** with RBF-SVM.
+- **Protocol**: Leakage-safe `video_id`-grouped split (`1,600` train videos augmented 4× to `6,400` rows; `400` untouched test videos; zero `video_id` overlap) and 5-Fold Group-Aware CV strictly on the `1,600` training videos (`training/notebooks/02_bisindo_leakage_safe_experiment_v3.ipynb`). **36 out of 40 vocabulary classes** achieved a **100% F1-score** with RBF-SVM.
+- **Deployed Web Artifact (`assets/models/bisindo_motion_model.json`)**: Uses **storage-only Int8 weight quantization** exclusively on the MLP weight matrices (`motion_mlp.w_b64` and `pose_mlp.w_b64` with per-column float scales `w_scales`), which `modelLoader.js` dequantizes to `Float32Array` upon loading; scalers (`mean`, `scale`), biases (`b`), and 3-phase symmetrized prototypes (`sym_protos`) remain float. Verified **100.00% Float32-vs-Int8 prediction parity** (`+0.00 pp` accuracy delta; single-MLP JSON compressed from `2,742.21 KB` to `452.12 KB`), with Full Tri-Modal fusion reaching **`98.75%`** (`395/400`) on untouched test videos.
 
-| Model | 5-Fold Stratified CV | Test Accuracy | Macro Precision | Macro Recall | Macro F1-Score | Training Time |
-| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
-| **SVM (RBF Kernel)** | **99.20% ± 0.28%** | **99.25%** | **99.26%** | **99.25%** | **99.25%** | 69.90 s |
-| Random Forest | 98.88% ± 0.38% | 99.12% | 99.14% | 99.13% | 99.12% | 154.18 s |
-| MLP Neural Network | 98.89% ± 0.33% | 98.94% | 99.05% | 98.94% | 98.93% | **27.93 s** |
+| Model | 5-Fold Group-Aware CV | Test Accuracy (`N = 400` Videos) | 95% CI | Macro F1-Score | Training Time |
+| :--- | :---: | :---: | :---: | :---: | :---: |
+| **SVM (RBF Kernel)** | **98.75% ± 0.48%** | **98.75%** (`395/400`) | `[97.50%, 99.75%]` | **98.75%** | 15.80 s |
+| Random Forest | 98.12% ± 0.44% | 97.50% (`390/400`) | `[95.75%, 99.00%]` | 97.51% | 35.94 s |
+| MLP Neural Network (FP32 / Int8) | 98.62% ± 0.15% | 97.75% (`391/400`) | `[96.00%, 99.00%]` | 97.75% | **9.26 s** |
+| **Deployed Tri-Modal Fusion (Int8 Dual-MLP + 3-Phase Proto)** | — | **98.75%** (`395/400`) | `[97.50%, 99.75%]` | **98.75%** | — |
 
 ### Dataset & Reproducibility Notes
-Raw video/image archives and large extracted CSVs (`*.zip`, `*.mp4`, `*.csv`) are intentionally excluded from this repository via `.gitignore` to keep the repository lightweight. To reproduce offline training from scratch, download the original public datasets directly from Kaggle:
+Raw video/image archives, intermediate caches, and large extracted CSVs (`*.zip`, `*.mp4`, `*.npz`, `*.csv`) are excluded via `.gitignore` (while keeping the split and environment manifests under `training/manifests/`). To reproduce offline experiments from scratch, download the original public datasets from Kaggle:
 - **SIBI Alphabet Images**: https://www.kaggle.com/datasets/alvinbintang/sibi-dataset
 - **BISINDO 40-Word Videos**: https://www.kaggle.com/datasets/anggiyohanespardede/bisindo-40-kata-mp4
 
-The full Google Colab training notebooks are included in `training/notebooks/` and use the exact dependencies listed in `training/requirements.txt`:
+The leakage-safe v3 notebooks are located in `training/notebooks/`, with exact split manifests and environment specs in `training/manifests/` and pinned dependencies in `training/requirements.txt`:
 
 ```bash
 pip install -r training/requirements.txt
 ```
+
+---
+
+## Running Locally
+
+Because the web application uses native **ES Modules** (`type="module"`) and `fetch()` to load model weights from `./assets/models/` and `./assets/data/`, **do not open `index.html` directly via `file://`**. Run a local HTTP server from the repository root:
+
+```bash
+python -m http.server 8000
+```
+
+Then open **http://localhost:8000** in your browser and allow webcam access.
 
 ---
 

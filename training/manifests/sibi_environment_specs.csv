@@ -1,0 +1,11 @@
+Component,Specification
+Operating System,Linux-6.6.159+-x86_64-with-glibc2.39
+CPU Cores,2
+System RAM (GB),12.67
+Python,3.13.18
+MediaPipe,1.5.0
+OpenCV,5.1.0
+scikit-learn,1.6.1
+SciPy,1.16.3
+NumPy / Pandas,2.4.6 / 2.2.3
+Random Seed,42

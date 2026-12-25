@@ -1,0 +1,2001 @@
+video_id,source_file,label,hand_group,split
+Apa__0001,raw_video/Apa/BISINDO_Apa_001.mp4,Apa,2-hand,train
+Apa__0002,raw_video/Apa/BISINDO_Apa_002.mp4,Apa,2-hand,train
+Apa__0003,raw_video/Apa/BISINDO_Apa_003.mp4,Apa,2-hand,train
+Apa__0004,raw_video/Apa/BISINDO_Apa_004.mp4,Apa,2-hand,train
+Apa__0005,raw_video/Apa/BISINDO_Apa_005.mp4,Apa,2-hand,train
+Apa__0006,raw_video/Apa/BISINDO_Apa_006.mp4,Apa,2-hand,train
+Apa__0007,raw_video/Apa/BISINDO_Apa_007.mp4,Apa,2-hand,train
+Apa__0008,raw_video/Apa/BISINDO_Apa_008.mp4,Apa,2-hand,test
+Apa__0009,raw_video/Apa/BISINDO_Apa_009.mp4,Apa,2-hand,train
+Apa__0010,raw_video/Apa/BISINDO_Apa_010.mp4,Apa,2-hand,train
+Apa__0011,raw_video/Apa/BISINDO_Apa_011.mp4,Apa,2-hand,test
+Apa__0012,raw_video/Apa/BISINDO_Apa_012.mp4,Apa,2-hand,train
+Apa__0013,raw_video/Apa/BISINDO_Apa_013.mp4,Apa,2-hand,train
+Apa__0014,raw_video/Apa/BISINDO_Apa_014.mp4,Apa,2-hand,train
+Apa__0015,raw_video/Apa/BISINDO_Apa_015.mp4,Apa,2-hand,test
+Apa__0016,raw_video/Apa/BISINDO_Apa_016.mp4,Apa,2-hand,train
+Apa__0017,raw_video/Apa/BISINDO_Apa_017.mp4,Apa,2-hand,train
+Apa__0018,raw_video/Apa/BISINDO_Apa_018.mp4,Apa,2-hand,train
+Apa__0019,raw_video/Apa/BISINDO_Apa_019.mp4,Apa,2-hand,test
+Apa__0020,raw_video/Apa/BISINDO_Apa_020.mp4,Apa,2-hand,train
+Apa__0021,raw_video/Apa/BISINDO_Apa_021.mp4,Apa,2-hand,test
+Apa__0022,raw_video/Apa/BISINDO_Apa_022.mp4,Apa,2-hand,train
+Apa__0023,raw_video/Apa/BISINDO_Apa_023.mp4,Apa,2-hand,test
+Apa__0024,raw_video/Apa/BISINDO_Apa_024.mp4,Apa,2-hand,train
+Apa__0025,raw_video/Apa/BISINDO_Apa_025.mp4,Apa,2-hand,train
+Apa__0026,raw_video/Apa/BISINDO_Apa_026.mp4,Apa,2-hand,train
+Apa__0027,raw_video/Apa/BISINDO_Apa_027.mp4,Apa,2-hand,train
+Apa__0028,raw_video/Apa/BISINDO_Apa_028.mp4,Apa,2-hand,train
+Apa__0029,raw_video/Apa/BISINDO_Apa_029.mp4,Apa,2-hand,test
+Apa__0030,raw_video/Apa/BISINDO_Apa_030.mp4,Apa,2-hand,train
+Apa__0031,raw_video/Apa/BISINDO_Apa_031.mp4,Apa,2-hand,train
+Apa__0032,raw_video/Apa/BISINDO_Apa_032.mp4,Apa,2-hand,train
+Apa__0033,raw_video/Apa/BISINDO_Apa_033.mp4,Apa,2-hand,train
+Apa__0034,raw_video/Apa/BISINDO_Apa_034.mp4,Apa,2-hand,train
+Apa__0035,raw_video/Apa/BISINDO_Apa_035.mp4,Apa,2-hand,train
+Apa__0036,raw_video/Apa/BISINDO_Apa_036.mp4,Apa,2-hand,train
+Apa__0037,raw_video/Apa/BISINDO_Apa_037.mp4,Apa,2-hand,train
+Apa__0038,raw_video/Apa/BISINDO_Apa_038.mp4,Apa,2-hand,train
+Apa__0039,raw_video/Apa/BISINDO_Apa_039.mp4,Apa,2-hand,test
+Apa__0040,raw_video/Apa/BISINDO_Apa_040.mp4,Apa,2-hand,train
+Apa__0041,raw_video/Apa/BISINDO_Apa_041.mp4,Apa,2-hand,train
+Apa__0042,raw_video/Apa/BISINDO_Apa_042.mp4,Apa,2-hand,train
+Apa__0043,raw_video/Apa/BISINDO_Apa_043.mp4,Apa,2-hand,test
+Apa__0044,raw_video/Apa/BISINDO_Apa_044.mp4,Apa,2-hand,train
+Apa__0045,raw_video/Apa/BISINDO_Apa_045.mp4,Apa,2-hand,train
+Apa__0046,raw_video/Apa/BISINDO_Apa_046.mp4,Apa,2-hand,train
+Apa__0047,raw_video/Apa/BISINDO_Apa_047.mp4,Apa,2-hand,train
+Apa__0048,raw_video/Apa/BISINDO_Apa_048.mp4,Apa,2-hand,train
+Apa__0049,raw_video/Apa/BISINDO_Apa_049.mp4,Apa,2-hand,train
+Apa__0050,raw_video/Apa/BISINDO_Apa_050.mp4,Apa,2-hand,test
+Apa Kabar__0001,raw_video/Apa Kabar/BISINDO_Apa Kabar_001.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0002,raw_video/Apa Kabar/BISINDO_Apa Kabar_002.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0003,raw_video/Apa Kabar/BISINDO_Apa Kabar_003.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0004,raw_video/Apa Kabar/BISINDO_Apa Kabar_004.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0005,raw_video/Apa Kabar/BISINDO_Apa Kabar_005.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0006,raw_video/Apa Kabar/BISINDO_Apa Kabar_006.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0007,raw_video/Apa Kabar/BISINDO_Apa Kabar_007.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0008,raw_video/Apa Kabar/BISINDO_Apa Kabar_008.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0009,raw_video/Apa Kabar/BISINDO_Apa Kabar_009.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0010,raw_video/Apa Kabar/BISINDO_Apa Kabar_010.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0011,raw_video/Apa Kabar/BISINDO_Apa Kabar_011.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0012,raw_video/Apa Kabar/BISINDO_Apa Kabar_012.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0013,raw_video/Apa Kabar/BISINDO_Apa Kabar_013.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0014,raw_video/Apa Kabar/BISINDO_Apa Kabar_014.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0015,raw_video/Apa Kabar/BISINDO_Apa Kabar_015.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0016,raw_video/Apa Kabar/BISINDO_Apa Kabar_016.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0017,raw_video/Apa Kabar/BISINDO_Apa Kabar_017.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0018,raw_video/Apa Kabar/BISINDO_Apa Kabar_018.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0019,raw_video/Apa Kabar/BISINDO_Apa Kabar_019.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0020,raw_video/Apa Kabar/BISINDO_Apa Kabar_020.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0021,raw_video/Apa Kabar/BISINDO_Apa Kabar_021.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0022,raw_video/Apa Kabar/BISINDO_Apa Kabar_022.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0023,raw_video/Apa Kabar/BISINDO_Apa Kabar_023.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0024,raw_video/Apa Kabar/BISINDO_Apa Kabar_024.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0025,raw_video/Apa Kabar/BISINDO_Apa Kabar_025.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0026,raw_video/Apa Kabar/BISINDO_Apa Kabar_026.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0027,raw_video/Apa Kabar/BISINDO_Apa Kabar_027.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0028,raw_video/Apa Kabar/BISINDO_Apa Kabar_028.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0029,raw_video/Apa Kabar/BISINDO_Apa Kabar_029.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0030,raw_video/Apa Kabar/BISINDO_Apa Kabar_030.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0031,raw_video/Apa Kabar/BISINDO_Apa Kabar_031.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0032,raw_video/Apa Kabar/BISINDO_Apa Kabar_032.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0033,raw_video/Apa Kabar/BISINDO_Apa Kabar_033.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0034,raw_video/Apa Kabar/BISINDO_Apa Kabar_034.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0035,raw_video/Apa Kabar/BISINDO_Apa Kabar_035.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0036,raw_video/Apa Kabar/BISINDO_Apa Kabar_036.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0037,raw_video/Apa Kabar/BISINDO_Apa Kabar_037.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0038,raw_video/Apa Kabar/BISINDO_Apa Kabar_038.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0039,raw_video/Apa Kabar/BISINDO_Apa Kabar_039.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0040,raw_video/Apa Kabar/BISINDO_Apa Kabar_040.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0041,raw_video/Apa Kabar/BISINDO_Apa Kabar_041.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0042,raw_video/Apa Kabar/BISINDO_Apa Kabar_042.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0043,raw_video/Apa Kabar/BISINDO_Apa Kabar_043.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0044,raw_video/Apa Kabar/BISINDO_Apa Kabar_044.mp4,Apa Kabar,2-hand,test
+Apa Kabar__0045,raw_video/Apa Kabar/BISINDO_Apa Kabar_045.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0046,raw_video/Apa Kabar/BISINDO_Apa Kabar_046.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0047,raw_video/Apa Kabar/BISINDO_Apa Kabar_047.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0048,raw_video/Apa Kabar/BISINDO_Apa Kabar_048.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0049,raw_video/Apa Kabar/BISINDO_Apa Kabar_049.mp4,Apa Kabar,2-hand,train
+Apa Kabar__0050,raw_video/Apa Kabar/BISINDO_Apa Kabar_050.mp4,Apa Kabar,2-hand,train
+Bagaimana__0001,raw_video/Bagaimana/BISINDO_Bagaimana_001.mp4,Bagaimana,2-hand,train
+Bagaimana__0002,raw_video/Bagaimana/BISINDO_Bagaimana_002.mp4,Bagaimana,2-hand,train
+Bagaimana__0003,raw_video/Bagaimana/BISINDO_Bagaimana_003.mp4,Bagaimana,2-hand,train
+Bagaimana__0004,raw_video/Bagaimana/BISINDO_Bagaimana_004.mp4,Bagaimana,2-hand,train
+Bagaimana__0005,raw_video/Bagaimana/BISINDO_Bagaimana_005.mp4,Bagaimana,2-hand,test
+Bagaimana__0006,raw_video/Bagaimana/BISINDO_Bagaimana_006.mp4,Bagaimana,2-hand,train
+Bagaimana__0007,raw_video/Bagaimana/BISINDO_Bagaimana_007.mp4,Bagaimana,2-hand,train
+Bagaimana__0008,raw_video/Bagaimana/BISINDO_Bagaimana_008.mp4,Bagaimana,2-hand,test
+Bagaimana__0009,raw_video/Bagaimana/BISINDO_Bagaimana_009.mp4,Bagaimana,2-hand,train
+Bagaimana__0010,raw_video/Bagaimana/BISINDO_Bagaimana_010.mp4,Bagaimana,2-hand,train
+Bagaimana__0011,raw_video/Bagaimana/BISINDO_Bagaimana_011.mp4,Bagaimana,2-hand,train
+Bagaimana__0012,raw_video/Bagaimana/BISINDO_Bagaimana_012.mp4,Bagaimana,2-hand,train
+Bagaimana__0013,raw_video/Bagaimana/BISINDO_Bagaimana_013.mp4,Bagaimana,2-hand,train
+Bagaimana__0014,raw_video/Bagaimana/BISINDO_Bagaimana_014.mp4,Bagaimana,2-hand,train
+Bagaimana__0015,raw_video/Bagaimana/BISINDO_Bagaimana_015.mp4,Bagaimana,2-hand,train
+Bagaimana__0016,raw_video/Bagaimana/BISINDO_Bagaimana_016.mp4,Bagaimana,2-hand,train
+Bagaimana__0017,raw_video/Bagaimana/BISINDO_Bagaimana_017.mp4,Bagaimana,2-hand,test
+Bagaimana__0018,raw_video/Bagaimana/BISINDO_Bagaimana_018.mp4,Bagaimana,2-hand,train
+Bagaimana__0019,raw_video/Bagaimana/BISINDO_Bagaimana_019.mp4,Bagaimana,2-hand,train
+Bagaimana__0020,raw_video/Bagaimana/BISINDO_Bagaimana_020.mp4,Bagaimana,2-hand,train
+Bagaimana__0021,raw_video/Bagaimana/BISINDO_Bagaimana_021.mp4,Bagaimana,2-hand,train
+Bagaimana__0022,raw_video/Bagaimana/BISINDO_Bagaimana_022.mp4,Bagaimana,2-hand,train
+Bagaimana__0023,raw_video/Bagaimana/BISINDO_Bagaimana_023.mp4,Bagaimana,2-hand,train
+Bagaimana__0024,raw_video/Bagaimana/BISINDO_Bagaimana_024.mp4,Bagaimana,2-hand,train
+Bagaimana__0025,raw_video/Bagaimana/BISINDO_Bagaimana_025.mp4,Bagaimana,2-hand,train
+Bagaimana__0026,raw_video/Bagaimana/BISINDO_Bagaimana_026.mp4,Bagaimana,2-hand,train
+Bagaimana__0027,raw_video/Bagaimana/BISINDO_Bagaimana_027.mp4,Bagaimana,2-hand,train
+Bagaimana__0028,raw_video/Bagaimana/BISINDO_Bagaimana_028.mp4,Bagaimana,2-hand,test
+Bagaimana__0029,raw_video/Bagaimana/BISINDO_Bagaimana_029.mp4,Bagaimana,2-hand,train
+Bagaimana__0030,raw_video/Bagaimana/BISINDO_Bagaimana_030.mp4,Bagaimana,2-hand,train
+Bagaimana__0031,raw_video/Bagaimana/BISINDO_Bagaimana_031.mp4,Bagaimana,2-hand,train
+Bagaimana__0032,raw_video/Bagaimana/BISINDO_Bagaimana_032.mp4,Bagaimana,2-hand,train
+Bagaimana__0033,raw_video/Bagaimana/BISINDO_Bagaimana_033.mp4,Bagaimana,2-hand,test
+Bagaimana__0034,raw_video/Bagaimana/BISINDO_Bagaimana_034.mp4,Bagaimana,2-hand,train
+Bagaimana__0035,raw_video/Bagaimana/BISINDO_Bagaimana_035.mp4,Bagaimana,2-hand,test
+Bagaimana__0036,raw_video/Bagaimana/BISINDO_Bagaimana_036.mp4,Bagaimana,2-hand,train
+Bagaimana__0037,raw_video/Bagaimana/BISINDO_Bagaimana_037.mp4,Bagaimana,2-hand,train
+Bagaimana__0038,raw_video/Bagaimana/BISINDO_Bagaimana_038.mp4,Bagaimana,2-hand,train
+Bagaimana__0039,raw_video/Bagaimana/BISINDO_Bagaimana_039.mp4,Bagaimana,2-hand,test
+Bagaimana__0040,raw_video/Bagaimana/BISINDO_Bagaimana_040.mp4,Bagaimana,2-hand,train
+Bagaimana__0041,raw_video/Bagaimana/BISINDO_Bagaimana_041.mp4,Bagaimana,2-hand,test
+Bagaimana__0042,raw_video/Bagaimana/BISINDO_Bagaimana_042.mp4,Bagaimana,2-hand,test
+Bagaimana__0043,raw_video/Bagaimana/BISINDO_Bagaimana_043.mp4,Bagaimana,2-hand,train
+Bagaimana__0044,raw_video/Bagaimana/BISINDO_Bagaimana_044.mp4,Bagaimana,2-hand,train
+Bagaimana__0045,raw_video/Bagaimana/BISINDO_Bagaimana_045.mp4,Bagaimana,2-hand,train
+Bagaimana__0046,raw_video/Bagaimana/BISINDO_Bagaimana_046.mp4,Bagaimana,2-hand,train
+Bagaimana__0047,raw_video/Bagaimana/BISINDO_Bagaimana_047.mp4,Bagaimana,2-hand,train
+Bagaimana__0048,raw_video/Bagaimana/BISINDO_Bagaimana_048.mp4,Bagaimana,2-hand,test
+Bagaimana__0049,raw_video/Bagaimana/BISINDO_Bagaimana_049.mp4,Bagaimana,2-hand,train
+Bagaimana__0050,raw_video/Bagaimana/BISINDO_Bagaimana_050.mp4,Bagaimana,2-hand,train
+Baik__0001,raw_video/Baik/BISINDO_Baik_001.mp4,Baik,2-hand,train
+Baik__0002,raw_video/Baik/BISINDO_Baik_002.mp4,Baik,2-hand,test
+Baik__0003,raw_video/Baik/BISINDO_Baik_003.mp4,Baik,2-hand,train
+Baik__0004,raw_video/Baik/BISINDO_Baik_004.mp4,Baik,2-hand,train
+Baik__0005,raw_video/Baik/BISINDO_Baik_005.mp4,Baik,2-hand,train
+Baik__0006,raw_video/Baik/BISINDO_Baik_006.mp4,Baik,2-hand,train
+Baik__0007,raw_video/Baik/BISINDO_Baik_007.mp4,Baik,2-hand,test
+Baik__0008,raw_video/Baik/BISINDO_Baik_008.mp4,Baik,2-hand,train
+Baik__0009,raw_video/Baik/BISINDO_Baik_009.mp4,Baik,2-hand,train
+Baik__0010,raw_video/Baik/BISINDO_Baik_010.mp4,Baik,2-hand,train
+Baik__0011,raw_video/Baik/BISINDO_Baik_011.mp4,Baik,2-hand,train
+Baik__0012,raw_video/Baik/BISINDO_Baik_012.mp4,Baik,2-hand,train
+Baik__0013,raw_video/Baik/BISINDO_Baik_013.mp4,Baik,2-hand,test
+Baik__0014,raw_video/Baik/BISINDO_Baik_014.mp4,Baik,2-hand,train
+Baik__0015,raw_video/Baik/BISINDO_Baik_015.mp4,Baik,2-hand,test
+Baik__0016,raw_video/Baik/BISINDO_Baik_016.mp4,Baik,2-hand,train
+Baik__0017,raw_video/Baik/BISINDO_Baik_017.mp4,Baik,2-hand,train
+Baik__0018,raw_video/Baik/BISINDO_Baik_018.mp4,Baik,2-hand,train
+Baik__0019,raw_video/Baik/BISINDO_Baik_019.mp4,Baik,2-hand,train
+Baik__0020,raw_video/Baik/BISINDO_Baik_020.mp4,Baik,2-hand,train
+Baik__0021,raw_video/Baik/BISINDO_Baik_021.mp4,Baik,2-hand,train
+Baik__0022,raw_video/Baik/BISINDO_Baik_022.mp4,Baik,2-hand,test
+Baik__0023,raw_video/Baik/BISINDO_Baik_023.mp4,Baik,2-hand,train
+Baik__0024,raw_video/Baik/BISINDO_Baik_024.mp4,Baik,2-hand,train
+Baik__0025,raw_video/Baik/BISINDO_Baik_025.mp4,Baik,2-hand,train
+Baik__0026,raw_video/Baik/BISINDO_Baik_026.mp4,Baik,2-hand,train
+Baik__0027,raw_video/Baik/BISINDO_Baik_027.mp4,Baik,2-hand,train
+Baik__0028,raw_video/Baik/BISINDO_Baik_028.mp4,Baik,2-hand,test
+Baik__0029,raw_video/Baik/BISINDO_Baik_029.mp4,Baik,2-hand,test
+Baik__0030,raw_video/Baik/BISINDO_Baik_030.mp4,Baik,2-hand,train
+Baik__0031,raw_video/Baik/BISINDO_Baik_031.mp4,Baik,2-hand,train
+Baik__0032,raw_video/Baik/BISINDO_Baik_032.mp4,Baik,2-hand,test
+Baik__0033,raw_video/Baik/BISINDO_Baik_033.mp4,Baik,2-hand,train
+Baik__0034,raw_video/Baik/BISINDO_Baik_034.mp4,Baik,2-hand,train
+Baik__0035,raw_video/Baik/BISINDO_Baik_035.mp4,Baik,2-hand,train
+Baik__0036,raw_video/Baik/BISINDO_Baik_036.mp4,Baik,2-hand,test
+Baik__0037,raw_video/Baik/BISINDO_Baik_037.mp4,Baik,2-hand,train
+Baik__0038,raw_video/Baik/BISINDO_Baik_038.mp4,Baik,2-hand,train
+Baik__0039,raw_video/Baik/BISINDO_Baik_039.mp4,Baik,2-hand,train
+Baik__0040,raw_video/Baik/BISINDO_Baik_040.mp4,Baik,2-hand,train
+Baik__0041,raw_video/Baik/BISINDO_Baik_041.mp4,Baik,2-hand,train
+Baik__0042,raw_video/Baik/BISINDO_Baik_042.mp4,Baik,2-hand,train
+Baik__0043,raw_video/Baik/BISINDO_Baik_043.mp4,Baik,2-hand,test
+Baik__0044,raw_video/Baik/BISINDO_Baik_044.mp4,Baik,2-hand,train
+Baik__0045,raw_video/Baik/BISINDO_Baik_045.mp4,Baik,2-hand,train
+Baik__0046,raw_video/Baik/BISINDO_Baik_046.mp4,Baik,2-hand,train
+Baik__0047,raw_video/Baik/BISINDO_Baik_047.mp4,Baik,2-hand,train
+Baik__0048,raw_video/Baik/BISINDO_Baik_048.mp4,Baik,2-hand,train
+Baik__0049,raw_video/Baik/BISINDO_Baik_049.mp4,Baik,2-hand,train
+Baik__0050,raw_video/Baik/BISINDO_Baik_050.mp4,Baik,2-hand,train
+Belajar__0001,raw_video/Belajar/BISINDO_Belajar_001.mp4,Belajar,2-hand,train
+Belajar__0002,raw_video/Belajar/BISINDO_Belajar_002.mp4,Belajar,2-hand,test
+Belajar__0003,raw_video/Belajar/BISINDO_Belajar_003.mp4,Belajar,2-hand,test
+Belajar__0004,raw_video/Belajar/BISINDO_Belajar_004.mp4,Belajar,2-hand,train
+Belajar__0005,raw_video/Belajar/BISINDO_Belajar_005.mp4,Belajar,2-hand,train
+Belajar__0006,raw_video/Belajar/BISINDO_Belajar_006.mp4,Belajar,2-hand,train
+Belajar__0007,raw_video/Belajar/BISINDO_Belajar_007.mp4,Belajar,2-hand,train
+Belajar__0008,raw_video/Belajar/BISINDO_Belajar_008.mp4,Belajar,2-hand,train
+Belajar__0009,raw_video/Belajar/BISINDO_Belajar_009.mp4,Belajar,2-hand,train
+Belajar__0010,raw_video/Belajar/BISINDO_Belajar_010.mp4,Belajar,2-hand,train
+Belajar__0011,raw_video/Belajar/BISINDO_Belajar_011.mp4,Belajar,2-hand,train
+Belajar__0012,raw_video/Belajar/BISINDO_Belajar_012.mp4,Belajar,2-hand,train
+Belajar__0013,raw_video/Belajar/BISINDO_Belajar_013.mp4,Belajar,2-hand,train
+Belajar__0014,raw_video/Belajar/BISINDO_Belajar_014.mp4,Belajar,2-hand,train
+Belajar__0015,raw_video/Belajar/BISINDO_Belajar_015.mp4,Belajar,2-hand,train
+Belajar__0016,raw_video/Belajar/BISINDO_Belajar_016.mp4,Belajar,2-hand,train
+Belajar__0017,raw_video/Belajar/BISINDO_Belajar_017.mp4,Belajar,2-hand,test
+Belajar__0018,raw_video/Belajar/BISINDO_Belajar_018.mp4,Belajar,2-hand,train
+Belajar__0019,raw_video/Belajar/BISINDO_Belajar_019.mp4,Belajar,2-hand,train
+Belajar__0020,raw_video/Belajar/BISINDO_Belajar_020.mp4,Belajar,2-hand,train
+Belajar__0021,raw_video/Belajar/BISINDO_Belajar_021.mp4,Belajar,2-hand,train
+Belajar__0022,raw_video/Belajar/BISINDO_Belajar_022.mp4,Belajar,2-hand,train
+Belajar__0023,raw_video/Belajar/BISINDO_Belajar_023.mp4,Belajar,2-hand,test
+Belajar__0024,raw_video/Belajar/BISINDO_Belajar_024.mp4,Belajar,2-hand,train
+Belajar__0025,raw_video/Belajar/BISINDO_Belajar_025.mp4,Belajar,2-hand,train
+Belajar__0026,raw_video/Belajar/BISINDO_Belajar_026.mp4,Belajar,2-hand,train
+Belajar__0027,raw_video/Belajar/BISINDO_Belajar_027.mp4,Belajar,2-hand,train
+Belajar__0028,raw_video/Belajar/BISINDO_Belajar_028.mp4,Belajar,2-hand,test
+Belajar__0029,raw_video/Belajar/BISINDO_Belajar_029.mp4,Belajar,2-hand,train
+Belajar__0030,raw_video/Belajar/BISINDO_Belajar_030.mp4,Belajar,2-hand,train
+Belajar__0031,raw_video/Belajar/BISINDO_Belajar_031.mp4,Belajar,2-hand,train
+Belajar__0032,raw_video/Belajar/BISINDO_Belajar_032.mp4,Belajar,2-hand,test
+Belajar__0033,raw_video/Belajar/BISINDO_Belajar_033.mp4,Belajar,2-hand,train
+Belajar__0034,raw_video/Belajar/BISINDO_Belajar_034.mp4,Belajar,2-hand,train
+Belajar__0035,raw_video/Belajar/BISINDO_Belajar_035.mp4,Belajar,2-hand,train
+Belajar__0036,raw_video/Belajar/BISINDO_Belajar_036.mp4,Belajar,2-hand,train
+Belajar__0037,raw_video/Belajar/BISINDO_Belajar_037.mp4,Belajar,2-hand,test
+Belajar__0038,raw_video/Belajar/BISINDO_Belajar_038.mp4,Belajar,2-hand,train
+Belajar__0039,raw_video/Belajar/BISINDO_Belajar_039.mp4,Belajar,2-hand,train
+Belajar__0040,raw_video/Belajar/BISINDO_Belajar_040.mp4,Belajar,2-hand,train
+Belajar__0041,raw_video/Belajar/BISINDO_Belajar_041.mp4,Belajar,2-hand,train
+Belajar__0042,raw_video/Belajar/BISINDO_Belajar_042.mp4,Belajar,2-hand,train
+Belajar__0043,raw_video/Belajar/BISINDO_Belajar_043.mp4,Belajar,2-hand,train
+Belajar__0044,raw_video/Belajar/BISINDO_Belajar_044.mp4,Belajar,2-hand,train
+Belajar__0045,raw_video/Belajar/BISINDO_Belajar_045.mp4,Belajar,2-hand,train
+Belajar__0046,raw_video/Belajar/BISINDO_Belajar_046.mp4,Belajar,2-hand,test
+Belajar__0047,raw_video/Belajar/BISINDO_Belajar_047.mp4,Belajar,2-hand,train
+Belajar__0048,raw_video/Belajar/BISINDO_Belajar_048.mp4,Belajar,2-hand,test
+Belajar__0049,raw_video/Belajar/BISINDO_Belajar_049.mp4,Belajar,2-hand,train
+Belajar__0050,raw_video/Belajar/BISINDO_Belajar_050.mp4,Belajar,2-hand,test
+Berapa__0001,raw_video/Berapa/BISINDO_Berapa_001.mp4,Berapa,1-hand,test
+Berapa__0002,raw_video/Berapa/BISINDO_Berapa_002.mp4,Berapa,1-hand,train
+Berapa__0003,raw_video/Berapa/BISINDO_Berapa_003.mp4,Berapa,1-hand,train
+Berapa__0004,raw_video/Berapa/BISINDO_Berapa_004.mp4,Berapa,1-hand,train
+Berapa__0005,raw_video/Berapa/BISINDO_Berapa_005.mp4,Berapa,1-hand,train
+Berapa__0006,raw_video/Berapa/BISINDO_Berapa_006.mp4,Berapa,1-hand,train
+Berapa__0007,raw_video/Berapa/BISINDO_Berapa_007.mp4,Berapa,1-hand,train
+Berapa__0008,raw_video/Berapa/BISINDO_Berapa_008.mp4,Berapa,1-hand,train
+Berapa__0009,raw_video/Berapa/BISINDO_Berapa_009.mp4,Berapa,1-hand,train
+Berapa__0010,raw_video/Berapa/BISINDO_Berapa_010.mp4,Berapa,1-hand,train
+Berapa__0011,raw_video/Berapa/BISINDO_Berapa_011.mp4,Berapa,1-hand,test
+Berapa__0012,raw_video/Berapa/BISINDO_Berapa_012.mp4,Berapa,1-hand,train
+Berapa__0013,raw_video/Berapa/BISINDO_Berapa_013.mp4,Berapa,1-hand,train
+Berapa__0014,raw_video/Berapa/BISINDO_Berapa_014.mp4,Berapa,1-hand,train
+Berapa__0015,raw_video/Berapa/BISINDO_Berapa_015.mp4,Berapa,1-hand,train
+Berapa__0016,raw_video/Berapa/BISINDO_Berapa_016.mp4,Berapa,1-hand,train
+Berapa__0017,raw_video/Berapa/BISINDO_Berapa_017.mp4,Berapa,1-hand,train
+Berapa__0018,raw_video/Berapa/BISINDO_Berapa_018.mp4,Berapa,1-hand,test
+Berapa__0019,raw_video/Berapa/BISINDO_Berapa_019.mp4,Berapa,1-hand,train
+Berapa__0020,raw_video/Berapa/BISINDO_Berapa_020.mp4,Berapa,1-hand,train
+Berapa__0021,raw_video/Berapa/BISINDO_Berapa_021.mp4,Berapa,1-hand,train
+Berapa__0022,raw_video/Berapa/BISINDO_Berapa_022.mp4,Berapa,1-hand,train
+Berapa__0023,raw_video/Berapa/BISINDO_Berapa_023.mp4,Berapa,1-hand,train
+Berapa__0024,raw_video/Berapa/BISINDO_Berapa_024.mp4,Berapa,1-hand,train
+Berapa__0025,raw_video/Berapa/BISINDO_Berapa_025.mp4,Berapa,1-hand,test
+Berapa__0026,raw_video/Berapa/BISINDO_Berapa_026.mp4,Berapa,1-hand,train
+Berapa__0027,raw_video/Berapa/BISINDO_Berapa_027.mp4,Berapa,1-hand,train
+Berapa__0028,raw_video/Berapa/BISINDO_Berapa_028.mp4,Berapa,1-hand,test
+Berapa__0029,raw_video/Berapa/BISINDO_Berapa_029.mp4,Berapa,1-hand,train
+Berapa__0030,raw_video/Berapa/BISINDO_Berapa_030.mp4,Berapa,1-hand,train
+Berapa__0031,raw_video/Berapa/BISINDO_Berapa_031.mp4,Berapa,1-hand,train
+Berapa__0032,raw_video/Berapa/BISINDO_Berapa_032.mp4,Berapa,1-hand,train
+Berapa__0033,raw_video/Berapa/BISINDO_Berapa_033.mp4,Berapa,1-hand,test
+Berapa__0034,raw_video/Berapa/BISINDO_Berapa_034.mp4,Berapa,1-hand,train
+Berapa__0035,raw_video/Berapa/BISINDO_Berapa_035.mp4,Berapa,1-hand,train
+Berapa__0036,raw_video/Berapa/BISINDO_Berapa_036.mp4,Berapa,1-hand,train
+Berapa__0037,raw_video/Berapa/BISINDO_Berapa_037.mp4,Berapa,1-hand,train
+Berapa__0038,raw_video/Berapa/BISINDO_Berapa_038.mp4,Berapa,1-hand,train
+Berapa__0039,raw_video/Berapa/BISINDO_Berapa_039.mp4,Berapa,1-hand,test
+Berapa__0040,raw_video/Berapa/BISINDO_Berapa_040.mp4,Berapa,1-hand,test
+Berapa__0041,raw_video/Berapa/BISINDO_Berapa_041.mp4,Berapa,1-hand,test
+Berapa__0042,raw_video/Berapa/BISINDO_Berapa_042.mp4,Berapa,1-hand,train
+Berapa__0043,raw_video/Berapa/BISINDO_Berapa_043.mp4,Berapa,1-hand,train
+Berapa__0044,raw_video/Berapa/BISINDO_Berapa_044.mp4,Berapa,1-hand,train
+Berapa__0045,raw_video/Berapa/BISINDO_Berapa_045.mp4,Berapa,1-hand,train
+Berapa__0046,raw_video/Berapa/BISINDO_Berapa_046.mp4,Berapa,1-hand,train
+Berapa__0047,raw_video/Berapa/BISINDO_Berapa_047.mp4,Berapa,1-hand,train
+Berapa__0048,raw_video/Berapa/BISINDO_Berapa_048.mp4,Berapa,1-hand,test
+Berapa__0049,raw_video/Berapa/BISINDO_Berapa_049.mp4,Berapa,1-hand,train
+Berapa__0050,raw_video/Berapa/BISINDO_Berapa_050.mp4,Berapa,1-hand,train
+Berdiri__0001,raw_video/Berdiri/BISINDO_Berdiri_001.mp4,Berdiri,2-hand,train
+Berdiri__0002,raw_video/Berdiri/BISINDO_Berdiri_002.mp4,Berdiri,2-hand,test
+Berdiri__0003,raw_video/Berdiri/BISINDO_Berdiri_003.mp4,Berdiri,2-hand,train
+Berdiri__0004,raw_video/Berdiri/BISINDO_Berdiri_004.mp4,Berdiri,2-hand,test
+Berdiri__0005,raw_video/Berdiri/BISINDO_Berdiri_005.mp4,Berdiri,2-hand,train
+Berdiri__0006,raw_video/Berdiri/BISINDO_Berdiri_006.mp4,Berdiri,2-hand,train
+Berdiri__0007,raw_video/Berdiri/BISINDO_Berdiri_007.mp4,Berdiri,2-hand,train
+Berdiri__0008,raw_video/Berdiri/BISINDO_Berdiri_008.mp4,Berdiri,2-hand,train
+Berdiri__0009,raw_video/Berdiri/BISINDO_Berdiri_009.mp4,Berdiri,2-hand,train
+Berdiri__0010,raw_video/Berdiri/BISINDO_Berdiri_010.mp4,Berdiri,2-hand,train
+Berdiri__0011,raw_video/Berdiri/BISINDO_Berdiri_011.mp4,Berdiri,2-hand,train
+Berdiri__0012,raw_video/Berdiri/BISINDO_Berdiri_012.mp4,Berdiri,2-hand,train
+Berdiri__0013,raw_video/Berdiri/BISINDO_Berdiri_013.mp4,Berdiri,2-hand,train
+Berdiri__0014,raw_video/Berdiri/BISINDO_Berdiri_014.mp4,Berdiri,2-hand,test
+Berdiri__0015,raw_video/Berdiri/BISINDO_Berdiri_015.mp4,Berdiri,2-hand,train
+Berdiri__0016,raw_video/Berdiri/BISINDO_Berdiri_016.mp4,Berdiri,2-hand,test
+Berdiri__0017,raw_video/Berdiri/BISINDO_Berdiri_017.mp4,Berdiri,2-hand,train
+Berdiri__0018,raw_video/Berdiri/BISINDO_Berdiri_018.mp4,Berdiri,2-hand,train
+Berdiri__0019,raw_video/Berdiri/BISINDO_Berdiri_019.mp4,Berdiri,2-hand,train
+Berdiri__0020,raw_video/Berdiri/BISINDO_Berdiri_020.mp4,Berdiri,2-hand,train
+Berdiri__0021,raw_video/Berdiri/BISINDO_Berdiri_021.mp4,Berdiri,2-hand,test
+Berdiri__0022,raw_video/Berdiri/BISINDO_Berdiri_022.mp4,Berdiri,2-hand,train
+Berdiri__0023,raw_video/Berdiri/BISINDO_Berdiri_023.mp4,Berdiri,2-hand,train
+Berdiri__0024,raw_video/Berdiri/BISINDO_Berdiri_024.mp4,Berdiri,2-hand,train
+Berdiri__0025,raw_video/Berdiri/BISINDO_Berdiri_025.mp4,Berdiri,2-hand,train
+Berdiri__0026,raw_video/Berdiri/BISINDO_Berdiri_026.mp4,Berdiri,2-hand,train
+Berdiri__0027,raw_video/Berdiri/BISINDO_Berdiri_027.mp4,Berdiri,2-hand,train
+Berdiri__0028,raw_video/Berdiri/BISINDO_Berdiri_028.mp4,Berdiri,2-hand,train
+Berdiri__0029,raw_video/Berdiri/BISINDO_Berdiri_029.mp4,Berdiri,2-hand,train
+Berdiri__0030,raw_video/Berdiri/BISINDO_Berdiri_030.mp4,Berdiri,2-hand,train
+Berdiri__0031,raw_video/Berdiri/BISINDO_Berdiri_031.mp4,Berdiri,2-hand,train
+Berdiri__0032,raw_video/Berdiri/BISINDO_Berdiri_032.mp4,Berdiri,2-hand,train
+Berdiri__0033,raw_video/Berdiri/BISINDO_Berdiri_033.mp4,Berdiri,2-hand,test
+Berdiri__0034,raw_video/Berdiri/BISINDO_Berdiri_034.mp4,Berdiri,2-hand,train
+Berdiri__0035,raw_video/Berdiri/BISINDO_Berdiri_035.mp4,Berdiri,2-hand,test
+Berdiri__0036,raw_video/Berdiri/BISINDO_Berdiri_036.mp4,Berdiri,2-hand,test
+Berdiri__0037,raw_video/Berdiri/BISINDO_Berdiri_037.mp4,Berdiri,2-hand,train
+Berdiri__0038,raw_video/Berdiri/BISINDO_Berdiri_038.mp4,Berdiri,2-hand,train
+Berdiri__0039,raw_video/Berdiri/BISINDO_Berdiri_039.mp4,Berdiri,2-hand,train
+Berdiri__0040,raw_video/Berdiri/BISINDO_Berdiri_040.mp4,Berdiri,2-hand,train
+Berdiri__0041,raw_video/Berdiri/BISINDO_Berdiri_041.mp4,Berdiri,2-hand,test
+Berdiri__0042,raw_video/Berdiri/BISINDO_Berdiri_042.mp4,Berdiri,2-hand,train
+Berdiri__0043,raw_video/Berdiri/BISINDO_Berdiri_043.mp4,Berdiri,2-hand,train
+Berdiri__0044,raw_video/Berdiri/BISINDO_Berdiri_044.mp4,Berdiri,2-hand,train
+Berdiri__0045,raw_video/Berdiri/BISINDO_Berdiri_045.mp4,Berdiri,2-hand,test
+Berdiri__0046,raw_video/Berdiri/BISINDO_Berdiri_046.mp4,Berdiri,2-hand,train
+Berdiri__0047,raw_video/Berdiri/BISINDO_Berdiri_047.mp4,Berdiri,2-hand,train
+Berdiri__0048,raw_video/Berdiri/BISINDO_Berdiri_048.mp4,Berdiri,2-hand,train
+Berdiri__0049,raw_video/Berdiri/BISINDO_Berdiri_049.mp4,Berdiri,2-hand,train
+Berdiri__0050,raw_video/Berdiri/BISINDO_Berdiri_050.mp4,Berdiri,2-hand,train
+Bingung__0001,raw_video/Bingung/BISINDO_Bingung_001.mp4,Bingung,2-hand,train
+Bingung__0002,raw_video/Bingung/BISINDO_Bingung_002.mp4,Bingung,2-hand,train
+Bingung__0003,raw_video/Bingung/BISINDO_Bingung_003.mp4,Bingung,2-hand,test
+Bingung__0004,raw_video/Bingung/BISINDO_Bingung_004.mp4,Bingung,2-hand,train
+Bingung__0005,raw_video/Bingung/BISINDO_Bingung_005.mp4,Bingung,2-hand,train
+Bingung__0006,raw_video/Bingung/BISINDO_Bingung_006.mp4,Bingung,2-hand,train
+Bingung__0007,raw_video/Bingung/BISINDO_Bingung_007.mp4,Bingung,2-hand,train
+Bingung__0008,raw_video/Bingung/BISINDO_Bingung_008.mp4,Bingung,2-hand,train
+Bingung__0009,raw_video/Bingung/BISINDO_Bingung_009.mp4,Bingung,2-hand,train
+Bingung__0010,raw_video/Bingung/BISINDO_Bingung_010.mp4,Bingung,2-hand,train
+Bingung__0011,raw_video/Bingung/BISINDO_Bingung_011.mp4,Bingung,2-hand,train
+Bingung__0012,raw_video/Bingung/BISINDO_Bingung_012.mp4,Bingung,2-hand,train
+Bingung__0013,raw_video/Bingung/BISINDO_Bingung_013.mp4,Bingung,2-hand,train
+Bingung__0014,raw_video/Bingung/BISINDO_Bingung_014.mp4,Bingung,2-hand,train
+Bingung__0015,raw_video/Bingung/BISINDO_Bingung_015.mp4,Bingung,2-hand,train
+Bingung__0016,raw_video/Bingung/BISINDO_Bingung_016.mp4,Bingung,2-hand,train
+Bingung__0017,raw_video/Bingung/BISINDO_Bingung_017.mp4,Bingung,2-hand,train
+Bingung__0018,raw_video/Bingung/BISINDO_Bingung_018.mp4,Bingung,2-hand,test
+Bingung__0019,raw_video/Bingung/BISINDO_Bingung_019.mp4,Bingung,2-hand,train
+Bingung__0020,raw_video/Bingung/BISINDO_Bingung_020.mp4,Bingung,2-hand,train
+Bingung__0021,raw_video/Bingung/BISINDO_Bingung_021.mp4,Bingung,2-hand,test
+Bingung__0022,raw_video/Bingung/BISINDO_Bingung_022.mp4,Bingung,2-hand,train
+Bingung__0023,raw_video/Bingung/BISINDO_Bingung_023.mp4,Bingung,2-hand,test
+Bingung__0024,raw_video/Bingung/BISINDO_Bingung_024.mp4,Bingung,2-hand,train
+Bingung__0025,raw_video/Bingung/BISINDO_Bingung_025.mp4,Bingung,2-hand,test
+Bingung__0026,raw_video/Bingung/BISINDO_Bingung_026.mp4,Bingung,2-hand,train
+Bingung__0027,raw_video/Bingung/BISINDO_Bingung_027.mp4,Bingung,2-hand,train
+Bingung__0028,raw_video/Bingung/BISINDO_Bingung_028.mp4,Bingung,2-hand,train
+Bingung__0029,raw_video/Bingung/BISINDO_Bingung_029.mp4,Bingung,2-hand,train
+Bingung__0030,raw_video/Bingung/BISINDO_Bingung_030.mp4,Bingung,2-hand,train
+Bingung__0031,raw_video/Bingung/BISINDO_Bingung_031.mp4,Bingung,2-hand,test
+Bingung__0032,raw_video/Bingung/BISINDO_Bingung_032.mp4,Bingung,2-hand,test
+Bingung__0033,raw_video/Bingung/BISINDO_Bingung_033.mp4,Bingung,2-hand,test
+Bingung__0034,raw_video/Bingung/BISINDO_Bingung_034.mp4,Bingung,2-hand,train
+Bingung__0035,raw_video/Bingung/BISINDO_Bingung_035.mp4,Bingung,2-hand,test
+Bingung__0036,raw_video/Bingung/BISINDO_Bingung_036.mp4,Bingung,2-hand,train
+Bingung__0037,raw_video/Bingung/BISINDO_Bingung_037.mp4,Bingung,2-hand,train
+Bingung__0038,raw_video/Bingung/BISINDO_Bingung_038.mp4,Bingung,2-hand,train
+Bingung__0039,raw_video/Bingung/BISINDO_Bingung_039.mp4,Bingung,2-hand,train
+Bingung__0040,raw_video/Bingung/BISINDO_Bingung_040.mp4,Bingung,2-hand,train
+Bingung__0041,raw_video/Bingung/BISINDO_Bingung_041.mp4,Bingung,2-hand,train
+Bingung__0042,raw_video/Bingung/BISINDO_Bingung_042.mp4,Bingung,2-hand,train
+Bingung__0043,raw_video/Bingung/BISINDO_Bingung_043.mp4,Bingung,2-hand,train
+Bingung__0044,raw_video/Bingung/BISINDO_Bingung_044.mp4,Bingung,2-hand,train
+Bingung__0045,raw_video/Bingung/BISINDO_Bingung_045.mp4,Bingung,2-hand,train
+Bingung__0046,raw_video/Bingung/BISINDO_Bingung_046.mp4,Bingung,2-hand,train
+Bingung__0047,raw_video/Bingung/BISINDO_Bingung_047.mp4,Bingung,2-hand,train
+Bingung__0048,raw_video/Bingung/BISINDO_Bingung_048.mp4,Bingung,2-hand,test
+Bingung__0049,raw_video/Bingung/BISINDO_Bingung_049.mp4,Bingung,2-hand,train
+Bingung__0050,raw_video/Bingung/BISINDO_Bingung_050.mp4,Bingung,2-hand,train
+Dia__0001,raw_video/Dia/BISINDO_Dia_001.mp4,Dia,1-hand,train
+Dia__0002,raw_video/Dia/BISINDO_Dia_002.mp4,Dia,1-hand,train
+Dia__0003,raw_video/Dia/BISINDO_Dia_003.mp4,Dia,1-hand,train
+Dia__0004,raw_video/Dia/BISINDO_Dia_004.mp4,Dia,1-hand,train
+Dia__0005,raw_video/Dia/BISINDO_Dia_005.mp4,Dia,1-hand,train
+Dia__0006,raw_video/Dia/BISINDO_Dia_006.mp4,Dia,1-hand,test
+Dia__0007,raw_video/Dia/BISINDO_Dia_007.mp4,Dia,1-hand,train
+Dia__0008,raw_video/Dia/BISINDO_Dia_008.mp4,Dia,1-hand,train
+Dia__0009,raw_video/Dia/BISINDO_Dia_009.mp4,Dia,1-hand,train
+Dia__0010,raw_video/Dia/BISINDO_Dia_010.mp4,Dia,1-hand,train
+Dia__0011,raw_video/Dia/BISINDO_Dia_011.mp4,Dia,1-hand,train
+Dia__0012,raw_video/Dia/BISINDO_Dia_012.mp4,Dia,1-hand,train
+Dia__0013,raw_video/Dia/BISINDO_Dia_013.mp4,Dia,1-hand,train
+Dia__0014,raw_video/Dia/BISINDO_Dia_014.mp4,Dia,1-hand,train
+Dia__0015,raw_video/Dia/BISINDO_Dia_015.mp4,Dia,1-hand,test
+Dia__0016,raw_video/Dia/BISINDO_Dia_016.mp4,Dia,1-hand,train
+Dia__0017,raw_video/Dia/BISINDO_Dia_017.mp4,Dia,1-hand,train
+Dia__0018,raw_video/Dia/BISINDO_Dia_018.mp4,Dia,1-hand,train
+Dia__0019,raw_video/Dia/BISINDO_Dia_019.mp4,Dia,1-hand,train
+Dia__0020,raw_video/Dia/BISINDO_Dia_020.mp4,Dia,1-hand,train
+Dia__0021,raw_video/Dia/BISINDO_Dia_021.mp4,Dia,1-hand,train
+Dia__0022,raw_video/Dia/BISINDO_Dia_022.mp4,Dia,1-hand,test
+Dia__0023,raw_video/Dia/BISINDO_Dia_023.mp4,Dia,1-hand,train
+Dia__0024,raw_video/Dia/BISINDO_Dia_024.mp4,Dia,1-hand,train
+Dia__0025,raw_video/Dia/BISINDO_Dia_025.mp4,Dia,1-hand,test
+Dia__0026,raw_video/Dia/BISINDO_Dia_026.mp4,Dia,1-hand,train
+Dia__0027,raw_video/Dia/BISINDO_Dia_027.mp4,Dia,1-hand,train
+Dia__0028,raw_video/Dia/BISINDO_Dia_028.mp4,Dia,1-hand,train
+Dia__0029,raw_video/Dia/BISINDO_Dia_029.mp4,Dia,1-hand,train
+Dia__0030,raw_video/Dia/BISINDO_Dia_030.mp4,Dia,1-hand,train
+Dia__0031,raw_video/Dia/BISINDO_Dia_031.mp4,Dia,1-hand,train
+Dia__0032,raw_video/Dia/BISINDO_Dia_032.mp4,Dia,1-hand,train
+Dia__0033,raw_video/Dia/BISINDO_Dia_033.mp4,Dia,1-hand,test
+Dia__0034,raw_video/Dia/BISINDO_Dia_034.mp4,Dia,1-hand,train
+Dia__0035,raw_video/Dia/BISINDO_Dia_035.mp4,Dia,1-hand,train
+Dia__0036,raw_video/Dia/BISINDO_Dia_036.mp4,Dia,1-hand,train
+Dia__0037,raw_video/Dia/BISINDO_Dia_037.mp4,Dia,1-hand,test
+Dia__0038,raw_video/Dia/BISINDO_Dia_038.mp4,Dia,1-hand,train
+Dia__0039,raw_video/Dia/BISINDO_Dia_039.mp4,Dia,1-hand,train
+Dia__0040,raw_video/Dia/BISINDO_Dia_040.mp4,Dia,1-hand,train
+Dia__0041,raw_video/Dia/BISINDO_Dia_041.mp4,Dia,1-hand,train
+Dia__0042,raw_video/Dia/BISINDO_Dia_042.mp4,Dia,1-hand,test
+Dia__0043,raw_video/Dia/BISINDO_Dia_043.mp4,Dia,1-hand,test
+Dia__0044,raw_video/Dia/BISINDO_Dia_044.mp4,Dia,1-hand,train
+Dia__0045,raw_video/Dia/BISINDO_Dia_045.mp4,Dia,1-hand,train
+Dia__0046,raw_video/Dia/BISINDO_Dia_046.mp4,Dia,1-hand,train
+Dia__0047,raw_video/Dia/BISINDO_Dia_047.mp4,Dia,1-hand,train
+Dia__0048,raw_video/Dia/BISINDO_Dia_048.mp4,Dia,1-hand,test
+Dia__0049,raw_video/Dia/BISINDO_Dia_049.mp4,Dia,1-hand,train
+Dia__0050,raw_video/Dia/BISINDO_Dia_050.mp4,Dia,1-hand,test
+Dimana__0001,raw_video/Dimana/BISINDO_Dimana_001.mp4,Dimana,1-hand,train
+Dimana__0002,raw_video/Dimana/BISINDO_Dimana_002.mp4,Dimana,1-hand,train
+Dimana__0003,raw_video/Dimana/BISINDO_Dimana_003.mp4,Dimana,1-hand,train
+Dimana__0004,raw_video/Dimana/BISINDO_Dimana_004.mp4,Dimana,1-hand,train
+Dimana__0005,raw_video/Dimana/BISINDO_Dimana_005.mp4,Dimana,1-hand,test
+Dimana__0006,raw_video/Dimana/BISINDO_Dimana_006.mp4,Dimana,1-hand,train
+Dimana__0007,raw_video/Dimana/BISINDO_Dimana_007.mp4,Dimana,1-hand,train
+Dimana__0008,raw_video/Dimana/BISINDO_Dimana_008.mp4,Dimana,1-hand,train
+Dimana__0009,raw_video/Dimana/BISINDO_Dimana_009.mp4,Dimana,1-hand,train
+Dimana__0010,raw_video/Dimana/BISINDO_Dimana_010.mp4,Dimana,1-hand,train
+Dimana__0011,raw_video/Dimana/BISINDO_Dimana_011.mp4,Dimana,1-hand,train
+Dimana__0012,raw_video/Dimana/BISINDO_Dimana_012.mp4,Dimana,1-hand,train
+Dimana__0013,raw_video/Dimana/BISINDO_Dimana_013.mp4,Dimana,1-hand,train
+Dimana__0014,raw_video/Dimana/BISINDO_Dimana_014.mp4,Dimana,1-hand,test
+Dimana__0015,raw_video/Dimana/BISINDO_Dimana_015.mp4,Dimana,1-hand,train
+Dimana__0016,raw_video/Dimana/BISINDO_Dimana_016.mp4,Dimana,1-hand,test
+Dimana__0017,raw_video/Dimana/BISINDO_Dimana_017.mp4,Dimana,1-hand,train
+Dimana__0018,raw_video/Dimana/BISINDO_Dimana_018.mp4,Dimana,1-hand,train
+Dimana__0019,raw_video/Dimana/BISINDO_Dimana_019.mp4,Dimana,1-hand,train
+Dimana__0020,raw_video/Dimana/BISINDO_Dimana_020.mp4,Dimana,1-hand,train
+Dimana__0021,raw_video/Dimana/BISINDO_Dimana_021.mp4,Dimana,1-hand,train
+Dimana__0022,raw_video/Dimana/BISINDO_Dimana_022.mp4,Dimana,1-hand,test
+Dimana__0023,raw_video/Dimana/BISINDO_Dimana_023.mp4,Dimana,1-hand,train
+Dimana__0024,raw_video/Dimana/BISINDO_Dimana_024.mp4,Dimana,1-hand,train
+Dimana__0025,raw_video/Dimana/BISINDO_Dimana_025.mp4,Dimana,1-hand,train
+Dimana__0026,raw_video/Dimana/BISINDO_Dimana_026.mp4,Dimana,1-hand,test
+Dimana__0027,raw_video/Dimana/BISINDO_Dimana_027.mp4,Dimana,1-hand,train
+Dimana__0028,raw_video/Dimana/BISINDO_Dimana_028.mp4,Dimana,1-hand,test
+Dimana__0029,raw_video/Dimana/BISINDO_Dimana_029.mp4,Dimana,1-hand,test
+Dimana__0030,raw_video/Dimana/BISINDO_Dimana_030.mp4,Dimana,1-hand,test
+Dimana__0031,raw_video/Dimana/BISINDO_Dimana_031.mp4,Dimana,1-hand,train
+Dimana__0032,raw_video/Dimana/BISINDO_Dimana_032.mp4,Dimana,1-hand,train
+Dimana__0033,raw_video/Dimana/BISINDO_Dimana_033.mp4,Dimana,1-hand,train
+Dimana__0034,raw_video/Dimana/BISINDO_Dimana_034.mp4,Dimana,1-hand,train
+Dimana__0035,raw_video/Dimana/BISINDO_Dimana_035.mp4,Dimana,1-hand,train
+Dimana__0036,raw_video/Dimana/BISINDO_Dimana_036.mp4,Dimana,1-hand,train
+Dimana__0037,raw_video/Dimana/BISINDO_Dimana_037.mp4,Dimana,1-hand,test
+Dimana__0038,raw_video/Dimana/BISINDO_Dimana_038.mp4,Dimana,1-hand,train
+Dimana__0039,raw_video/Dimana/BISINDO_Dimana_039.mp4,Dimana,1-hand,train
+Dimana__0040,raw_video/Dimana/BISINDO_Dimana_040.mp4,Dimana,1-hand,train
+Dimana__0041,raw_video/Dimana/BISINDO_Dimana_041.mp4,Dimana,1-hand,train
+Dimana__0042,raw_video/Dimana/BISINDO_Dimana_042.mp4,Dimana,1-hand,train
+Dimana__0043,raw_video/Dimana/BISINDO_Dimana_043.mp4,Dimana,1-hand,test
+Dimana__0044,raw_video/Dimana/BISINDO_Dimana_044.mp4,Dimana,1-hand,train
+Dimana__0045,raw_video/Dimana/BISINDO_Dimana_045.mp4,Dimana,1-hand,train
+Dimana__0046,raw_video/Dimana/BISINDO_Dimana_046.mp4,Dimana,1-hand,train
+Dimana__0047,raw_video/Dimana/BISINDO_Dimana_047.mp4,Dimana,1-hand,train
+Dimana__0048,raw_video/Dimana/BISINDO_Dimana_048.mp4,Dimana,1-hand,train
+Dimana__0049,raw_video/Dimana/BISINDO_Dimana_049.mp4,Dimana,1-hand,train
+Dimana__0050,raw_video/Dimana/BISINDO_Dimana_050.mp4,Dimana,1-hand,train
+Duduk__0001,raw_video/Duduk/BISINDO_Duduk_001.mp4,Duduk,2-hand,train
+Duduk__0002,raw_video/Duduk/BISINDO_Duduk_002.mp4,Duduk,2-hand,test
+Duduk__0003,raw_video/Duduk/BISINDO_Duduk_003.mp4,Duduk,2-hand,train
+Duduk__0004,raw_video/Duduk/BISINDO_Duduk_004.mp4,Duduk,2-hand,train
+Duduk__0005,raw_video/Duduk/BISINDO_Duduk_005.mp4,Duduk,2-hand,train
+Duduk__0006,raw_video/Duduk/BISINDO_Duduk_006.mp4,Duduk,2-hand,train
+Duduk__0007,raw_video/Duduk/BISINDO_Duduk_007.mp4,Duduk,2-hand,train
+Duduk__0008,raw_video/Duduk/BISINDO_Duduk_008.mp4,Duduk,2-hand,train
+Duduk__0009,raw_video/Duduk/BISINDO_Duduk_009.mp4,Duduk,2-hand,train
+Duduk__0010,raw_video/Duduk/BISINDO_Duduk_010.mp4,Duduk,2-hand,test
+Duduk__0011,raw_video/Duduk/BISINDO_Duduk_011.mp4,Duduk,2-hand,train
+Duduk__0012,raw_video/Duduk/BISINDO_Duduk_012.mp4,Duduk,2-hand,test
+Duduk__0013,raw_video/Duduk/BISINDO_Duduk_013.mp4,Duduk,2-hand,test
+Duduk__0014,raw_video/Duduk/BISINDO_Duduk_014.mp4,Duduk,2-hand,train
+Duduk__0015,raw_video/Duduk/BISINDO_Duduk_015.mp4,Duduk,2-hand,train
+Duduk__0016,raw_video/Duduk/BISINDO_Duduk_016.mp4,Duduk,2-hand,train
+Duduk__0017,raw_video/Duduk/BISINDO_Duduk_017.mp4,Duduk,2-hand,train
+Duduk__0018,raw_video/Duduk/BISINDO_Duduk_018.mp4,Duduk,2-hand,train
+Duduk__0019,raw_video/Duduk/BISINDO_Duduk_019.mp4,Duduk,2-hand,train
+Duduk__0020,raw_video/Duduk/BISINDO_Duduk_020.mp4,Duduk,2-hand,train
+Duduk__0021,raw_video/Duduk/BISINDO_Duduk_021.mp4,Duduk,2-hand,train
+Duduk__0022,raw_video/Duduk/BISINDO_Duduk_022.mp4,Duduk,2-hand,train
+Duduk__0023,raw_video/Duduk/BISINDO_Duduk_023.mp4,Duduk,2-hand,train
+Duduk__0024,raw_video/Duduk/BISINDO_Duduk_024.mp4,Duduk,2-hand,train
+Duduk__0025,raw_video/Duduk/BISINDO_Duduk_025.mp4,Duduk,2-hand,train
+Duduk__0026,raw_video/Duduk/BISINDO_Duduk_026.mp4,Duduk,2-hand,train
+Duduk__0027,raw_video/Duduk/BISINDO_Duduk_027.mp4,Duduk,2-hand,train
+Duduk__0028,raw_video/Duduk/BISINDO_Duduk_028.mp4,Duduk,2-hand,train
+Duduk__0029,raw_video/Duduk/BISINDO_Duduk_029.mp4,Duduk,2-hand,test
+Duduk__0030,raw_video/Duduk/BISINDO_Duduk_030.mp4,Duduk,2-hand,train
+Duduk__0031,raw_video/Duduk/BISINDO_Duduk_031.mp4,Duduk,2-hand,test
+Duduk__0032,raw_video/Duduk/BISINDO_Duduk_032.mp4,Duduk,2-hand,train
+Duduk__0033,raw_video/Duduk/BISINDO_Duduk_033.mp4,Duduk,2-hand,test
+Duduk__0034,raw_video/Duduk/BISINDO_Duduk_034.mp4,Duduk,2-hand,train
+Duduk__0035,raw_video/Duduk/BISINDO_Duduk_035.mp4,Duduk,2-hand,train
+Duduk__0036,raw_video/Duduk/BISINDO_Duduk_036.mp4,Duduk,2-hand,train
+Duduk__0037,raw_video/Duduk/BISINDO_Duduk_037.mp4,Duduk,2-hand,train
+Duduk__0038,raw_video/Duduk/BISINDO_Duduk_038.mp4,Duduk,2-hand,train
+Duduk__0039,raw_video/Duduk/BISINDO_Duduk_039.mp4,Duduk,2-hand,train
+Duduk__0040,raw_video/Duduk/BISINDO_Duduk_040.mp4,Duduk,2-hand,test
+Duduk__0041,raw_video/Duduk/BISINDO_Duduk_041.mp4,Duduk,2-hand,train
+Duduk__0042,raw_video/Duduk/BISINDO_Duduk_042.mp4,Duduk,2-hand,train
+Duduk__0043,raw_video/Duduk/BISINDO_Duduk_043.mp4,Duduk,2-hand,test
+Duduk__0044,raw_video/Duduk/BISINDO_Duduk_044.mp4,Duduk,2-hand,test
+Duduk__0045,raw_video/Duduk/BISINDO_Duduk_045.mp4,Duduk,2-hand,train
+Duduk__0046,raw_video/Duduk/BISINDO_Duduk_046.mp4,Duduk,2-hand,train
+Duduk__0047,raw_video/Duduk/BISINDO_Duduk_047.mp4,Duduk,2-hand,train
+Duduk__0048,raw_video/Duduk/BISINDO_Duduk_048.mp4,Duduk,2-hand,train
+Duduk__0049,raw_video/Duduk/BISINDO_Duduk_049.mp4,Duduk,2-hand,train
+Duduk__0050,raw_video/Duduk/BISINDO_Duduk_050.mp4,Duduk,2-hand,train
+Halo__0001,raw_video/Halo/BISINDO_Halo_001.mp4,Halo,1-hand,train
+Halo__0002,raw_video/Halo/BISINDO_Halo_002.mp4,Halo,1-hand,train
+Halo__0003,raw_video/Halo/BISINDO_Halo_003.mp4,Halo,1-hand,train
+Halo__0004,raw_video/Halo/BISINDO_Halo_004.mp4,Halo,1-hand,train
+Halo__0005,raw_video/Halo/BISINDO_Halo_005.mp4,Halo,1-hand,train
+Halo__0006,raw_video/Halo/BISINDO_Halo_006.mp4,Halo,1-hand,train
+Halo__0007,raw_video/Halo/BISINDO_Halo_007.mp4,Halo,1-hand,train
+Halo__0008,raw_video/Halo/BISINDO_Halo_008.mp4,Halo,1-hand,train
+Halo__0009,raw_video/Halo/BISINDO_Halo_009.mp4,Halo,1-hand,train
+Halo__0010,raw_video/Halo/BISINDO_Halo_010.mp4,Halo,1-hand,train
+Halo__0011,raw_video/Halo/BISINDO_Halo_011.mp4,Halo,1-hand,train
+Halo__0012,raw_video/Halo/BISINDO_Halo_012.mp4,Halo,1-hand,train
+Halo__0013,raw_video/Halo/BISINDO_Halo_013.mp4,Halo,1-hand,test
+Halo__0014,raw_video/Halo/BISINDO_Halo_014.mp4,Halo,1-hand,train
+Halo__0015,raw_video/Halo/BISINDO_Halo_015.mp4,Halo,1-hand,train
+Halo__0016,raw_video/Halo/BISINDO_Halo_016.mp4,Halo,1-hand,train
+Halo__0017,raw_video/Halo/BISINDO_Halo_017.mp4,Halo,1-hand,test
+Halo__0018,raw_video/Halo/BISINDO_Halo_018.mp4,Halo,1-hand,train
+Halo__0019,raw_video/Halo/BISINDO_Halo_019.mp4,Halo,1-hand,train
+Halo__0020,raw_video/Halo/BISINDO_Halo_020.mp4,Halo,1-hand,test
+Halo__0021,raw_video/Halo/BISINDO_Halo_021.mp4,Halo,1-hand,train
+Halo__0022,raw_video/Halo/BISINDO_Halo_022.mp4,Halo,1-hand,test
+Halo__0023,raw_video/Halo/BISINDO_Halo_023.mp4,Halo,1-hand,test
+Halo__0024,raw_video/Halo/BISINDO_Halo_024.mp4,Halo,1-hand,train
+Halo__0025,raw_video/Halo/BISINDO_Halo_025.mp4,Halo,1-hand,test
+Halo__0026,raw_video/Halo/BISINDO_Halo_026.mp4,Halo,1-hand,train
+Halo__0027,raw_video/Halo/BISINDO_Halo_027.mp4,Halo,1-hand,train
+Halo__0028,raw_video/Halo/BISINDO_Halo_028.mp4,Halo,1-hand,train
+Halo__0029,raw_video/Halo/BISINDO_Halo_029.mp4,Halo,1-hand,train
+Halo__0030,raw_video/Halo/BISINDO_Halo_030.mp4,Halo,1-hand,test
+Halo__0031,raw_video/Halo/BISINDO_Halo_031.mp4,Halo,1-hand,train
+Halo__0032,raw_video/Halo/BISINDO_Halo_032.mp4,Halo,1-hand,train
+Halo__0033,raw_video/Halo/BISINDO_Halo_033.mp4,Halo,1-hand,train
+Halo__0034,raw_video/Halo/BISINDO_Halo_034.mp4,Halo,1-hand,train
+Halo__0035,raw_video/Halo/BISINDO_Halo_035.mp4,Halo,1-hand,test
+Halo__0036,raw_video/Halo/BISINDO_Halo_036.mp4,Halo,1-hand,train
+Halo__0037,raw_video/Halo/BISINDO_Halo_037.mp4,Halo,1-hand,train
+Halo__0038,raw_video/Halo/BISINDO_Halo_038.mp4,Halo,1-hand,train
+Halo__0039,raw_video/Halo/BISINDO_Halo_039.mp4,Halo,1-hand,train
+Halo__0040,raw_video/Halo/BISINDO_Halo_040.mp4,Halo,1-hand,train
+Halo__0041,raw_video/Halo/BISINDO_Halo_041.mp4,Halo,1-hand,test
+Halo__0042,raw_video/Halo/BISINDO_Halo_042.mp4,Halo,1-hand,train
+Halo__0043,raw_video/Halo/BISINDO_Halo_043.mp4,Halo,1-hand,train
+Halo__0044,raw_video/Halo/BISINDO_Halo_044.mp4,Halo,1-hand,train
+Halo__0045,raw_video/Halo/BISINDO_Halo_045.mp4,Halo,1-hand,train
+Halo__0046,raw_video/Halo/BISINDO_Halo_046.mp4,Halo,1-hand,train
+Halo__0047,raw_video/Halo/BISINDO_Halo_047.mp4,Halo,1-hand,train
+Halo__0048,raw_video/Halo/BISINDO_Halo_048.mp4,Halo,1-hand,test
+Halo__0049,raw_video/Halo/BISINDO_Halo_049.mp4,Halo,1-hand,train
+Halo__0050,raw_video/Halo/BISINDO_Halo_050.mp4,Halo,1-hand,train
+Kalian__0001,raw_video/Kalian/BISINDO_Kalian_001.mp4,Kalian,1-hand,train
+Kalian__0002,raw_video/Kalian/BISINDO_Kalian_002.mp4,Kalian,1-hand,train
+Kalian__0003,raw_video/Kalian/BISINDO_Kalian_003.mp4,Kalian,1-hand,train
+Kalian__0004,raw_video/Kalian/BISINDO_Kalian_004.mp4,Kalian,1-hand,train
+Kalian__0005,raw_video/Kalian/BISINDO_Kalian_005.mp4,Kalian,1-hand,train
+Kalian__0006,raw_video/Kalian/BISINDO_Kalian_006.mp4,Kalian,1-hand,train
+Kalian__0007,raw_video/Kalian/BISINDO_Kalian_007.mp4,Kalian,1-hand,test
+Kalian__0008,raw_video/Kalian/BISINDO_Kalian_008.mp4,Kalian,1-hand,train
+Kalian__0009,raw_video/Kalian/BISINDO_Kalian_009.mp4,Kalian,1-hand,test
+Kalian__0010,raw_video/Kalian/BISINDO_Kalian_010.mp4,Kalian,1-hand,train
+Kalian__0011,raw_video/Kalian/BISINDO_Kalian_011.mp4,Kalian,1-hand,train
+Kalian__0012,raw_video/Kalian/BISINDO_Kalian_012.mp4,Kalian,1-hand,train
+Kalian__0013,raw_video/Kalian/BISINDO_Kalian_013.mp4,Kalian,1-hand,test
+Kalian__0014,raw_video/Kalian/BISINDO_Kalian_014.mp4,Kalian,1-hand,train
+Kalian__0015,raw_video/Kalian/BISINDO_Kalian_015.mp4,Kalian,1-hand,train
+Kalian__0016,raw_video/Kalian/BISINDO_Kalian_016.mp4,Kalian,1-hand,train
+Kalian__0017,raw_video/Kalian/BISINDO_Kalian_017.mp4,Kalian,1-hand,test
+Kalian__0018,raw_video/Kalian/BISINDO_Kalian_018.mp4,Kalian,1-hand,train
+Kalian__0019,raw_video/Kalian/BISINDO_Kalian_019.mp4,Kalian,1-hand,train
+Kalian__0020,raw_video/Kalian/BISINDO_Kalian_020.mp4,Kalian,1-hand,train
+Kalian__0021,raw_video/Kalian/BISINDO_Kalian_021.mp4,Kalian,1-hand,train
+Kalian__0022,raw_video/Kalian/BISINDO_Kalian_022.mp4,Kalian,1-hand,train
+Kalian__0023,raw_video/Kalian/BISINDO_Kalian_023.mp4,Kalian,1-hand,train
+Kalian__0024,raw_video/Kalian/BISINDO_Kalian_024.mp4,Kalian,1-hand,train
+Kalian__0025,raw_video/Kalian/BISINDO_Kalian_025.mp4,Kalian,1-hand,train
+Kalian__0026,raw_video/Kalian/BISINDO_Kalian_026.mp4,Kalian,1-hand,train
+Kalian__0027,raw_video/Kalian/BISINDO_Kalian_027.mp4,Kalian,1-hand,test
+Kalian__0028,raw_video/Kalian/BISINDO_Kalian_028.mp4,Kalian,1-hand,train
+Kalian__0029,raw_video/Kalian/BISINDO_Kalian_029.mp4,Kalian,1-hand,train
+Kalian__0030,raw_video/Kalian/BISINDO_Kalian_030.mp4,Kalian,1-hand,train
+Kalian__0031,raw_video/Kalian/BISINDO_Kalian_031.mp4,Kalian,1-hand,train
+Kalian__0032,raw_video/Kalian/BISINDO_Kalian_032.mp4,Kalian,1-hand,train
+Kalian__0033,raw_video/Kalian/BISINDO_Kalian_033.mp4,Kalian,1-hand,train
+Kalian__0034,raw_video/Kalian/BISINDO_Kalian_034.mp4,Kalian,1-hand,train
+Kalian__0035,raw_video/Kalian/BISINDO_Kalian_035.mp4,Kalian,1-hand,train
+Kalian__0036,raw_video/Kalian/BISINDO_Kalian_036.mp4,Kalian,1-hand,train
+Kalian__0037,raw_video/Kalian/BISINDO_Kalian_037.mp4,Kalian,1-hand,train
+Kalian__0038,raw_video/Kalian/BISINDO_Kalian_038.mp4,Kalian,1-hand,test
+Kalian__0039,raw_video/Kalian/BISINDO_Kalian_039.mp4,Kalian,1-hand,train
+Kalian__0040,raw_video/Kalian/BISINDO_Kalian_040.mp4,Kalian,1-hand,test
+Kalian__0041,raw_video/Kalian/BISINDO_Kalian_041.mp4,Kalian,1-hand,train
+Kalian__0042,raw_video/Kalian/BISINDO_Kalian_042.mp4,Kalian,1-hand,test
+Kalian__0043,raw_video/Kalian/BISINDO_Kalian_043.mp4,Kalian,1-hand,train
+Kalian__0044,raw_video/Kalian/BISINDO_Kalian_044.mp4,Kalian,1-hand,test
+Kalian__0045,raw_video/Kalian/BISINDO_Kalian_045.mp4,Kalian,1-hand,train
+Kalian__0046,raw_video/Kalian/BISINDO_Kalian_046.mp4,Kalian,1-hand,test
+Kalian__0047,raw_video/Kalian/BISINDO_Kalian_047.mp4,Kalian,1-hand,train
+Kalian__0048,raw_video/Kalian/BISINDO_Kalian_048.mp4,Kalian,1-hand,train
+Kalian__0049,raw_video/Kalian/BISINDO_Kalian_049.mp4,Kalian,1-hand,train
+Kalian__0050,raw_video/Kalian/BISINDO_Kalian_050.mp4,Kalian,1-hand,train
+Kami__0001,raw_video/Kami/BISINDO_Kami_001.mp4,Kami,1-hand,train
+Kami__0002,raw_video/Kami/BISINDO_Kami_002.mp4,Kami,1-hand,train
+Kami__0003,raw_video/Kami/BISINDO_Kami_003.mp4,Kami,1-hand,train
+Kami__0004,raw_video/Kami/BISINDO_Kami_004.mp4,Kami,1-hand,train
+Kami__0005,raw_video/Kami/BISINDO_Kami_005.mp4,Kami,1-hand,train
+Kami__0006,raw_video/Kami/BISINDO_Kami_006.mp4,Kami,1-hand,test
+Kami__0007,raw_video/Kami/BISINDO_Kami_007.mp4,Kami,1-hand,train
+Kami__0008,raw_video/Kami/BISINDO_Kami_008.mp4,Kami,1-hand,train
+Kami__0009,raw_video/Kami/BISINDO_Kami_009.mp4,Kami,1-hand,train
+Kami__0010,raw_video/Kami/BISINDO_Kami_010.mp4,Kami,1-hand,train
+Kami__0011,raw_video/Kami/BISINDO_Kami_011.mp4,Kami,1-hand,train
+Kami__0012,raw_video/Kami/BISINDO_Kami_012.mp4,Kami,1-hand,train
+Kami__0013,raw_video/Kami/BISINDO_Kami_013.mp4,Kami,1-hand,train
+Kami__0014,raw_video/Kami/BISINDO_Kami_014.mp4,Kami,1-hand,train
+Kami__0015,raw_video/Kami/BISINDO_Kami_015.mp4,Kami,1-hand,train
+Kami__0016,raw_video/Kami/BISINDO_Kami_016.mp4,Kami,1-hand,test
+Kami__0017,raw_video/Kami/BISINDO_Kami_017.mp4,Kami,1-hand,train
+Kami__0018,raw_video/Kami/BISINDO_Kami_018.mp4,Kami,1-hand,train
+Kami__0019,raw_video/Kami/BISINDO_Kami_019.mp4,Kami,1-hand,train
+Kami__0020,raw_video/Kami/BISINDO_Kami_020.mp4,Kami,1-hand,train
+Kami__0021,raw_video/Kami/BISINDO_Kami_021.mp4,Kami,1-hand,test
+Kami__0022,raw_video/Kami/BISINDO_Kami_022.mp4,Kami,1-hand,train
+Kami__0023,raw_video/Kami/BISINDO_Kami_023.mp4,Kami,1-hand,train
+Kami__0024,raw_video/Kami/BISINDO_Kami_024.mp4,Kami,1-hand,train
+Kami__0025,raw_video/Kami/BISINDO_Kami_025.mp4,Kami,1-hand,test
+Kami__0026,raw_video/Kami/BISINDO_Kami_026.mp4,Kami,1-hand,train
+Kami__0027,raw_video/Kami/BISINDO_Kami_027.mp4,Kami,1-hand,train
+Kami__0028,raw_video/Kami/BISINDO_Kami_028.mp4,Kami,1-hand,train
+Kami__0029,raw_video/Kami/BISINDO_Kami_029.mp4,Kami,1-hand,train
+Kami__0030,raw_video/Kami/BISINDO_Kami_030.mp4,Kami,1-hand,train
+Kami__0031,raw_video/Kami/BISINDO_Kami_031.mp4,Kami,1-hand,train
+Kami__0032,raw_video/Kami/BISINDO_Kami_032.mp4,Kami,1-hand,test
+Kami__0033,raw_video/Kami/BISINDO_Kami_033.mp4,Kami,1-hand,test
+Kami__0034,raw_video/Kami/BISINDO_Kami_034.mp4,Kami,1-hand,train
+Kami__0035,raw_video/Kami/BISINDO_Kami_035.mp4,Kami,1-hand,train
+Kami__0036,raw_video/Kami/BISINDO_Kami_036.mp4,Kami,1-hand,train
+Kami__0037,raw_video/Kami/BISINDO_Kami_037.mp4,Kami,1-hand,train
+Kami__0038,raw_video/Kami/BISINDO_Kami_038.mp4,Kami,1-hand,test
+Kami__0039,raw_video/Kami/BISINDO_Kami_039.mp4,Kami,1-hand,train
+Kami__0040,raw_video/Kami/BISINDO_Kami_040.mp4,Kami,1-hand,train
+Kami__0041,raw_video/Kami/BISINDO_Kami_041.mp4,Kami,1-hand,train
+Kami__0042,raw_video/Kami/BISINDO_Kami_042.mp4,Kami,1-hand,train
+Kami__0043,raw_video/Kami/BISINDO_Kami_043.mp4,Kami,1-hand,test
+Kami__0044,raw_video/Kami/BISINDO_Kami_044.mp4,Kami,1-hand,test
+Kami__0045,raw_video/Kami/BISINDO_Kami_045.mp4,Kami,1-hand,train
+Kami__0046,raw_video/Kami/BISINDO_Kami_046.mp4,Kami,1-hand,train
+Kami__0047,raw_video/Kami/BISINDO_Kami_047.mp4,Kami,1-hand,train
+Kami__0048,raw_video/Kami/BISINDO_Kami_048.mp4,Kami,1-hand,train
+Kami__0049,raw_video/Kami/BISINDO_Kami_049.mp4,Kami,1-hand,test
+Kami__0050,raw_video/Kami/BISINDO_Kami_050.mp4,Kami,1-hand,train
+Kamu__0001,raw_video/Kamu/BISINDO_Kamu_001.mp4,Kamu,1-hand,train
+Kamu__0002,raw_video/Kamu/BISINDO_Kamu_002.mp4,Kamu,1-hand,train
+Kamu__0003,raw_video/Kamu/BISINDO_Kamu_003.mp4,Kamu,1-hand,train
+Kamu__0004,raw_video/Kamu/BISINDO_Kamu_004.mp4,Kamu,1-hand,train
+Kamu__0005,raw_video/Kamu/BISINDO_Kamu_005.mp4,Kamu,1-hand,train
+Kamu__0006,raw_video/Kamu/BISINDO_Kamu_006.mp4,Kamu,1-hand,train
+Kamu__0007,raw_video/Kamu/BISINDO_Kamu_007.mp4,Kamu,1-hand,train
+Kamu__0008,raw_video/Kamu/BISINDO_Kamu_008.mp4,Kamu,1-hand,train
+Kamu__0009,raw_video/Kamu/BISINDO_Kamu_009.mp4,Kamu,1-hand,test
+Kamu__0010,raw_video/Kamu/BISINDO_Kamu_010.mp4,Kamu,1-hand,train
+Kamu__0011,raw_video/Kamu/BISINDO_Kamu_011.mp4,Kamu,1-hand,train
+Kamu__0012,raw_video/Kamu/BISINDO_Kamu_012.mp4,Kamu,1-hand,train
+Kamu__0013,raw_video/Kamu/BISINDO_Kamu_013.mp4,Kamu,1-hand,test
+Kamu__0014,raw_video/Kamu/BISINDO_Kamu_014.mp4,Kamu,1-hand,train
+Kamu__0015,raw_video/Kamu/BISINDO_Kamu_015.mp4,Kamu,1-hand,train
+Kamu__0016,raw_video/Kamu/BISINDO_Kamu_016.mp4,Kamu,1-hand,train
+Kamu__0017,raw_video/Kamu/BISINDO_Kamu_017.mp4,Kamu,1-hand,test
+Kamu__0018,raw_video/Kamu/BISINDO_Kamu_018.mp4,Kamu,1-hand,train
+Kamu__0019,raw_video/Kamu/BISINDO_Kamu_019.mp4,Kamu,1-hand,train
+Kamu__0020,raw_video/Kamu/BISINDO_Kamu_020.mp4,Kamu,1-hand,test
+Kamu__0021,raw_video/Kamu/BISINDO_Kamu_021.mp4,Kamu,1-hand,train
+Kamu__0022,raw_video/Kamu/BISINDO_Kamu_022.mp4,Kamu,1-hand,train
+Kamu__0023,raw_video/Kamu/BISINDO_Kamu_023.mp4,Kamu,1-hand,train
+Kamu__0024,raw_video/Kamu/BISINDO_Kamu_024.mp4,Kamu,1-hand,train
+Kamu__0025,raw_video/Kamu/BISINDO_Kamu_025.mp4,Kamu,1-hand,train
+Kamu__0026,raw_video/Kamu/BISINDO_Kamu_026.mp4,Kamu,1-hand,train
+Kamu__0027,raw_video/Kamu/BISINDO_Kamu_027.mp4,Kamu,1-hand,test
+Kamu__0028,raw_video/Kamu/BISINDO_Kamu_028.mp4,Kamu,1-hand,test
+Kamu__0029,raw_video/Kamu/BISINDO_Kamu_029.mp4,Kamu,1-hand,test
+Kamu__0030,raw_video/Kamu/BISINDO_Kamu_030.mp4,Kamu,1-hand,train
+Kamu__0031,raw_video/Kamu/BISINDO_Kamu_031.mp4,Kamu,1-hand,train
+Kamu__0032,raw_video/Kamu/BISINDO_Kamu_032.mp4,Kamu,1-hand,train
+Kamu__0033,raw_video/Kamu/BISINDO_Kamu_033.mp4,Kamu,1-hand,test
+Kamu__0034,raw_video/Kamu/BISINDO_Kamu_034.mp4,Kamu,1-hand,train
+Kamu__0035,raw_video/Kamu/BISINDO_Kamu_035.mp4,Kamu,1-hand,train
+Kamu__0036,raw_video/Kamu/BISINDO_Kamu_036.mp4,Kamu,1-hand,test
+Kamu__0037,raw_video/Kamu/BISINDO_Kamu_037.mp4,Kamu,1-hand,train
+Kamu__0038,raw_video/Kamu/BISINDO_Kamu_038.mp4,Kamu,1-hand,train
+Kamu__0039,raw_video/Kamu/BISINDO_Kamu_039.mp4,Kamu,1-hand,train
+Kamu__0040,raw_video/Kamu/BISINDO_Kamu_040.mp4,Kamu,1-hand,train
+Kamu__0041,raw_video/Kamu/BISINDO_Kamu_041.mp4,Kamu,1-hand,train
+Kamu__0042,raw_video/Kamu/BISINDO_Kamu_042.mp4,Kamu,1-hand,train
+Kamu__0043,raw_video/Kamu/BISINDO_Kamu_043.mp4,Kamu,1-hand,train
+Kamu__0044,raw_video/Kamu/BISINDO_Kamu_044.mp4,Kamu,1-hand,test
+Kamu__0045,raw_video/Kamu/BISINDO_Kamu_045.mp4,Kamu,1-hand,train
+Kamu__0046,raw_video/Kamu/BISINDO_Kamu_046.mp4,Kamu,1-hand,train
+Kamu__0047,raw_video/Kamu/BISINDO_Kamu_047.mp4,Kamu,1-hand,train
+Kamu__0048,raw_video/Kamu/BISINDO_Kamu_048.mp4,Kamu,1-hand,train
+Kamu__0049,raw_video/Kamu/BISINDO_Kamu_049.mp4,Kamu,1-hand,train
+Kamu__0050,raw_video/Kamu/BISINDO_Kamu_050.mp4,Kamu,1-hand,train
+Kapan__0001,raw_video/Kapan/BISINDO_Kapan_001.mp4,Kapan,2-hand,test
+Kapan__0002,raw_video/Kapan/BISINDO_Kapan_002.mp4,Kapan,2-hand,train
+Kapan__0003,raw_video/Kapan/BISINDO_Kapan_003.mp4,Kapan,2-hand,train
+Kapan__0004,raw_video/Kapan/BISINDO_Kapan_004.mp4,Kapan,2-hand,train
+Kapan__0005,raw_video/Kapan/BISINDO_Kapan_005.mp4,Kapan,2-hand,train
+Kapan__0006,raw_video/Kapan/BISINDO_Kapan_006.mp4,Kapan,2-hand,train
+Kapan__0007,raw_video/Kapan/BISINDO_Kapan_007.mp4,Kapan,2-hand,train
+Kapan__0008,raw_video/Kapan/BISINDO_Kapan_008.mp4,Kapan,2-hand,train
+Kapan__0009,raw_video/Kapan/BISINDO_Kapan_009.mp4,Kapan,2-hand,test
+Kapan__0010,raw_video/Kapan/BISINDO_Kapan_010.mp4,Kapan,2-hand,test
+Kapan__0011,raw_video/Kapan/BISINDO_Kapan_011.mp4,Kapan,2-hand,train
+Kapan__0012,raw_video/Kapan/BISINDO_Kapan_012.mp4,Kapan,2-hand,train
+Kapan__0013,raw_video/Kapan/BISINDO_Kapan_013.mp4,Kapan,2-hand,test
+Kapan__0014,raw_video/Kapan/BISINDO_Kapan_014.mp4,Kapan,2-hand,test
+Kapan__0015,raw_video/Kapan/BISINDO_Kapan_015.mp4,Kapan,2-hand,train
+Kapan__0016,raw_video/Kapan/BISINDO_Kapan_016.mp4,Kapan,2-hand,train
+Kapan__0017,raw_video/Kapan/BISINDO_Kapan_017.mp4,Kapan,2-hand,test
+Kapan__0018,raw_video/Kapan/BISINDO_Kapan_018.mp4,Kapan,2-hand,train
+Kapan__0019,raw_video/Kapan/BISINDO_Kapan_019.mp4,Kapan,2-hand,test
+Kapan__0020,raw_video/Kapan/BISINDO_Kapan_020.mp4,Kapan,2-hand,train
+Kapan__0021,raw_video/Kapan/BISINDO_Kapan_021.mp4,Kapan,2-hand,test
+Kapan__0022,raw_video/Kapan/BISINDO_Kapan_022.mp4,Kapan,2-hand,train
+Kapan__0023,raw_video/Kapan/BISINDO_Kapan_023.mp4,Kapan,2-hand,train
+Kapan__0024,raw_video/Kapan/BISINDO_Kapan_024.mp4,Kapan,2-hand,train
+Kapan__0025,raw_video/Kapan/BISINDO_Kapan_025.mp4,Kapan,2-hand,train
+Kapan__0026,raw_video/Kapan/BISINDO_Kapan_026.mp4,Kapan,2-hand,train
+Kapan__0027,raw_video/Kapan/BISINDO_Kapan_027.mp4,Kapan,2-hand,train
+Kapan__0028,raw_video/Kapan/BISINDO_Kapan_028.mp4,Kapan,2-hand,train
+Kapan__0029,raw_video/Kapan/BISINDO_Kapan_029.mp4,Kapan,2-hand,train
+Kapan__0030,raw_video/Kapan/BISINDO_Kapan_030.mp4,Kapan,2-hand,train
+Kapan__0031,raw_video/Kapan/BISINDO_Kapan_031.mp4,Kapan,2-hand,train
+Kapan__0032,raw_video/Kapan/BISINDO_Kapan_032.mp4,Kapan,2-hand,train
+Kapan__0033,raw_video/Kapan/BISINDO_Kapan_033.mp4,Kapan,2-hand,train
+Kapan__0034,raw_video/Kapan/BISINDO_Kapan_034.mp4,Kapan,2-hand,train
+Kapan__0035,raw_video/Kapan/BISINDO_Kapan_035.mp4,Kapan,2-hand,train
+Kapan__0036,raw_video/Kapan/BISINDO_Kapan_036.mp4,Kapan,2-hand,train
+Kapan__0037,raw_video/Kapan/BISINDO_Kapan_037.mp4,Kapan,2-hand,test
+Kapan__0038,raw_video/Kapan/BISINDO_Kapan_038.mp4,Kapan,2-hand,train
+Kapan__0039,raw_video/Kapan/BISINDO_Kapan_039.mp4,Kapan,2-hand,train
+Kapan__0040,raw_video/Kapan/BISINDO_Kapan_040.mp4,Kapan,2-hand,train
+Kapan__0041,raw_video/Kapan/BISINDO_Kapan_041.mp4,Kapan,2-hand,train
+Kapan__0042,raw_video/Kapan/BISINDO_Kapan_042.mp4,Kapan,2-hand,train
+Kapan__0043,raw_video/Kapan/BISINDO_Kapan_043.mp4,Kapan,2-hand,train
+Kapan__0044,raw_video/Kapan/BISINDO_Kapan_044.mp4,Kapan,2-hand,train
+Kapan__0045,raw_video/Kapan/BISINDO_Kapan_045.mp4,Kapan,2-hand,train
+Kapan__0046,raw_video/Kapan/BISINDO_Kapan_046.mp4,Kapan,2-hand,train
+Kapan__0047,raw_video/Kapan/BISINDO_Kapan_047.mp4,Kapan,2-hand,train
+Kapan__0048,raw_video/Kapan/BISINDO_Kapan_048.mp4,Kapan,2-hand,train
+Kapan__0049,raw_video/Kapan/BISINDO_Kapan_049.mp4,Kapan,2-hand,test
+Kapan__0050,raw_video/Kapan/BISINDO_Kapan_050.mp4,Kapan,2-hand,train
+Kemana__0001,raw_video/Kemana/BISINDO_Kemana_001.mp4,Kemana,1-hand,train
+Kemana__0002,raw_video/Kemana/BISINDO_Kemana_002.mp4,Kemana,1-hand,train
+Kemana__0003,raw_video/Kemana/BISINDO_Kemana_003.mp4,Kemana,1-hand,train
+Kemana__0004,raw_video/Kemana/BISINDO_Kemana_004.mp4,Kemana,1-hand,train
+Kemana__0005,raw_video/Kemana/BISINDO_Kemana_005.mp4,Kemana,1-hand,train
+Kemana__0006,raw_video/Kemana/BISINDO_Kemana_006.mp4,Kemana,1-hand,train
+Kemana__0007,raw_video/Kemana/BISINDO_Kemana_007.mp4,Kemana,1-hand,train
+Kemana__0008,raw_video/Kemana/BISINDO_Kemana_008.mp4,Kemana,1-hand,train
+Kemana__0009,raw_video/Kemana/BISINDO_Kemana_009.mp4,Kemana,1-hand,train
+Kemana__0010,raw_video/Kemana/BISINDO_Kemana_010.mp4,Kemana,1-hand,train
+Kemana__0011,raw_video/Kemana/BISINDO_Kemana_011.mp4,Kemana,1-hand,train
+Kemana__0012,raw_video/Kemana/BISINDO_Kemana_012.mp4,Kemana,1-hand,train
+Kemana__0013,raw_video/Kemana/BISINDO_Kemana_013.mp4,Kemana,1-hand,train
+Kemana__0014,raw_video/Kemana/BISINDO_Kemana_014.mp4,Kemana,1-hand,train
+Kemana__0015,raw_video/Kemana/BISINDO_Kemana_015.mp4,Kemana,1-hand,test
+Kemana__0016,raw_video/Kemana/BISINDO_Kemana_016.mp4,Kemana,1-hand,train
+Kemana__0017,raw_video/Kemana/BISINDO_Kemana_017.mp4,Kemana,1-hand,test
+Kemana__0018,raw_video/Kemana/BISINDO_Kemana_018.mp4,Kemana,1-hand,train
+Kemana__0019,raw_video/Kemana/BISINDO_Kemana_019.mp4,Kemana,1-hand,train
+Kemana__0020,raw_video/Kemana/BISINDO_Kemana_020.mp4,Kemana,1-hand,train
+Kemana__0021,raw_video/Kemana/BISINDO_Kemana_021.mp4,Kemana,1-hand,train
+Kemana__0022,raw_video/Kemana/BISINDO_Kemana_022.mp4,Kemana,1-hand,train
+Kemana__0023,raw_video/Kemana/BISINDO_Kemana_023.mp4,Kemana,1-hand,train
+Kemana__0024,raw_video/Kemana/BISINDO_Kemana_024.mp4,Kemana,1-hand,test
+Kemana__0025,raw_video/Kemana/BISINDO_Kemana_025.mp4,Kemana,1-hand,train
+Kemana__0026,raw_video/Kemana/BISINDO_Kemana_026.mp4,Kemana,1-hand,train
+Kemana__0027,raw_video/Kemana/BISINDO_Kemana_027.mp4,Kemana,1-hand,test
+Kemana__0028,raw_video/Kemana/BISINDO_Kemana_028.mp4,Kemana,1-hand,train
+Kemana__0029,raw_video/Kemana/BISINDO_Kemana_029.mp4,Kemana,1-hand,train
+Kemana__0030,raw_video/Kemana/BISINDO_Kemana_030.mp4,Kemana,1-hand,test
+Kemana__0031,raw_video/Kemana/BISINDO_Kemana_031.mp4,Kemana,1-hand,train
+Kemana__0032,raw_video/Kemana/BISINDO_Kemana_032.mp4,Kemana,1-hand,train
+Kemana__0033,raw_video/Kemana/BISINDO_Kemana_033.mp4,Kemana,1-hand,test
+Kemana__0034,raw_video/Kemana/BISINDO_Kemana_034.mp4,Kemana,1-hand,test
+Kemana__0035,raw_video/Kemana/BISINDO_Kemana_035.mp4,Kemana,1-hand,train
+Kemana__0036,raw_video/Kemana/BISINDO_Kemana_036.mp4,Kemana,1-hand,train
+Kemana__0037,raw_video/Kemana/BISINDO_Kemana_037.mp4,Kemana,1-hand,train
+Kemana__0038,raw_video/Kemana/BISINDO_Kemana_038.mp4,Kemana,1-hand,test
+Kemana__0039,raw_video/Kemana/BISINDO_Kemana_039.mp4,Kemana,1-hand,train
+Kemana__0040,raw_video/Kemana/BISINDO_Kemana_040.mp4,Kemana,1-hand,train
+Kemana__0041,raw_video/Kemana/BISINDO_Kemana_041.mp4,Kemana,1-hand,train
+Kemana__0042,raw_video/Kemana/BISINDO_Kemana_042.mp4,Kemana,1-hand,test
+Kemana__0043,raw_video/Kemana/BISINDO_Kemana_043.mp4,Kemana,1-hand,train
+Kemana__0044,raw_video/Kemana/BISINDO_Kemana_044.mp4,Kemana,1-hand,train
+Kemana__0045,raw_video/Kemana/BISINDO_Kemana_045.mp4,Kemana,1-hand,train
+Kemana__0046,raw_video/Kemana/BISINDO_Kemana_046.mp4,Kemana,1-hand,train
+Kemana__0047,raw_video/Kemana/BISINDO_Kemana_047.mp4,Kemana,1-hand,train
+Kemana__0048,raw_video/Kemana/BISINDO_Kemana_048.mp4,Kemana,1-hand,train
+Kemana__0049,raw_video/Kemana/BISINDO_Kemana_049.mp4,Kemana,1-hand,train
+Kemana__0050,raw_video/Kemana/BISINDO_Kemana_050.mp4,Kemana,1-hand,test
+Kita__0001,raw_video/Kita/BISINDO_Kita_001.mp4,Kita,2-hand,test
+Kita__0002,raw_video/Kita/BISINDO_Kita_002.mp4,Kita,2-hand,train
+Kita__0003,raw_video/Kita/BISINDO_Kita_003.mp4,Kita,2-hand,train
+Kita__0004,raw_video/Kita/BISINDO_Kita_004.mp4,Kita,2-hand,train
+Kita__0005,raw_video/Kita/BISINDO_Kita_005.mp4,Kita,2-hand,test
+Kita__0006,raw_video/Kita/BISINDO_Kita_006.mp4,Kita,2-hand,test
+Kita__0007,raw_video/Kita/BISINDO_Kita_007.mp4,Kita,2-hand,train
+Kita__0008,raw_video/Kita/BISINDO_Kita_008.mp4,Kita,2-hand,train
+Kita__0009,raw_video/Kita/BISINDO_Kita_009.mp4,Kita,2-hand,train
+Kita__0010,raw_video/Kita/BISINDO_Kita_010.mp4,Kita,2-hand,train
+Kita__0011,raw_video/Kita/BISINDO_Kita_011.mp4,Kita,2-hand,train
+Kita__0012,raw_video/Kita/BISINDO_Kita_012.mp4,Kita,2-hand,train
+Kita__0013,raw_video/Kita/BISINDO_Kita_013.mp4,Kita,2-hand,train
+Kita__0014,raw_video/Kita/BISINDO_Kita_014.mp4,Kita,2-hand,train
+Kita__0015,raw_video/Kita/BISINDO_Kita_015.mp4,Kita,2-hand,train
+Kita__0016,raw_video/Kita/BISINDO_Kita_016.mp4,Kita,2-hand,train
+Kita__0017,raw_video/Kita/BISINDO_Kita_017.mp4,Kita,2-hand,train
+Kita__0018,raw_video/Kita/BISINDO_Kita_018.mp4,Kita,2-hand,test
+Kita__0019,raw_video/Kita/BISINDO_Kita_019.mp4,Kita,2-hand,train
+Kita__0020,raw_video/Kita/BISINDO_Kita_020.mp4,Kita,2-hand,train
+Kita__0021,raw_video/Kita/BISINDO_Kita_021.mp4,Kita,2-hand,test
+Kita__0022,raw_video/Kita/BISINDO_Kita_022.mp4,Kita,2-hand,test
+Kita__0023,raw_video/Kita/BISINDO_Kita_023.mp4,Kita,2-hand,train
+Kita__0024,raw_video/Kita/BISINDO_Kita_024.mp4,Kita,2-hand,train
+Kita__0025,raw_video/Kita/BISINDO_Kita_025.mp4,Kita,2-hand,train
+Kita__0026,raw_video/Kita/BISINDO_Kita_026.mp4,Kita,2-hand,train
+Kita__0027,raw_video/Kita/BISINDO_Kita_027.mp4,Kita,2-hand,train
+Kita__0028,raw_video/Kita/BISINDO_Kita_028.mp4,Kita,2-hand,test
+Kita__0029,raw_video/Kita/BISINDO_Kita_029.mp4,Kita,2-hand,train
+Kita__0030,raw_video/Kita/BISINDO_Kita_030.mp4,Kita,2-hand,train
+Kita__0031,raw_video/Kita/BISINDO_Kita_031.mp4,Kita,2-hand,train
+Kita__0032,raw_video/Kita/BISINDO_Kita_032.mp4,Kita,2-hand,train
+Kita__0033,raw_video/Kita/BISINDO_Kita_033.mp4,Kita,2-hand,train
+Kita__0034,raw_video/Kita/BISINDO_Kita_034.mp4,Kita,2-hand,train
+Kita__0035,raw_video/Kita/BISINDO_Kita_035.mp4,Kita,2-hand,train
+Kita__0036,raw_video/Kita/BISINDO_Kita_036.mp4,Kita,2-hand,train
+Kita__0037,raw_video/Kita/BISINDO_Kita_037.mp4,Kita,2-hand,train
+Kita__0038,raw_video/Kita/BISINDO_Kita_038.mp4,Kita,2-hand,train
+Kita__0039,raw_video/Kita/BISINDO_Kita_039.mp4,Kita,2-hand,train
+Kita__0040,raw_video/Kita/BISINDO_Kita_040.mp4,Kita,2-hand,train
+Kita__0041,raw_video/Kita/BISINDO_Kita_041.mp4,Kita,2-hand,train
+Kita__0042,raw_video/Kita/BISINDO_Kita_042.mp4,Kita,2-hand,test
+Kita__0043,raw_video/Kita/BISINDO_Kita_043.mp4,Kita,2-hand,train
+Kita__0044,raw_video/Kita/BISINDO_Kita_044.mp4,Kita,2-hand,train
+Kita__0045,raw_video/Kita/BISINDO_Kita_045.mp4,Kita,2-hand,train
+Kita__0046,raw_video/Kita/BISINDO_Kita_046.mp4,Kita,2-hand,train
+Kita__0047,raw_video/Kita/BISINDO_Kita_047.mp4,Kita,2-hand,train
+Kita__0048,raw_video/Kita/BISINDO_Kita_048.mp4,Kita,2-hand,train
+Kita__0049,raw_video/Kita/BISINDO_Kita_049.mp4,Kita,2-hand,test
+Kita__0050,raw_video/Kita/BISINDO_Kita_050.mp4,Kita,2-hand,test
+Makan__0001,raw_video/Makan/BISINDO_Makan_001.mp4,Makan,1-hand,train
+Makan__0002,raw_video/Makan/BISINDO_Makan_002.mp4,Makan,1-hand,train
+Makan__0003,raw_video/Makan/BISINDO_Makan_003.mp4,Makan,1-hand,test
+Makan__0004,raw_video/Makan/BISINDO_Makan_004.mp4,Makan,1-hand,train
+Makan__0005,raw_video/Makan/BISINDO_Makan_005.mp4,Makan,1-hand,train
+Makan__0006,raw_video/Makan/BISINDO_Makan_006.mp4,Makan,1-hand,train
+Makan__0007,raw_video/Makan/BISINDO_Makan_007.mp4,Makan,1-hand,train
+Makan__0008,raw_video/Makan/BISINDO_Makan_008.mp4,Makan,1-hand,train
+Makan__0009,raw_video/Makan/BISINDO_Makan_009.mp4,Makan,1-hand,train
+Makan__0010,raw_video/Makan/BISINDO_Makan_010.mp4,Makan,1-hand,train
+Makan__0011,raw_video/Makan/BISINDO_Makan_011.mp4,Makan,1-hand,train
+Makan__0012,raw_video/Makan/BISINDO_Makan_012.mp4,Makan,1-hand,train
+Makan__0013,raw_video/Makan/BISINDO_Makan_013.mp4,Makan,1-hand,train
+Makan__0014,raw_video/Makan/BISINDO_Makan_014.mp4,Makan,1-hand,train
+Makan__0015,raw_video/Makan/BISINDO_Makan_015.mp4,Makan,1-hand,test
+Makan__0016,raw_video/Makan/BISINDO_Makan_016.mp4,Makan,1-hand,train
+Makan__0017,raw_video/Makan/BISINDO_Makan_017.mp4,Makan,1-hand,train
+Makan__0018,raw_video/Makan/BISINDO_Makan_018.mp4,Makan,1-hand,test
+Makan__0019,raw_video/Makan/BISINDO_Makan_019.mp4,Makan,1-hand,train
+Makan__0020,raw_video/Makan/BISINDO_Makan_020.mp4,Makan,1-hand,train
+Makan__0021,raw_video/Makan/BISINDO_Makan_021.mp4,Makan,1-hand,train
+Makan__0022,raw_video/Makan/BISINDO_Makan_022.mp4,Makan,1-hand,train
+Makan__0023,raw_video/Makan/BISINDO_Makan_023.mp4,Makan,1-hand,test
+Makan__0024,raw_video/Makan/BISINDO_Makan_024.mp4,Makan,1-hand,train
+Makan__0025,raw_video/Makan/BISINDO_Makan_025.mp4,Makan,1-hand,train
+Makan__0026,raw_video/Makan/BISINDO_Makan_026.mp4,Makan,1-hand,train
+Makan__0027,raw_video/Makan/BISINDO_Makan_027.mp4,Makan,1-hand,train
+Makan__0028,raw_video/Makan/BISINDO_Makan_028.mp4,Makan,1-hand,train
+Makan__0029,raw_video/Makan/BISINDO_Makan_029.mp4,Makan,1-hand,train
+Makan__0030,raw_video/Makan/BISINDO_Makan_030.mp4,Makan,1-hand,train
+Makan__0031,raw_video/Makan/BISINDO_Makan_031.mp4,Makan,1-hand,train
+Makan__0032,raw_video/Makan/BISINDO_Makan_032.mp4,Makan,1-hand,train
+Makan__0033,raw_video/Makan/BISINDO_Makan_033.mp4,Makan,1-hand,train
+Makan__0034,raw_video/Makan/BISINDO_Makan_034.mp4,Makan,1-hand,train
+Makan__0035,raw_video/Makan/BISINDO_Makan_035.mp4,Makan,1-hand,test
+Makan__0036,raw_video/Makan/BISINDO_Makan_036.mp4,Makan,1-hand,train
+Makan__0037,raw_video/Makan/BISINDO_Makan_037.mp4,Makan,1-hand,train
+Makan__0038,raw_video/Makan/BISINDO_Makan_038.mp4,Makan,1-hand,test
+Makan__0039,raw_video/Makan/BISINDO_Makan_039.mp4,Makan,1-hand,train
+Makan__0040,raw_video/Makan/BISINDO_Makan_040.mp4,Makan,1-hand,train
+Makan__0041,raw_video/Makan/BISINDO_Makan_041.mp4,Makan,1-hand,train
+Makan__0042,raw_video/Makan/BISINDO_Makan_042.mp4,Makan,1-hand,train
+Makan__0043,raw_video/Makan/BISINDO_Makan_043.mp4,Makan,1-hand,test
+Makan__0044,raw_video/Makan/BISINDO_Makan_044.mp4,Makan,1-hand,train
+Makan__0045,raw_video/Makan/BISINDO_Makan_045.mp4,Makan,1-hand,test
+Makan__0046,raw_video/Makan/BISINDO_Makan_046.mp4,Makan,1-hand,test
+Makan__0047,raw_video/Makan/BISINDO_Makan_047.mp4,Makan,1-hand,test
+Makan__0048,raw_video/Makan/BISINDO_Makan_048.mp4,Makan,1-hand,train
+Makan__0049,raw_video/Makan/BISINDO_Makan_049.mp4,Makan,1-hand,train
+Makan__0050,raw_video/Makan/BISINDO_Makan_050.mp4,Makan,1-hand,train
+Mandi__0001,raw_video/Mandi/BISINDO_Mandi_001.mp4,Mandi,1-hand,train
+Mandi__0002,raw_video/Mandi/BISINDO_Mandi_002.mp4,Mandi,1-hand,train
+Mandi__0003,raw_video/Mandi/BISINDO_Mandi_003.mp4,Mandi,1-hand,train
+Mandi__0004,raw_video/Mandi/BISINDO_Mandi_004.mp4,Mandi,1-hand,test
+Mandi__0005,raw_video/Mandi/BISINDO_Mandi_005.mp4,Mandi,1-hand,train
+Mandi__0006,raw_video/Mandi/BISINDO_Mandi_006.mp4,Mandi,1-hand,test
+Mandi__0007,raw_video/Mandi/BISINDO_Mandi_007.mp4,Mandi,1-hand,train
+Mandi__0008,raw_video/Mandi/BISINDO_Mandi_008.mp4,Mandi,1-hand,train
+Mandi__0009,raw_video/Mandi/BISINDO_Mandi_009.mp4,Mandi,1-hand,train
+Mandi__0010,raw_video/Mandi/BISINDO_Mandi_010.mp4,Mandi,1-hand,train
+Mandi__0011,raw_video/Mandi/BISINDO_Mandi_011.mp4,Mandi,1-hand,test
+Mandi__0012,raw_video/Mandi/BISINDO_Mandi_012.mp4,Mandi,1-hand,train
+Mandi__0013,raw_video/Mandi/BISINDO_Mandi_013.mp4,Mandi,1-hand,train
+Mandi__0014,raw_video/Mandi/BISINDO_Mandi_014.mp4,Mandi,1-hand,train
+Mandi__0015,raw_video/Mandi/BISINDO_Mandi_015.mp4,Mandi,1-hand,train
+Mandi__0016,raw_video/Mandi/BISINDO_Mandi_016.mp4,Mandi,1-hand,train
+Mandi__0017,raw_video/Mandi/BISINDO_Mandi_017.mp4,Mandi,1-hand,train
+Mandi__0018,raw_video/Mandi/BISINDO_Mandi_018.mp4,Mandi,1-hand,train
+Mandi__0019,raw_video/Mandi/BISINDO_Mandi_019.mp4,Mandi,1-hand,train
+Mandi__0020,raw_video/Mandi/BISINDO_Mandi_020.mp4,Mandi,1-hand,train
+Mandi__0021,raw_video/Mandi/BISINDO_Mandi_021.mp4,Mandi,1-hand,test
+Mandi__0022,raw_video/Mandi/BISINDO_Mandi_022.mp4,Mandi,1-hand,test
+Mandi__0023,raw_video/Mandi/BISINDO_Mandi_023.mp4,Mandi,1-hand,train
+Mandi__0024,raw_video/Mandi/BISINDO_Mandi_024.mp4,Mandi,1-hand,train
+Mandi__0025,raw_video/Mandi/BISINDO_Mandi_025.mp4,Mandi,1-hand,train
+Mandi__0026,raw_video/Mandi/BISINDO_Mandi_026.mp4,Mandi,1-hand,train
+Mandi__0027,raw_video/Mandi/BISINDO_Mandi_027.mp4,Mandi,1-hand,train
+Mandi__0028,raw_video/Mandi/BISINDO_Mandi_028.mp4,Mandi,1-hand,train
+Mandi__0029,raw_video/Mandi/BISINDO_Mandi_029.mp4,Mandi,1-hand,train
+Mandi__0030,raw_video/Mandi/BISINDO_Mandi_030.mp4,Mandi,1-hand,test
+Mandi__0031,raw_video/Mandi/BISINDO_Mandi_031.mp4,Mandi,1-hand,train
+Mandi__0032,raw_video/Mandi/BISINDO_Mandi_032.mp4,Mandi,1-hand,train
+Mandi__0033,raw_video/Mandi/BISINDO_Mandi_033.mp4,Mandi,1-hand,test
+Mandi__0034,raw_video/Mandi/BISINDO_Mandi_034.mp4,Mandi,1-hand,train
+Mandi__0035,raw_video/Mandi/BISINDO_Mandi_035.mp4,Mandi,1-hand,train
+Mandi__0036,raw_video/Mandi/BISINDO_Mandi_036.mp4,Mandi,1-hand,train
+Mandi__0037,raw_video/Mandi/BISINDO_Mandi_037.mp4,Mandi,1-hand,test
+Mandi__0038,raw_video/Mandi/BISINDO_Mandi_038.mp4,Mandi,1-hand,train
+Mandi__0039,raw_video/Mandi/BISINDO_Mandi_039.mp4,Mandi,1-hand,train
+Mandi__0040,raw_video/Mandi/BISINDO_Mandi_040.mp4,Mandi,1-hand,train
+Mandi__0041,raw_video/Mandi/BISINDO_Mandi_041.mp4,Mandi,1-hand,train
+Mandi__0042,raw_video/Mandi/BISINDO_Mandi_042.mp4,Mandi,1-hand,train
+Mandi__0043,raw_video/Mandi/BISINDO_Mandi_043.mp4,Mandi,1-hand,train
+Mandi__0044,raw_video/Mandi/BISINDO_Mandi_044.mp4,Mandi,1-hand,train
+Mandi__0045,raw_video/Mandi/BISINDO_Mandi_045.mp4,Mandi,1-hand,test
+Mandi__0046,raw_video/Mandi/BISINDO_Mandi_046.mp4,Mandi,1-hand,train
+Mandi__0047,raw_video/Mandi/BISINDO_Mandi_047.mp4,Mandi,1-hand,train
+Mandi__0048,raw_video/Mandi/BISINDO_Mandi_048.mp4,Mandi,1-hand,train
+Mandi__0049,raw_video/Mandi/BISINDO_Mandi_049.mp4,Mandi,1-hand,train
+Mandi__0050,raw_video/Mandi/BISINDO_Mandi_050.mp4,Mandi,1-hand,test
+Marah__0001,raw_video/Marah/BISINDO_Marah_001.mp4,Marah,1-hand,test
+Marah__0002,raw_video/Marah/BISINDO_Marah_002.mp4,Marah,1-hand,train
+Marah__0003,raw_video/Marah/BISINDO_Marah_003.mp4,Marah,1-hand,test
+Marah__0004,raw_video/Marah/BISINDO_Marah_004.mp4,Marah,1-hand,train
+Marah__0005,raw_video/Marah/BISINDO_Marah_005.mp4,Marah,1-hand,train
+Marah__0006,raw_video/Marah/BISINDO_Marah_006.mp4,Marah,1-hand,train
+Marah__0007,raw_video/Marah/BISINDO_Marah_007.mp4,Marah,1-hand,train
+Marah__0008,raw_video/Marah/BISINDO_Marah_008.mp4,Marah,1-hand,train
+Marah__0009,raw_video/Marah/BISINDO_Marah_009.mp4,Marah,1-hand,train
+Marah__0010,raw_video/Marah/BISINDO_Marah_010.mp4,Marah,1-hand,train
+Marah__0011,raw_video/Marah/BISINDO_Marah_011.mp4,Marah,1-hand,test
+Marah__0012,raw_video/Marah/BISINDO_Marah_012.mp4,Marah,1-hand,train
+Marah__0013,raw_video/Marah/BISINDO_Marah_013.mp4,Marah,1-hand,test
+Marah__0014,raw_video/Marah/BISINDO_Marah_014.mp4,Marah,1-hand,test
+Marah__0015,raw_video/Marah/BISINDO_Marah_015.mp4,Marah,1-hand,train
+Marah__0016,raw_video/Marah/BISINDO_Marah_016.mp4,Marah,1-hand,train
+Marah__0017,raw_video/Marah/BISINDO_Marah_017.mp4,Marah,1-hand,train
+Marah__0018,raw_video/Marah/BISINDO_Marah_018.mp4,Marah,1-hand,train
+Marah__0019,raw_video/Marah/BISINDO_Marah_019.mp4,Marah,1-hand,train
+Marah__0020,raw_video/Marah/BISINDO_Marah_020.mp4,Marah,1-hand,train
+Marah__0021,raw_video/Marah/BISINDO_Marah_021.mp4,Marah,1-hand,train
+Marah__0022,raw_video/Marah/BISINDO_Marah_022.mp4,Marah,1-hand,train
+Marah__0023,raw_video/Marah/BISINDO_Marah_023.mp4,Marah,1-hand,train
+Marah__0024,raw_video/Marah/BISINDO_Marah_024.mp4,Marah,1-hand,train
+Marah__0025,raw_video/Marah/BISINDO_Marah_025.mp4,Marah,1-hand,train
+Marah__0026,raw_video/Marah/BISINDO_Marah_026.mp4,Marah,1-hand,test
+Marah__0027,raw_video/Marah/BISINDO_Marah_027.mp4,Marah,1-hand,train
+Marah__0028,raw_video/Marah/BISINDO_Marah_028.mp4,Marah,1-hand,train
+Marah__0029,raw_video/Marah/BISINDO_Marah_029.mp4,Marah,1-hand,train
+Marah__0030,raw_video/Marah/BISINDO_Marah_030.mp4,Marah,1-hand,train
+Marah__0031,raw_video/Marah/BISINDO_Marah_031.mp4,Marah,1-hand,train
+Marah__0032,raw_video/Marah/BISINDO_Marah_032.mp4,Marah,1-hand,train
+Marah__0033,raw_video/Marah/BISINDO_Marah_033.mp4,Marah,1-hand,train
+Marah__0034,raw_video/Marah/BISINDO_Marah_034.mp4,Marah,1-hand,train
+Marah__0035,raw_video/Marah/BISINDO_Marah_035.mp4,Marah,1-hand,train
+Marah__0036,raw_video/Marah/BISINDO_Marah_036.mp4,Marah,1-hand,test
+Marah__0037,raw_video/Marah/BISINDO_Marah_037.mp4,Marah,1-hand,test
+Marah__0038,raw_video/Marah/BISINDO_Marah_038.mp4,Marah,1-hand,test
+Marah__0039,raw_video/Marah/BISINDO_Marah_039.mp4,Marah,1-hand,train
+Marah__0040,raw_video/Marah/BISINDO_Marah_040.mp4,Marah,1-hand,train
+Marah__0041,raw_video/Marah/BISINDO_Marah_041.mp4,Marah,1-hand,train
+Marah__0042,raw_video/Marah/BISINDO_Marah_042.mp4,Marah,1-hand,train
+Marah__0043,raw_video/Marah/BISINDO_Marah_043.mp4,Marah,1-hand,train
+Marah__0044,raw_video/Marah/BISINDO_Marah_044.mp4,Marah,1-hand,train
+Marah__0045,raw_video/Marah/BISINDO_Marah_045.mp4,Marah,1-hand,train
+Marah__0046,raw_video/Marah/BISINDO_Marah_046.mp4,Marah,1-hand,train
+Marah__0047,raw_video/Marah/BISINDO_Marah_047.mp4,Marah,1-hand,test
+Marah__0048,raw_video/Marah/BISINDO_Marah_048.mp4,Marah,1-hand,train
+Marah__0049,raw_video/Marah/BISINDO_Marah_049.mp4,Marah,1-hand,train
+Marah__0050,raw_video/Marah/BISINDO_Marah_050.mp4,Marah,1-hand,train
+Melihat__0001,raw_video/Melihat/BISINDO_Melihat_001.mp4,Melihat,1-hand,train
+Melihat__0002,raw_video/Melihat/BISINDO_Melihat_002.mp4,Melihat,1-hand,train
+Melihat__0003,raw_video/Melihat/BISINDO_Melihat_003.mp4,Melihat,1-hand,train
+Melihat__0004,raw_video/Melihat/BISINDO_Melihat_004.mp4,Melihat,1-hand,train
+Melihat__0005,raw_video/Melihat/BISINDO_Melihat_005.mp4,Melihat,1-hand,test
+Melihat__0006,raw_video/Melihat/BISINDO_Melihat_006.mp4,Melihat,1-hand,train
+Melihat__0007,raw_video/Melihat/BISINDO_Melihat_007.mp4,Melihat,1-hand,train
+Melihat__0008,raw_video/Melihat/BISINDO_Melihat_008.mp4,Melihat,1-hand,train
+Melihat__0009,raw_video/Melihat/BISINDO_Melihat_009.mp4,Melihat,1-hand,train
+Melihat__0010,raw_video/Melihat/BISINDO_Melihat_010.mp4,Melihat,1-hand,train
+Melihat__0011,raw_video/Melihat/BISINDO_Melihat_011.mp4,Melihat,1-hand,train
+Melihat__0012,raw_video/Melihat/BISINDO_Melihat_012.mp4,Melihat,1-hand,train
+Melihat__0013,raw_video/Melihat/BISINDO_Melihat_013.mp4,Melihat,1-hand,train
+Melihat__0014,raw_video/Melihat/BISINDO_Melihat_014.mp4,Melihat,1-hand,test
+Melihat__0015,raw_video/Melihat/BISINDO_Melihat_015.mp4,Melihat,1-hand,train
+Melihat__0016,raw_video/Melihat/BISINDO_Melihat_016.mp4,Melihat,1-hand,train
+Melihat__0017,raw_video/Melihat/BISINDO_Melihat_017.mp4,Melihat,1-hand,train
+Melihat__0018,raw_video/Melihat/BISINDO_Melihat_018.mp4,Melihat,1-hand,train
+Melihat__0019,raw_video/Melihat/BISINDO_Melihat_019.mp4,Melihat,1-hand,test
+Melihat__0020,raw_video/Melihat/BISINDO_Melihat_020.mp4,Melihat,1-hand,train
+Melihat__0021,raw_video/Melihat/BISINDO_Melihat_021.mp4,Melihat,1-hand,test
+Melihat__0022,raw_video/Melihat/BISINDO_Melihat_022.mp4,Melihat,1-hand,train
+Melihat__0023,raw_video/Melihat/BISINDO_Melihat_023.mp4,Melihat,1-hand,train
+Melihat__0024,raw_video/Melihat/BISINDO_Melihat_024.mp4,Melihat,1-hand,train
+Melihat__0025,raw_video/Melihat/BISINDO_Melihat_025.mp4,Melihat,1-hand,train
+Melihat__0026,raw_video/Melihat/BISINDO_Melihat_026.mp4,Melihat,1-hand,test
+Melihat__0027,raw_video/Melihat/BISINDO_Melihat_027.mp4,Melihat,1-hand,train
+Melihat__0028,raw_video/Melihat/BISINDO_Melihat_028.mp4,Melihat,1-hand,train
+Melihat__0029,raw_video/Melihat/BISINDO_Melihat_029.mp4,Melihat,1-hand,train
+Melihat__0030,raw_video/Melihat/BISINDO_Melihat_030.mp4,Melihat,1-hand,test
+Melihat__0031,raw_video/Melihat/BISINDO_Melihat_031.mp4,Melihat,1-hand,train
+Melihat__0032,raw_video/Melihat/BISINDO_Melihat_032.mp4,Melihat,1-hand,train
+Melihat__0033,raw_video/Melihat/BISINDO_Melihat_033.mp4,Melihat,1-hand,train
+Melihat__0034,raw_video/Melihat/BISINDO_Melihat_034.mp4,Melihat,1-hand,train
+Melihat__0035,raw_video/Melihat/BISINDO_Melihat_035.mp4,Melihat,1-hand,test
+Melihat__0036,raw_video/Melihat/BISINDO_Melihat_036.mp4,Melihat,1-hand,train
+Melihat__0037,raw_video/Melihat/BISINDO_Melihat_037.mp4,Melihat,1-hand,test
+Melihat__0038,raw_video/Melihat/BISINDO_Melihat_038.mp4,Melihat,1-hand,train
+Melihat__0039,raw_video/Melihat/BISINDO_Melihat_039.mp4,Melihat,1-hand,train
+Melihat__0040,raw_video/Melihat/BISINDO_Melihat_040.mp4,Melihat,1-hand,train
+Melihat__0041,raw_video/Melihat/BISINDO_Melihat_041.mp4,Melihat,1-hand,train
+Melihat__0042,raw_video/Melihat/BISINDO_Melihat_042.mp4,Melihat,1-hand,train
+Melihat__0043,raw_video/Melihat/BISINDO_Melihat_043.mp4,Melihat,1-hand,train
+Melihat__0044,raw_video/Melihat/BISINDO_Melihat_044.mp4,Melihat,1-hand,train
+Melihat__0045,raw_video/Melihat/BISINDO_Melihat_045.mp4,Melihat,1-hand,train
+Melihat__0046,raw_video/Melihat/BISINDO_Melihat_046.mp4,Melihat,1-hand,train
+Melihat__0047,raw_video/Melihat/BISINDO_Melihat_047.mp4,Melihat,1-hand,train
+Melihat__0048,raw_video/Melihat/BISINDO_Melihat_048.mp4,Melihat,1-hand,train
+Melihat__0049,raw_video/Melihat/BISINDO_Melihat_049.mp4,Melihat,1-hand,test
+Melihat__0050,raw_video/Melihat/BISINDO_Melihat_050.mp4,Melihat,1-hand,test
+Membaca__0001,raw_video/Membaca/BISINDO_Membaca_001.mp4,Membaca,2-hand,train
+Membaca__0002,raw_video/Membaca/BISINDO_Membaca_002.mp4,Membaca,2-hand,test
+Membaca__0003,raw_video/Membaca/BISINDO_Membaca_003.mp4,Membaca,2-hand,train
+Membaca__0004,raw_video/Membaca/BISINDO_Membaca_004.mp4,Membaca,2-hand,test
+Membaca__0005,raw_video/Membaca/BISINDO_Membaca_005.mp4,Membaca,2-hand,test
+Membaca__0006,raw_video/Membaca/BISINDO_Membaca_006.mp4,Membaca,2-hand,train
+Membaca__0007,raw_video/Membaca/BISINDO_Membaca_007.mp4,Membaca,2-hand,train
+Membaca__0008,raw_video/Membaca/BISINDO_Membaca_008.mp4,Membaca,2-hand,train
+Membaca__0009,raw_video/Membaca/BISINDO_Membaca_009.mp4,Membaca,2-hand,train
+Membaca__0010,raw_video/Membaca/BISINDO_Membaca_010.mp4,Membaca,2-hand,test
+Membaca__0011,raw_video/Membaca/BISINDO_Membaca_011.mp4,Membaca,2-hand,train
+Membaca__0012,raw_video/Membaca/BISINDO_Membaca_012.mp4,Membaca,2-hand,train
+Membaca__0013,raw_video/Membaca/BISINDO_Membaca_013.mp4,Membaca,2-hand,train
+Membaca__0014,raw_video/Membaca/BISINDO_Membaca_014.mp4,Membaca,2-hand,train
+Membaca__0015,raw_video/Membaca/BISINDO_Membaca_015.mp4,Membaca,2-hand,train
+Membaca__0016,raw_video/Membaca/BISINDO_Membaca_016.mp4,Membaca,2-hand,train
+Membaca__0017,raw_video/Membaca/BISINDO_Membaca_017.mp4,Membaca,2-hand,train
+Membaca__0018,raw_video/Membaca/BISINDO_Membaca_018.mp4,Membaca,2-hand,train
+Membaca__0019,raw_video/Membaca/BISINDO_Membaca_019.mp4,Membaca,2-hand,train
+Membaca__0020,raw_video/Membaca/BISINDO_Membaca_020.mp4,Membaca,2-hand,train
+Membaca__0021,raw_video/Membaca/BISINDO_Membaca_021.mp4,Membaca,2-hand,train
+Membaca__0022,raw_video/Membaca/BISINDO_Membaca_022.mp4,Membaca,2-hand,test
+Membaca__0023,raw_video/Membaca/BISINDO_Membaca_023.mp4,Membaca,2-hand,train
+Membaca__0024,raw_video/Membaca/BISINDO_Membaca_024.mp4,Membaca,2-hand,train
+Membaca__0025,raw_video/Membaca/BISINDO_Membaca_025.mp4,Membaca,2-hand,train
+Membaca__0026,raw_video/Membaca/BISINDO_Membaca_026.mp4,Membaca,2-hand,train
+Membaca__0027,raw_video/Membaca/BISINDO_Membaca_027.mp4,Membaca,2-hand,test
+Membaca__0028,raw_video/Membaca/BISINDO_Membaca_028.mp4,Membaca,2-hand,train
+Membaca__0029,raw_video/Membaca/BISINDO_Membaca_029.mp4,Membaca,2-hand,train
+Membaca__0030,raw_video/Membaca/BISINDO_Membaca_030.mp4,Membaca,2-hand,train
+Membaca__0031,raw_video/Membaca/BISINDO_Membaca_031.mp4,Membaca,2-hand,train
+Membaca__0032,raw_video/Membaca/BISINDO_Membaca_032.mp4,Membaca,2-hand,train
+Membaca__0033,raw_video/Membaca/BISINDO_Membaca_033.mp4,Membaca,2-hand,test
+Membaca__0034,raw_video/Membaca/BISINDO_Membaca_034.mp4,Membaca,2-hand,train
+Membaca__0035,raw_video/Membaca/BISINDO_Membaca_035.mp4,Membaca,2-hand,train
+Membaca__0036,raw_video/Membaca/BISINDO_Membaca_036.mp4,Membaca,2-hand,train
+Membaca__0037,raw_video/Membaca/BISINDO_Membaca_037.mp4,Membaca,2-hand,test
+Membaca__0038,raw_video/Membaca/BISINDO_Membaca_038.mp4,Membaca,2-hand,train
+Membaca__0039,raw_video/Membaca/BISINDO_Membaca_039.mp4,Membaca,2-hand,train
+Membaca__0040,raw_video/Membaca/BISINDO_Membaca_040.mp4,Membaca,2-hand,train
+Membaca__0041,raw_video/Membaca/BISINDO_Membaca_041.mp4,Membaca,2-hand,train
+Membaca__0042,raw_video/Membaca/BISINDO_Membaca_042.mp4,Membaca,2-hand,train
+Membaca__0043,raw_video/Membaca/BISINDO_Membaca_043.mp4,Membaca,2-hand,test
+Membaca__0044,raw_video/Membaca/BISINDO_Membaca_044.mp4,Membaca,2-hand,train
+Membaca__0045,raw_video/Membaca/BISINDO_Membaca_045.mp4,Membaca,2-hand,train
+Membaca__0046,raw_video/Membaca/BISINDO_Membaca_046.mp4,Membaca,2-hand,train
+Membaca__0047,raw_video/Membaca/BISINDO_Membaca_047.mp4,Membaca,2-hand,train
+Membaca__0048,raw_video/Membaca/BISINDO_Membaca_048.mp4,Membaca,2-hand,train
+Membaca__0049,raw_video/Membaca/BISINDO_Membaca_049.mp4,Membaca,2-hand,train
+Membaca__0050,raw_video/Membaca/BISINDO_Membaca_050.mp4,Membaca,2-hand,test
+Menulis__0001,raw_video/Menulis/BISINDO_Menulis_001.mp4,Menulis,2-hand,train
+Menulis__0002,raw_video/Menulis/BISINDO_Menulis_002.mp4,Menulis,2-hand,train
+Menulis__0003,raw_video/Menulis/BISINDO_Menulis_003.mp4,Menulis,2-hand,train
+Menulis__0004,raw_video/Menulis/BISINDO_Menulis_004.mp4,Menulis,2-hand,test
+Menulis__0005,raw_video/Menulis/BISINDO_Menulis_005.mp4,Menulis,2-hand,test
+Menulis__0006,raw_video/Menulis/BISINDO_Menulis_006.mp4,Menulis,2-hand,train
+Menulis__0007,raw_video/Menulis/BISINDO_Menulis_007.mp4,Menulis,2-hand,train
+Menulis__0008,raw_video/Menulis/BISINDO_Menulis_008.mp4,Menulis,2-hand,test
+Menulis__0009,raw_video/Menulis/BISINDO_Menulis_009.mp4,Menulis,2-hand,train
+Menulis__0010,raw_video/Menulis/BISINDO_Menulis_010.mp4,Menulis,2-hand,train
+Menulis__0011,raw_video/Menulis/BISINDO_Menulis_011.mp4,Menulis,2-hand,train
+Menulis__0012,raw_video/Menulis/BISINDO_Menulis_012.mp4,Menulis,2-hand,train
+Menulis__0013,raw_video/Menulis/BISINDO_Menulis_013.mp4,Menulis,2-hand,train
+Menulis__0014,raw_video/Menulis/BISINDO_Menulis_014.mp4,Menulis,2-hand,train
+Menulis__0015,raw_video/Menulis/BISINDO_Menulis_015.mp4,Menulis,2-hand,train
+Menulis__0016,raw_video/Menulis/BISINDO_Menulis_016.mp4,Menulis,2-hand,train
+Menulis__0017,raw_video/Menulis/BISINDO_Menulis_017.mp4,Menulis,2-hand,train
+Menulis__0018,raw_video/Menulis/BISINDO_Menulis_018.mp4,Menulis,2-hand,train
+Menulis__0019,raw_video/Menulis/BISINDO_Menulis_019.mp4,Menulis,2-hand,train
+Menulis__0020,raw_video/Menulis/BISINDO_Menulis_020.mp4,Menulis,2-hand,train
+Menulis__0021,raw_video/Menulis/BISINDO_Menulis_021.mp4,Menulis,2-hand,train
+Menulis__0022,raw_video/Menulis/BISINDO_Menulis_022.mp4,Menulis,2-hand,train
+Menulis__0023,raw_video/Menulis/BISINDO_Menulis_023.mp4,Menulis,2-hand,train
+Menulis__0024,raw_video/Menulis/BISINDO_Menulis_024.mp4,Menulis,2-hand,train
+Menulis__0025,raw_video/Menulis/BISINDO_Menulis_025.mp4,Menulis,2-hand,train
+Menulis__0026,raw_video/Menulis/BISINDO_Menulis_026.mp4,Menulis,2-hand,train
+Menulis__0027,raw_video/Menulis/BISINDO_Menulis_027.mp4,Menulis,2-hand,train
+Menulis__0028,raw_video/Menulis/BISINDO_Menulis_028.mp4,Menulis,2-hand,test
+Menulis__0029,raw_video/Menulis/BISINDO_Menulis_029.mp4,Menulis,2-hand,train
+Menulis__0030,raw_video/Menulis/BISINDO_Menulis_030.mp4,Menulis,2-hand,train
+Menulis__0031,raw_video/Menulis/BISINDO_Menulis_031.mp4,Menulis,2-hand,test
+Menulis__0032,raw_video/Menulis/BISINDO_Menulis_032.mp4,Menulis,2-hand,train
+Menulis__0033,raw_video/Menulis/BISINDO_Menulis_033.mp4,Menulis,2-hand,train
+Menulis__0034,raw_video/Menulis/BISINDO_Menulis_034.mp4,Menulis,2-hand,train
+Menulis__0035,raw_video/Menulis/BISINDO_Menulis_035.mp4,Menulis,2-hand,train
+Menulis__0036,raw_video/Menulis/BISINDO_Menulis_036.mp4,Menulis,2-hand,test
+Menulis__0037,raw_video/Menulis/BISINDO_Menulis_037.mp4,Menulis,2-hand,test
+Menulis__0038,raw_video/Menulis/BISINDO_Menulis_038.mp4,Menulis,2-hand,train
+Menulis__0039,raw_video/Menulis/BISINDO_Menulis_039.mp4,Menulis,2-hand,train
+Menulis__0040,raw_video/Menulis/BISINDO_Menulis_040.mp4,Menulis,2-hand,train
+Menulis__0041,raw_video/Menulis/BISINDO_Menulis_041.mp4,Menulis,2-hand,train
+Menulis__0042,raw_video/Menulis/BISINDO_Menulis_042.mp4,Menulis,2-hand,test
+Menulis__0043,raw_video/Menulis/BISINDO_Menulis_043.mp4,Menulis,2-hand,train
+Menulis__0044,raw_video/Menulis/BISINDO_Menulis_044.mp4,Menulis,2-hand,test
+Menulis__0045,raw_video/Menulis/BISINDO_Menulis_045.mp4,Menulis,2-hand,train
+Menulis__0046,raw_video/Menulis/BISINDO_Menulis_046.mp4,Menulis,2-hand,train
+Menulis__0047,raw_video/Menulis/BISINDO_Menulis_047.mp4,Menulis,2-hand,train
+Menulis__0048,raw_video/Menulis/BISINDO_Menulis_048.mp4,Menulis,2-hand,test
+Menulis__0049,raw_video/Menulis/BISINDO_Menulis_049.mp4,Menulis,2-hand,train
+Menulis__0050,raw_video/Menulis/BISINDO_Menulis_050.mp4,Menulis,2-hand,train
+Mereka__0001,raw_video/Mereka/BISINDO_Mereka_001.mp4,Mereka,1-hand,train
+Mereka__0002,raw_video/Mereka/BISINDO_Mereka_002.mp4,Mereka,1-hand,train
+Mereka__0003,raw_video/Mereka/BISINDO_Mereka_003.mp4,Mereka,1-hand,train
+Mereka__0004,raw_video/Mereka/BISINDO_Mereka_004.mp4,Mereka,1-hand,train
+Mereka__0005,raw_video/Mereka/BISINDO_Mereka_005.mp4,Mereka,1-hand,train
+Mereka__0006,raw_video/Mereka/BISINDO_Mereka_006.mp4,Mereka,1-hand,test
+Mereka__0007,raw_video/Mereka/BISINDO_Mereka_007.mp4,Mereka,1-hand,test
+Mereka__0008,raw_video/Mereka/BISINDO_Mereka_008.mp4,Mereka,1-hand,train
+Mereka__0009,raw_video/Mereka/BISINDO_Mereka_009.mp4,Mereka,1-hand,train
+Mereka__0010,raw_video/Mereka/BISINDO_Mereka_010.mp4,Mereka,1-hand,train
+Mereka__0011,raw_video/Mereka/BISINDO_Mereka_011.mp4,Mereka,1-hand,train
+Mereka__0012,raw_video/Mereka/BISINDO_Mereka_012.mp4,Mereka,1-hand,train
+Mereka__0013,raw_video/Mereka/BISINDO_Mereka_013.mp4,Mereka,1-hand,train
+Mereka__0014,raw_video/Mereka/BISINDO_Mereka_014.mp4,Mereka,1-hand,train
+Mereka__0015,raw_video/Mereka/BISINDO_Mereka_015.mp4,Mereka,1-hand,train
+Mereka__0016,raw_video/Mereka/BISINDO_Mereka_016.mp4,Mereka,1-hand,train
+Mereka__0017,raw_video/Mereka/BISINDO_Mereka_017.mp4,Mereka,1-hand,test
+Mereka__0018,raw_video/Mereka/BISINDO_Mereka_018.mp4,Mereka,1-hand,train
+Mereka__0019,raw_video/Mereka/BISINDO_Mereka_019.mp4,Mereka,1-hand,train
+Mereka__0020,raw_video/Mereka/BISINDO_Mereka_020.mp4,Mereka,1-hand,train
+Mereka__0021,raw_video/Mereka/BISINDO_Mereka_021.mp4,Mereka,1-hand,train
+Mereka__0022,raw_video/Mereka/BISINDO_Mereka_022.mp4,Mereka,1-hand,train
+Mereka__0023,raw_video/Mereka/BISINDO_Mereka_023.mp4,Mereka,1-hand,train
+Mereka__0024,raw_video/Mereka/BISINDO_Mereka_024.mp4,Mereka,1-hand,test
+Mereka__0025,raw_video/Mereka/BISINDO_Mereka_025.mp4,Mereka,1-hand,test
+Mereka__0026,raw_video/Mereka/BISINDO_Mereka_026.mp4,Mereka,1-hand,train
+Mereka__0027,raw_video/Mereka/BISINDO_Mereka_027.mp4,Mereka,1-hand,test
+Mereka__0028,raw_video/Mereka/BISINDO_Mereka_028.mp4,Mereka,1-hand,train
+Mereka__0029,raw_video/Mereka/BISINDO_Mereka_029.mp4,Mereka,1-hand,train
+Mereka__0030,raw_video/Mereka/BISINDO_Mereka_030.mp4,Mereka,1-hand,train
+Mereka__0031,raw_video/Mereka/BISINDO_Mereka_031.mp4,Mereka,1-hand,train
+Mereka__0032,raw_video/Mereka/BISINDO_Mereka_032.mp4,Mereka,1-hand,train
+Mereka__0033,raw_video/Mereka/BISINDO_Mereka_033.mp4,Mereka,1-hand,train
+Mereka__0034,raw_video/Mereka/BISINDO_Mereka_034.mp4,Mereka,1-hand,test
+Mereka__0035,raw_video/Mereka/BISINDO_Mereka_035.mp4,Mereka,1-hand,train
+Mereka__0036,raw_video/Mereka/BISINDO_Mereka_036.mp4,Mereka,1-hand,train
+Mereka__0037,raw_video/Mereka/BISINDO_Mereka_037.mp4,Mereka,1-hand,train
+Mereka__0038,raw_video/Mereka/BISINDO_Mereka_038.mp4,Mereka,1-hand,train
+Mereka__0039,raw_video/Mereka/BISINDO_Mereka_039.mp4,Mereka,1-hand,train
+Mereka__0040,raw_video/Mereka/BISINDO_Mereka_040.mp4,Mereka,1-hand,train
+Mereka__0041,raw_video/Mereka/BISINDO_Mereka_041.mp4,Mereka,1-hand,train
+Mereka__0042,raw_video/Mereka/BISINDO_Mereka_042.mp4,Mereka,1-hand,train
+Mereka__0043,raw_video/Mereka/BISINDO_Mereka_043.mp4,Mereka,1-hand,test
+Mereka__0044,raw_video/Mereka/BISINDO_Mereka_044.mp4,Mereka,1-hand,test
+Mereka__0045,raw_video/Mereka/BISINDO_Mereka_045.mp4,Mereka,1-hand,test
+Mereka__0046,raw_video/Mereka/BISINDO_Mereka_046.mp4,Mereka,1-hand,train
+Mereka__0047,raw_video/Mereka/BISINDO_Mereka_047.mp4,Mereka,1-hand,train
+Mereka__0048,raw_video/Mereka/BISINDO_Mereka_048.mp4,Mereka,1-hand,train
+Mereka__0049,raw_video/Mereka/BISINDO_Mereka_049.mp4,Mereka,1-hand,train
+Mereka__0050,raw_video/Mereka/BISINDO_Mereka_050.mp4,Mereka,1-hand,train
+Minum__0001,raw_video/Minum/BISINDO_Minum_001.mp4,Minum,1-hand,train
+Minum__0002,raw_video/Minum/BISINDO_Minum_002.mp4,Minum,1-hand,train
+Minum__0003,raw_video/Minum/BISINDO_Minum_003.mp4,Minum,1-hand,test
+Minum__0004,raw_video/Minum/BISINDO_Minum_004.mp4,Minum,1-hand,train
+Minum__0005,raw_video/Minum/BISINDO_Minum_005.mp4,Minum,1-hand,train
+Minum__0006,raw_video/Minum/BISINDO_Minum_006.mp4,Minum,1-hand,train
+Minum__0007,raw_video/Minum/BISINDO_Minum_007.mp4,Minum,1-hand,train
+Minum__0008,raw_video/Minum/BISINDO_Minum_008.mp4,Minum,1-hand,train
+Minum__0009,raw_video/Minum/BISINDO_Minum_009.mp4,Minum,1-hand,train
+Minum__0010,raw_video/Minum/BISINDO_Minum_010.mp4,Minum,1-hand,test
+Minum__0011,raw_video/Minum/BISINDO_Minum_011.mp4,Minum,1-hand,train
+Minum__0012,raw_video/Minum/BISINDO_Minum_012.mp4,Minum,1-hand,train
+Minum__0013,raw_video/Minum/BISINDO_Minum_013.mp4,Minum,1-hand,train
+Minum__0014,raw_video/Minum/BISINDO_Minum_014.mp4,Minum,1-hand,train
+Minum__0015,raw_video/Minum/BISINDO_Minum_015.mp4,Minum,1-hand,train
+Minum__0016,raw_video/Minum/BISINDO_Minum_016.mp4,Minum,1-hand,train
+Minum__0017,raw_video/Minum/BISINDO_Minum_017.mp4,Minum,1-hand,train
+Minum__0018,raw_video/Minum/BISINDO_Minum_018.mp4,Minum,1-hand,train
+Minum__0019,raw_video/Minum/BISINDO_Minum_019.mp4,Minum,1-hand,test
+Minum__0020,raw_video/Minum/BISINDO_Minum_020.mp4,Minum,1-hand,train
+Minum__0021,raw_video/Minum/BISINDO_Minum_021.mp4,Minum,1-hand,train
+Minum__0022,raw_video/Minum/BISINDO_Minum_022.mp4,Minum,1-hand,train
+Minum__0023,raw_video/Minum/BISINDO_Minum_023.mp4,Minum,1-hand,test
+Minum__0024,raw_video/Minum/BISINDO_Minum_024.mp4,Minum,1-hand,train
+Minum__0025,raw_video/Minum/BISINDO_Minum_025.mp4,Minum,1-hand,train
+Minum__0026,raw_video/Minum/BISINDO_Minum_026.mp4,Minum,1-hand,train
+Minum__0027,raw_video/Minum/BISINDO_Minum_027.mp4,Minum,1-hand,train
+Minum__0028,raw_video/Minum/BISINDO_Minum_028.mp4,Minum,1-hand,train
+Minum__0029,raw_video/Minum/BISINDO_Minum_029.mp4,Minum,1-hand,test
+Minum__0030,raw_video/Minum/BISINDO_Minum_030.mp4,Minum,1-hand,train
+Minum__0031,raw_video/Minum/BISINDO_Minum_031.mp4,Minum,1-hand,train
+Minum__0032,raw_video/Minum/BISINDO_Minum_032.mp4,Minum,1-hand,test
+Minum__0033,raw_video/Minum/BISINDO_Minum_033.mp4,Minum,1-hand,test
+Minum__0034,raw_video/Minum/BISINDO_Minum_034.mp4,Minum,1-hand,test
+Minum__0035,raw_video/Minum/BISINDO_Minum_035.mp4,Minum,1-hand,train
+Minum__0036,raw_video/Minum/BISINDO_Minum_036.mp4,Minum,1-hand,train
+Minum__0037,raw_video/Minum/BISINDO_Minum_037.mp4,Minum,1-hand,train
+Minum__0038,raw_video/Minum/BISINDO_Minum_038.mp4,Minum,1-hand,train
+Minum__0039,raw_video/Minum/BISINDO_Minum_039.mp4,Minum,1-hand,test
+Minum__0040,raw_video/Minum/BISINDO_Minum_040.mp4,Minum,1-hand,train
+Minum__0041,raw_video/Minum/BISINDO_Minum_041.mp4,Minum,1-hand,train
+Minum__0042,raw_video/Minum/BISINDO_Minum_042.mp4,Minum,1-hand,train
+Minum__0043,raw_video/Minum/BISINDO_Minum_043.mp4,Minum,1-hand,train
+Minum__0044,raw_video/Minum/BISINDO_Minum_044.mp4,Minum,1-hand,train
+Minum__0045,raw_video/Minum/BISINDO_Minum_045.mp4,Minum,1-hand,train
+Minum__0046,raw_video/Minum/BISINDO_Minum_046.mp4,Minum,1-hand,test
+Minum__0047,raw_video/Minum/BISINDO_Minum_047.mp4,Minum,1-hand,train
+Minum__0048,raw_video/Minum/BISINDO_Minum_048.mp4,Minum,1-hand,train
+Minum__0049,raw_video/Minum/BISINDO_Minum_049.mp4,Minum,1-hand,train
+Minum__0050,raw_video/Minum/BISINDO_Minum_050.mp4,Minum,1-hand,train
+Pendek__0001,raw_video/Pendek/BISINDO_Pendek_001.mp4,Pendek,1-hand,test
+Pendek__0002,raw_video/Pendek/BISINDO_Pendek_002.mp4,Pendek,1-hand,test
+Pendek__0003,raw_video/Pendek/BISINDO_Pendek_003.mp4,Pendek,1-hand,train
+Pendek__0004,raw_video/Pendek/BISINDO_Pendek_004.mp4,Pendek,1-hand,train
+Pendek__0005,raw_video/Pendek/BISINDO_Pendek_005.mp4,Pendek,1-hand,test
+Pendek__0006,raw_video/Pendek/BISINDO_Pendek_006.mp4,Pendek,1-hand,train
+Pendek__0007,raw_video/Pendek/BISINDO_Pendek_007.mp4,Pendek,1-hand,train
+Pendek__0008,raw_video/Pendek/BISINDO_Pendek_008.mp4,Pendek,1-hand,train
+Pendek__0009,raw_video/Pendek/BISINDO_Pendek_009.mp4,Pendek,1-hand,train
+Pendek__0010,raw_video/Pendek/BISINDO_Pendek_010.mp4,Pendek,1-hand,train
+Pendek__0011,raw_video/Pendek/BISINDO_Pendek_011.mp4,Pendek,1-hand,train
+Pendek__0012,raw_video/Pendek/BISINDO_Pendek_012.mp4,Pendek,1-hand,train
+Pendek__0013,raw_video/Pendek/BISINDO_Pendek_013.mp4,Pendek,1-hand,train
+Pendek__0014,raw_video/Pendek/BISINDO_Pendek_014.mp4,Pendek,1-hand,train
+Pendek__0015,raw_video/Pendek/BISINDO_Pendek_015.mp4,Pendek,1-hand,train
+Pendek__0016,raw_video/Pendek/BISINDO_Pendek_016.mp4,Pendek,1-hand,train
+Pendek__0017,raw_video/Pendek/BISINDO_Pendek_017.mp4,Pendek,1-hand,train
+Pendek__0018,raw_video/Pendek/BISINDO_Pendek_018.mp4,Pendek,1-hand,test
+Pendek__0019,raw_video/Pendek/BISINDO_Pendek_019.mp4,Pendek,1-hand,test
+Pendek__0020,raw_video/Pendek/BISINDO_Pendek_020.mp4,Pendek,1-hand,train
+Pendek__0021,raw_video/Pendek/BISINDO_Pendek_021.mp4,Pendek,1-hand,test
+Pendek__0022,raw_video/Pendek/BISINDO_Pendek_022.mp4,Pendek,1-hand,train
+Pendek__0023,raw_video/Pendek/BISINDO_Pendek_023.mp4,Pendek,1-hand,train
+Pendek__0024,raw_video/Pendek/BISINDO_Pendek_024.mp4,Pendek,1-hand,train
+Pendek__0025,raw_video/Pendek/BISINDO_Pendek_025.mp4,Pendek,1-hand,train
+Pendek__0026,raw_video/Pendek/BISINDO_Pendek_026.mp4,Pendek,1-hand,train
+Pendek__0027,raw_video/Pendek/BISINDO_Pendek_027.mp4,Pendek,1-hand,train
+Pendek__0028,raw_video/Pendek/BISINDO_Pendek_028.mp4,Pendek,1-hand,train
+Pendek__0029,raw_video/Pendek/BISINDO_Pendek_029.mp4,Pendek,1-hand,test
+Pendek__0030,raw_video/Pendek/BISINDO_Pendek_030.mp4,Pendek,1-hand,train
+Pendek__0031,raw_video/Pendek/BISINDO_Pendek_031.mp4,Pendek,1-hand,train
+Pendek__0032,raw_video/Pendek/BISINDO_Pendek_032.mp4,Pendek,1-hand,train
+Pendek__0033,raw_video/Pendek/BISINDO_Pendek_033.mp4,Pendek,1-hand,train
+Pendek__0034,raw_video/Pendek/BISINDO_Pendek_034.mp4,Pendek,1-hand,train
+Pendek__0035,raw_video/Pendek/BISINDO_Pendek_035.mp4,Pendek,1-hand,train
+Pendek__0036,raw_video/Pendek/BISINDO_Pendek_036.mp4,Pendek,1-hand,test
+Pendek__0037,raw_video/Pendek/BISINDO_Pendek_037.mp4,Pendek,1-hand,train
+Pendek__0038,raw_video/Pendek/BISINDO_Pendek_038.mp4,Pendek,1-hand,train
+Pendek__0039,raw_video/Pendek/BISINDO_Pendek_039.mp4,Pendek,1-hand,train
+Pendek__0040,raw_video/Pendek/BISINDO_Pendek_040.mp4,Pendek,1-hand,train
+Pendek__0041,raw_video/Pendek/BISINDO_Pendek_041.mp4,Pendek,1-hand,train
+Pendek__0042,raw_video/Pendek/BISINDO_Pendek_042.mp4,Pendek,1-hand,train
+Pendek__0043,raw_video/Pendek/BISINDO_Pendek_043.mp4,Pendek,1-hand,train
+Pendek__0044,raw_video/Pendek/BISINDO_Pendek_044.mp4,Pendek,1-hand,train
+Pendek__0045,raw_video/Pendek/BISINDO_Pendek_045.mp4,Pendek,1-hand,train
+Pendek__0046,raw_video/Pendek/BISINDO_Pendek_046.mp4,Pendek,1-hand,train
+Pendek__0047,raw_video/Pendek/BISINDO_Pendek_047.mp4,Pendek,1-hand,train
+Pendek__0048,raw_video/Pendek/BISINDO_Pendek_048.mp4,Pendek,1-hand,test
+Pendek__0049,raw_video/Pendek/BISINDO_Pendek_049.mp4,Pendek,1-hand,test
+Pendek__0050,raw_video/Pendek/BISINDO_Pendek_050.mp4,Pendek,1-hand,train
+Ramah__0001,raw_video/Ramah/BISINDO_Ramah_001.mp4,Ramah,1-hand,train
+Ramah__0002,raw_video/Ramah/BISINDO_Ramah_002.mp4,Ramah,1-hand,train
+Ramah__0003,raw_video/Ramah/BISINDO_Ramah_003.mp4,Ramah,1-hand,train
+Ramah__0004,raw_video/Ramah/BISINDO_Ramah_004.mp4,Ramah,1-hand,train
+Ramah__0005,raw_video/Ramah/BISINDO_Ramah_005.mp4,Ramah,1-hand,train
+Ramah__0006,raw_video/Ramah/BISINDO_Ramah_006.mp4,Ramah,1-hand,test
+Ramah__0007,raw_video/Ramah/BISINDO_Ramah_007.mp4,Ramah,1-hand,train
+Ramah__0008,raw_video/Ramah/BISINDO_Ramah_008.mp4,Ramah,1-hand,train
+Ramah__0009,raw_video/Ramah/BISINDO_Ramah_009.mp4,Ramah,1-hand,train
+Ramah__0010,raw_video/Ramah/BISINDO_Ramah_010.mp4,Ramah,1-hand,train
+Ramah__0011,raw_video/Ramah/BISINDO_Ramah_011.mp4,Ramah,1-hand,test
+Ramah__0012,raw_video/Ramah/BISINDO_Ramah_012.mp4,Ramah,1-hand,train
+Ramah__0013,raw_video/Ramah/BISINDO_Ramah_013.mp4,Ramah,1-hand,train
+Ramah__0014,raw_video/Ramah/BISINDO_Ramah_014.mp4,Ramah,1-hand,train
+Ramah__0015,raw_video/Ramah/BISINDO_Ramah_015.mp4,Ramah,1-hand,train
+Ramah__0016,raw_video/Ramah/BISINDO_Ramah_016.mp4,Ramah,1-hand,train
+Ramah__0017,raw_video/Ramah/BISINDO_Ramah_017.mp4,Ramah,1-hand,train
+Ramah__0018,raw_video/Ramah/BISINDO_Ramah_018.mp4,Ramah,1-hand,test
+Ramah__0019,raw_video/Ramah/BISINDO_Ramah_019.mp4,Ramah,1-hand,train
+Ramah__0020,raw_video/Ramah/BISINDO_Ramah_020.mp4,Ramah,1-hand,train
+Ramah__0021,raw_video/Ramah/BISINDO_Ramah_021.mp4,Ramah,1-hand,test
+Ramah__0022,raw_video/Ramah/BISINDO_Ramah_022.mp4,Ramah,1-hand,train
+Ramah__0023,raw_video/Ramah/BISINDO_Ramah_023.mp4,Ramah,1-hand,test
+Ramah__0024,raw_video/Ramah/BISINDO_Ramah_024.mp4,Ramah,1-hand,train
+Ramah__0025,raw_video/Ramah/BISINDO_Ramah_025.mp4,Ramah,1-hand,train
+Ramah__0026,raw_video/Ramah/BISINDO_Ramah_026.mp4,Ramah,1-hand,train
+Ramah__0027,raw_video/Ramah/BISINDO_Ramah_027.mp4,Ramah,1-hand,train
+Ramah__0028,raw_video/Ramah/BISINDO_Ramah_028.mp4,Ramah,1-hand,train
+Ramah__0029,raw_video/Ramah/BISINDO_Ramah_029.mp4,Ramah,1-hand,train
+Ramah__0030,raw_video/Ramah/BISINDO_Ramah_030.mp4,Ramah,1-hand,train
+Ramah__0031,raw_video/Ramah/BISINDO_Ramah_031.mp4,Ramah,1-hand,train
+Ramah__0032,raw_video/Ramah/BISINDO_Ramah_032.mp4,Ramah,1-hand,train
+Ramah__0033,raw_video/Ramah/BISINDO_Ramah_033.mp4,Ramah,1-hand,train
+Ramah__0034,raw_video/Ramah/BISINDO_Ramah_034.mp4,Ramah,1-hand,test
+Ramah__0035,raw_video/Ramah/BISINDO_Ramah_035.mp4,Ramah,1-hand,train
+Ramah__0036,raw_video/Ramah/BISINDO_Ramah_036.mp4,Ramah,1-hand,test
+Ramah__0037,raw_video/Ramah/BISINDO_Ramah_037.mp4,Ramah,1-hand,test
+Ramah__0038,raw_video/Ramah/BISINDO_Ramah_038.mp4,Ramah,1-hand,train
+Ramah__0039,raw_video/Ramah/BISINDO_Ramah_039.mp4,Ramah,1-hand,train
+Ramah__0040,raw_video/Ramah/BISINDO_Ramah_040.mp4,Ramah,1-hand,train
+Ramah__0041,raw_video/Ramah/BISINDO_Ramah_041.mp4,Ramah,1-hand,train
+Ramah__0042,raw_video/Ramah/BISINDO_Ramah_042.mp4,Ramah,1-hand,test
+Ramah__0043,raw_video/Ramah/BISINDO_Ramah_043.mp4,Ramah,1-hand,train
+Ramah__0044,raw_video/Ramah/BISINDO_Ramah_044.mp4,Ramah,1-hand,train
+Ramah__0045,raw_video/Ramah/BISINDO_Ramah_045.mp4,Ramah,1-hand,test
+Ramah__0046,raw_video/Ramah/BISINDO_Ramah_046.mp4,Ramah,1-hand,train
+Ramah__0047,raw_video/Ramah/BISINDO_Ramah_047.mp4,Ramah,1-hand,train
+Ramah__0048,raw_video/Ramah/BISINDO_Ramah_048.mp4,Ramah,1-hand,train
+Ramah__0049,raw_video/Ramah/BISINDO_Ramah_049.mp4,Ramah,1-hand,train
+Ramah__0050,raw_video/Ramah/BISINDO_Ramah_050.mp4,Ramah,1-hand,train
+Sabar__0001,raw_video/Sabar/BISINDO_Sabar_001.mp4,Sabar,1-hand,train
+Sabar__0002,raw_video/Sabar/BISINDO_Sabar_002.mp4,Sabar,1-hand,train
+Sabar__0003,raw_video/Sabar/BISINDO_Sabar_003.mp4,Sabar,1-hand,train
+Sabar__0004,raw_video/Sabar/BISINDO_Sabar_004.mp4,Sabar,1-hand,train
+Sabar__0005,raw_video/Sabar/BISINDO_Sabar_005.mp4,Sabar,1-hand,test
+Sabar__0006,raw_video/Sabar/BISINDO_Sabar_006.mp4,Sabar,1-hand,train
+Sabar__0007,raw_video/Sabar/BISINDO_Sabar_007.mp4,Sabar,1-hand,train
+Sabar__0008,raw_video/Sabar/BISINDO_Sabar_008.mp4,Sabar,1-hand,train
+Sabar__0009,raw_video/Sabar/BISINDO_Sabar_009.mp4,Sabar,1-hand,train
+Sabar__0010,raw_video/Sabar/BISINDO_Sabar_010.mp4,Sabar,1-hand,train
+Sabar__0011,raw_video/Sabar/BISINDO_Sabar_011.mp4,Sabar,1-hand,train
+Sabar__0012,raw_video/Sabar/BISINDO_Sabar_012.mp4,Sabar,1-hand,train
+Sabar__0013,raw_video/Sabar/BISINDO_Sabar_013.mp4,Sabar,1-hand,train
+Sabar__0014,raw_video/Sabar/BISINDO_Sabar_014.mp4,Sabar,1-hand,train
+Sabar__0015,raw_video/Sabar/BISINDO_Sabar_015.mp4,Sabar,1-hand,train
+Sabar__0016,raw_video/Sabar/BISINDO_Sabar_016.mp4,Sabar,1-hand,train
+Sabar__0017,raw_video/Sabar/BISINDO_Sabar_017.mp4,Sabar,1-hand,train
+Sabar__0018,raw_video/Sabar/BISINDO_Sabar_018.mp4,Sabar,1-hand,train
+Sabar__0019,raw_video/Sabar/BISINDO_Sabar_019.mp4,Sabar,1-hand,train
+Sabar__0020,raw_video/Sabar/BISINDO_Sabar_020.mp4,Sabar,1-hand,train
+Sabar__0021,raw_video/Sabar/BISINDO_Sabar_021.mp4,Sabar,1-hand,train
+Sabar__0022,raw_video/Sabar/BISINDO_Sabar_022.mp4,Sabar,1-hand,test
+Sabar__0023,raw_video/Sabar/BISINDO_Sabar_023.mp4,Sabar,1-hand,train
+Sabar__0024,raw_video/Sabar/BISINDO_Sabar_024.mp4,Sabar,1-hand,test
+Sabar__0025,raw_video/Sabar/BISINDO_Sabar_025.mp4,Sabar,1-hand,train
+Sabar__0026,raw_video/Sabar/BISINDO_Sabar_026.mp4,Sabar,1-hand,train
+Sabar__0027,raw_video/Sabar/BISINDO_Sabar_027.mp4,Sabar,1-hand,train
+Sabar__0028,raw_video/Sabar/BISINDO_Sabar_028.mp4,Sabar,1-hand,train
+Sabar__0029,raw_video/Sabar/BISINDO_Sabar_029.mp4,Sabar,1-hand,train
+Sabar__0030,raw_video/Sabar/BISINDO_Sabar_030.mp4,Sabar,1-hand,train
+Sabar__0031,raw_video/Sabar/BISINDO_Sabar_031.mp4,Sabar,1-hand,train
+Sabar__0032,raw_video/Sabar/BISINDO_Sabar_032.mp4,Sabar,1-hand,train
+Sabar__0033,raw_video/Sabar/BISINDO_Sabar_033.mp4,Sabar,1-hand,test
+Sabar__0034,raw_video/Sabar/BISINDO_Sabar_034.mp4,Sabar,1-hand,test
+Sabar__0035,raw_video/Sabar/BISINDO_Sabar_035.mp4,Sabar,1-hand,test
+Sabar__0036,raw_video/Sabar/BISINDO_Sabar_036.mp4,Sabar,1-hand,test
+Sabar__0037,raw_video/Sabar/BISINDO_Sabar_037.mp4,Sabar,1-hand,train
+Sabar__0038,raw_video/Sabar/BISINDO_Sabar_038.mp4,Sabar,1-hand,train
+Sabar__0039,raw_video/Sabar/BISINDO_Sabar_039.mp4,Sabar,1-hand,test
+Sabar__0040,raw_video/Sabar/BISINDO_Sabar_040.mp4,Sabar,1-hand,test
+Sabar__0041,raw_video/Sabar/BISINDO_Sabar_041.mp4,Sabar,1-hand,train
+Sabar__0042,raw_video/Sabar/BISINDO_Sabar_042.mp4,Sabar,1-hand,train
+Sabar__0043,raw_video/Sabar/BISINDO_Sabar_043.mp4,Sabar,1-hand,train
+Sabar__0044,raw_video/Sabar/BISINDO_Sabar_044.mp4,Sabar,1-hand,train
+Sabar__0045,raw_video/Sabar/BISINDO_Sabar_045.mp4,Sabar,1-hand,train
+Sabar__0046,raw_video/Sabar/BISINDO_Sabar_046.mp4,Sabar,1-hand,train
+Sabar__0047,raw_video/Sabar/BISINDO_Sabar_047.mp4,Sabar,1-hand,train
+Sabar__0048,raw_video/Sabar/BISINDO_Sabar_048.mp4,Sabar,1-hand,train
+Sabar__0049,raw_video/Sabar/BISINDO_Sabar_049.mp4,Sabar,1-hand,test
+Sabar__0050,raw_video/Sabar/BISINDO_Sabar_050.mp4,Sabar,1-hand,train
+Saya__0001,raw_video/Saya/BISINDO_Saya_001.mp4,Saya,1-hand,train
+Saya__0002,raw_video/Saya/BISINDO_Saya_002.mp4,Saya,1-hand,train
+Saya__0003,raw_video/Saya/BISINDO_Saya_003.mp4,Saya,1-hand,train
+Saya__0004,raw_video/Saya/BISINDO_Saya_004.mp4,Saya,1-hand,train
+Saya__0005,raw_video/Saya/BISINDO_Saya_005.mp4,Saya,1-hand,train
+Saya__0006,raw_video/Saya/BISINDO_Saya_006.mp4,Saya,1-hand,train
+Saya__0007,raw_video/Saya/BISINDO_Saya_007.mp4,Saya,1-hand,train
+Saya__0008,raw_video/Saya/BISINDO_Saya_008.mp4,Saya,1-hand,test
+Saya__0009,raw_video/Saya/BISINDO_Saya_009.mp4,Saya,1-hand,train
+Saya__0010,raw_video/Saya/BISINDO_Saya_010.mp4,Saya,1-hand,train
+Saya__0011,raw_video/Saya/BISINDO_Saya_011.mp4,Saya,1-hand,train
+Saya__0012,raw_video/Saya/BISINDO_Saya_012.mp4,Saya,1-hand,test
+Saya__0013,raw_video/Saya/BISINDO_Saya_013.mp4,Saya,1-hand,train
+Saya__0014,raw_video/Saya/BISINDO_Saya_014.mp4,Saya,1-hand,train
+Saya__0015,raw_video/Saya/BISINDO_Saya_015.mp4,Saya,1-hand,train
+Saya__0016,raw_video/Saya/BISINDO_Saya_016.mp4,Saya,1-hand,test
+Saya__0017,raw_video/Saya/BISINDO_Saya_017.mp4,Saya,1-hand,test
+Saya__0018,raw_video/Saya/BISINDO_Saya_018.mp4,Saya,1-hand,train
+Saya__0019,raw_video/Saya/BISINDO_Saya_019.mp4,Saya,1-hand,test
+Saya__0020,raw_video/Saya/BISINDO_Saya_020.mp4,Saya,1-hand,train
+Saya__0021,raw_video/Saya/BISINDO_Saya_021.mp4,Saya,1-hand,test
+Saya__0022,raw_video/Saya/BISINDO_Saya_022.mp4,Saya,1-hand,train
+Saya__0023,raw_video/Saya/BISINDO_Saya_023.mp4,Saya,1-hand,test
+Saya__0024,raw_video/Saya/BISINDO_Saya_024.mp4,Saya,1-hand,test
+Saya__0025,raw_video/Saya/BISINDO_Saya_025.mp4,Saya,1-hand,train
+Saya__0026,raw_video/Saya/BISINDO_Saya_026.mp4,Saya,1-hand,train
+Saya__0027,raw_video/Saya/BISINDO_Saya_027.mp4,Saya,1-hand,train
+Saya__0028,raw_video/Saya/BISINDO_Saya_028.mp4,Saya,1-hand,train
+Saya__0029,raw_video/Saya/BISINDO_Saya_029.mp4,Saya,1-hand,train
+Saya__0030,raw_video/Saya/BISINDO_Saya_030.mp4,Saya,1-hand,train
+Saya__0031,raw_video/Saya/BISINDO_Saya_031.mp4,Saya,1-hand,test
+Saya__0032,raw_video/Saya/BISINDO_Saya_032.mp4,Saya,1-hand,train
+Saya__0033,raw_video/Saya/BISINDO_Saya_033.mp4,Saya,1-hand,train
+Saya__0034,raw_video/Saya/BISINDO_Saya_034.mp4,Saya,1-hand,train
+Saya__0035,raw_video/Saya/BISINDO_Saya_035.mp4,Saya,1-hand,train
+Saya__0036,raw_video/Saya/BISINDO_Saya_036.mp4,Saya,1-hand,train
+Saya__0037,raw_video/Saya/BISINDO_Saya_037.mp4,Saya,1-hand,test
+Saya__0038,raw_video/Saya/BISINDO_Saya_038.mp4,Saya,1-hand,train
+Saya__0039,raw_video/Saya/BISINDO_Saya_039.mp4,Saya,1-hand,train
+Saya__0040,raw_video/Saya/BISINDO_Saya_040.mp4,Saya,1-hand,train
+Saya__0041,raw_video/Saya/BISINDO_Saya_041.mp4,Saya,1-hand,train
+Saya__0042,raw_video/Saya/BISINDO_Saya_042.mp4,Saya,1-hand,train
+Saya__0043,raw_video/Saya/BISINDO_Saya_043.mp4,Saya,1-hand,train
+Saya__0044,raw_video/Saya/BISINDO_Saya_044.mp4,Saya,1-hand,train
+Saya__0045,raw_video/Saya/BISINDO_Saya_045.mp4,Saya,1-hand,train
+Saya__0046,raw_video/Saya/BISINDO_Saya_046.mp4,Saya,1-hand,train
+Saya__0047,raw_video/Saya/BISINDO_Saya_047.mp4,Saya,1-hand,train
+Saya__0048,raw_video/Saya/BISINDO_Saya_048.mp4,Saya,1-hand,train
+Saya__0049,raw_video/Saya/BISINDO_Saya_049.mp4,Saya,1-hand,train
+Saya__0050,raw_video/Saya/BISINDO_Saya_050.mp4,Saya,1-hand,train
+Sedih__0001,raw_video/Sedih/BISINDO_Sedih_001.mp4,Sedih,1-hand,train
+Sedih__0002,raw_video/Sedih/BISINDO_Sedih_002.mp4,Sedih,1-hand,train
+Sedih__0003,raw_video/Sedih/BISINDO_Sedih_003.mp4,Sedih,1-hand,test
+Sedih__0004,raw_video/Sedih/BISINDO_Sedih_004.mp4,Sedih,1-hand,train
+Sedih__0005,raw_video/Sedih/BISINDO_Sedih_005.mp4,Sedih,1-hand,train
+Sedih__0006,raw_video/Sedih/BISINDO_Sedih_006.mp4,Sedih,1-hand,train
+Sedih__0007,raw_video/Sedih/BISINDO_Sedih_007.mp4,Sedih,1-hand,train
+Sedih__0008,raw_video/Sedih/BISINDO_Sedih_008.mp4,Sedih,1-hand,train
+Sedih__0009,raw_video/Sedih/BISINDO_Sedih_009.mp4,Sedih,1-hand,train
+Sedih__0010,raw_video/Sedih/BISINDO_Sedih_010.mp4,Sedih,1-hand,train
+Sedih__0011,raw_video/Sedih/BISINDO_Sedih_011.mp4,Sedih,1-hand,train
+Sedih__0012,raw_video/Sedih/BISINDO_Sedih_012.mp4,Sedih,1-hand,train
+Sedih__0013,raw_video/Sedih/BISINDO_Sedih_013.mp4,Sedih,1-hand,train
+Sedih__0014,raw_video/Sedih/BISINDO_Sedih_014.mp4,Sedih,1-hand,train
+Sedih__0015,raw_video/Sedih/BISINDO_Sedih_015.mp4,Sedih,1-hand,train
+Sedih__0016,raw_video/Sedih/BISINDO_Sedih_016.mp4,Sedih,1-hand,train
+Sedih__0017,raw_video/Sedih/BISINDO_Sedih_017.mp4,Sedih,1-hand,train
+Sedih__0018,raw_video/Sedih/BISINDO_Sedih_018.mp4,Sedih,1-hand,train
+Sedih__0019,raw_video/Sedih/BISINDO_Sedih_019.mp4,Sedih,1-hand,train
+Sedih__0020,raw_video/Sedih/BISINDO_Sedih_020.mp4,Sedih,1-hand,train
+Sedih__0021,raw_video/Sedih/BISINDO_Sedih_021.mp4,Sedih,1-hand,train
+Sedih__0022,raw_video/Sedih/BISINDO_Sedih_022.mp4,Sedih,1-hand,train
+Sedih__0023,raw_video/Sedih/BISINDO_Sedih_023.mp4,Sedih,1-hand,train
+Sedih__0024,raw_video/Sedih/BISINDO_Sedih_024.mp4,Sedih,1-hand,test
+Sedih__0025,raw_video/Sedih/BISINDO_Sedih_025.mp4,Sedih,1-hand,train
+Sedih__0026,raw_video/Sedih/BISINDO_Sedih_026.mp4,Sedih,1-hand,test
+Sedih__0027,raw_video/Sedih/BISINDO_Sedih_027.mp4,Sedih,1-hand,train
+Sedih__0028,raw_video/Sedih/BISINDO_Sedih_028.mp4,Sedih,1-hand,train
+Sedih__0029,raw_video/Sedih/BISINDO_Sedih_029.mp4,Sedih,1-hand,train
+Sedih__0030,raw_video/Sedih/BISINDO_Sedih_030.mp4,Sedih,1-hand,train
+Sedih__0031,raw_video/Sedih/BISINDO_Sedih_031.mp4,Sedih,1-hand,test
+Sedih__0032,raw_video/Sedih/BISINDO_Sedih_032.mp4,Sedih,1-hand,train
+Sedih__0033,raw_video/Sedih/BISINDO_Sedih_033.mp4,Sedih,1-hand,train
+Sedih__0034,raw_video/Sedih/BISINDO_Sedih_034.mp4,Sedih,1-hand,test
+Sedih__0035,raw_video/Sedih/BISINDO_Sedih_035.mp4,Sedih,1-hand,test
+Sedih__0036,raw_video/Sedih/BISINDO_Sedih_036.mp4,Sedih,1-hand,train
+Sedih__0037,raw_video/Sedih/BISINDO_Sedih_037.mp4,Sedih,1-hand,test
+Sedih__0038,raw_video/Sedih/BISINDO_Sedih_038.mp4,Sedih,1-hand,train
+Sedih__0039,raw_video/Sedih/BISINDO_Sedih_039.mp4,Sedih,1-hand,train
+Sedih__0040,raw_video/Sedih/BISINDO_Sedih_040.mp4,Sedih,1-hand,test
+Sedih__0041,raw_video/Sedih/BISINDO_Sedih_041.mp4,Sedih,1-hand,train
+Sedih__0042,raw_video/Sedih/BISINDO_Sedih_042.mp4,Sedih,1-hand,train
+Sedih__0043,raw_video/Sedih/BISINDO_Sedih_043.mp4,Sedih,1-hand,train
+Sedih__0044,raw_video/Sedih/BISINDO_Sedih_044.mp4,Sedih,1-hand,test
+Sedih__0045,raw_video/Sedih/BISINDO_Sedih_045.mp4,Sedih,1-hand,test
+Sedih__0046,raw_video/Sedih/BISINDO_Sedih_046.mp4,Sedih,1-hand,train
+Sedih__0047,raw_video/Sedih/BISINDO_Sedih_047.mp4,Sedih,1-hand,train
+Sedih__0048,raw_video/Sedih/BISINDO_Sedih_048.mp4,Sedih,1-hand,train
+Sedih__0049,raw_video/Sedih/BISINDO_Sedih_049.mp4,Sedih,1-hand,train
+Sedih__0050,raw_video/Sedih/BISINDO_Sedih_050.mp4,Sedih,1-hand,train
+Selamat Malam__0001,raw_video/Selamat Malam/BISINDO_Selamat Malam_001.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0002,raw_video/Selamat Malam/BISINDO_Selamat Malam_002.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0003,raw_video/Selamat Malam/BISINDO_Selamat Malam_003.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0004,raw_video/Selamat Malam/BISINDO_Selamat Malam_004.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0005,raw_video/Selamat Malam/BISINDO_Selamat Malam_005.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0006,raw_video/Selamat Malam/BISINDO_Selamat Malam_006.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0007,raw_video/Selamat Malam/BISINDO_Selamat Malam_007.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0008,raw_video/Selamat Malam/BISINDO_Selamat Malam_008.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0009,raw_video/Selamat Malam/BISINDO_Selamat Malam_009.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0010,raw_video/Selamat Malam/BISINDO_Selamat Malam_010.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0011,raw_video/Selamat Malam/BISINDO_Selamat Malam_011.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0012,raw_video/Selamat Malam/BISINDO_Selamat Malam_012.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0013,raw_video/Selamat Malam/BISINDO_Selamat Malam_013.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0014,raw_video/Selamat Malam/BISINDO_Selamat Malam_014.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0015,raw_video/Selamat Malam/BISINDO_Selamat Malam_015.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0016,raw_video/Selamat Malam/BISINDO_Selamat Malam_016.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0017,raw_video/Selamat Malam/BISINDO_Selamat Malam_017.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0018,raw_video/Selamat Malam/BISINDO_Selamat Malam_018.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0019,raw_video/Selamat Malam/BISINDO_Selamat Malam_019.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0020,raw_video/Selamat Malam/BISINDO_Selamat Malam_020.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0021,raw_video/Selamat Malam/BISINDO_Selamat Malam_021.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0022,raw_video/Selamat Malam/BISINDO_Selamat Malam_022.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0023,raw_video/Selamat Malam/BISINDO_Selamat Malam_023.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0024,raw_video/Selamat Malam/BISINDO_Selamat Malam_024.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0025,raw_video/Selamat Malam/BISINDO_Selamat Malam_025.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0026,raw_video/Selamat Malam/BISINDO_Selamat Malam_026.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0027,raw_video/Selamat Malam/BISINDO_Selamat Malam_027.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0028,raw_video/Selamat Malam/BISINDO_Selamat Malam_028.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0029,raw_video/Selamat Malam/BISINDO_Selamat Malam_029.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0030,raw_video/Selamat Malam/BISINDO_Selamat Malam_030.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0031,raw_video/Selamat Malam/BISINDO_Selamat Malam_031.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0032,raw_video/Selamat Malam/BISINDO_Selamat Malam_032.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0033,raw_video/Selamat Malam/BISINDO_Selamat Malam_033.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0034,raw_video/Selamat Malam/BISINDO_Selamat Malam_034.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0035,raw_video/Selamat Malam/BISINDO_Selamat Malam_035.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0036,raw_video/Selamat Malam/BISINDO_Selamat Malam_036.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0037,raw_video/Selamat Malam/BISINDO_Selamat Malam_037.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0038,raw_video/Selamat Malam/BISINDO_Selamat Malam_038.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0039,raw_video/Selamat Malam/BISINDO_Selamat Malam_039.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0040,raw_video/Selamat Malam/BISINDO_Selamat Malam_040.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0041,raw_video/Selamat Malam/BISINDO_Selamat Malam_041.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0042,raw_video/Selamat Malam/BISINDO_Selamat Malam_042.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0043,raw_video/Selamat Malam/BISINDO_Selamat Malam_043.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0044,raw_video/Selamat Malam/BISINDO_Selamat Malam_044.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0045,raw_video/Selamat Malam/BISINDO_Selamat Malam_045.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0046,raw_video/Selamat Malam/BISINDO_Selamat Malam_046.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0047,raw_video/Selamat Malam/BISINDO_Selamat Malam_047.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0048,raw_video/Selamat Malam/BISINDO_Selamat Malam_048.mp4,Selamat Malam,2-hand,train
+Selamat Malam__0049,raw_video/Selamat Malam/BISINDO_Selamat Malam_049.mp4,Selamat Malam,2-hand,test
+Selamat Malam__0050,raw_video/Selamat Malam/BISINDO_Selamat Malam_050.mp4,Selamat Malam,2-hand,train
+Selamat Pagi__0001,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_001.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0002,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_002.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0003,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_003.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0004,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_004.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0005,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_005.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0006,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_006.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0007,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_007.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0008,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_008.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0009,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_009.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0010,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_010.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0011,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_011.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0012,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_012.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0013,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_013.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0014,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_014.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0015,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_015.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0016,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_016.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0017,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_017.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0018,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_018.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0019,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_019.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0020,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_020.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0021,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_021.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0022,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_022.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0023,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_023.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0024,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_024.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0025,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_025.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0026,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_026.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0027,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_027.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0028,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_028.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0029,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_029.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0030,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_030.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0031,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_031.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0032,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_032.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0033,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_033.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0034,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_034.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0035,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_035.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0036,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_036.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0037,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_037.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0038,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_038.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0039,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_039.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0040,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_040.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0041,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_041.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0042,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_042.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0043,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_043.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0044,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_044.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0045,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_045.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0046,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_046.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0047,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_047.mp4,Selamat Pagi,1-hand,train
+Selamat Pagi__0048,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_048.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0049,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_049.mp4,Selamat Pagi,1-hand,test
+Selamat Pagi__0050,raw_video/Selamat Pagi/BISINDO_Selamat Pagi_050.mp4,Selamat Pagi,1-hand,train
+Selamat Siang__0001,raw_video/Selamat Siang/BISINDO_Selamat Siang_001.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0002,raw_video/Selamat Siang/BISINDO_Selamat Siang_002.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0003,raw_video/Selamat Siang/BISINDO_Selamat Siang_003.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0004,raw_video/Selamat Siang/BISINDO_Selamat Siang_004.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0005,raw_video/Selamat Siang/BISINDO_Selamat Siang_005.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0006,raw_video/Selamat Siang/BISINDO_Selamat Siang_006.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0007,raw_video/Selamat Siang/BISINDO_Selamat Siang_007.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0008,raw_video/Selamat Siang/BISINDO_Selamat Siang_008.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0009,raw_video/Selamat Siang/BISINDO_Selamat Siang_009.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0010,raw_video/Selamat Siang/BISINDO_Selamat Siang_010.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0011,raw_video/Selamat Siang/BISINDO_Selamat Siang_011.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0012,raw_video/Selamat Siang/BISINDO_Selamat Siang_012.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0013,raw_video/Selamat Siang/BISINDO_Selamat Siang_013.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0014,raw_video/Selamat Siang/BISINDO_Selamat Siang_014.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0015,raw_video/Selamat Siang/BISINDO_Selamat Siang_015.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0016,raw_video/Selamat Siang/BISINDO_Selamat Siang_016.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0017,raw_video/Selamat Siang/BISINDO_Selamat Siang_017.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0018,raw_video/Selamat Siang/BISINDO_Selamat Siang_018.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0019,raw_video/Selamat Siang/BISINDO_Selamat Siang_019.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0020,raw_video/Selamat Siang/BISINDO_Selamat Siang_020.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0021,raw_video/Selamat Siang/BISINDO_Selamat Siang_021.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0022,raw_video/Selamat Siang/BISINDO_Selamat Siang_022.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0023,raw_video/Selamat Siang/BISINDO_Selamat Siang_023.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0024,raw_video/Selamat Siang/BISINDO_Selamat Siang_024.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0025,raw_video/Selamat Siang/BISINDO_Selamat Siang_025.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0026,raw_video/Selamat Siang/BISINDO_Selamat Siang_026.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0027,raw_video/Selamat Siang/BISINDO_Selamat Siang_027.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0028,raw_video/Selamat Siang/BISINDO_Selamat Siang_028.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0029,raw_video/Selamat Siang/BISINDO_Selamat Siang_029.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0030,raw_video/Selamat Siang/BISINDO_Selamat Siang_030.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0031,raw_video/Selamat Siang/BISINDO_Selamat Siang_031.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0032,raw_video/Selamat Siang/BISINDO_Selamat Siang_032.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0033,raw_video/Selamat Siang/BISINDO_Selamat Siang_033.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0034,raw_video/Selamat Siang/BISINDO_Selamat Siang_034.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0035,raw_video/Selamat Siang/BISINDO_Selamat Siang_035.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0036,raw_video/Selamat Siang/BISINDO_Selamat Siang_036.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0037,raw_video/Selamat Siang/BISINDO_Selamat Siang_037.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0038,raw_video/Selamat Siang/BISINDO_Selamat Siang_038.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0039,raw_video/Selamat Siang/BISINDO_Selamat Siang_039.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0040,raw_video/Selamat Siang/BISINDO_Selamat Siang_040.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0041,raw_video/Selamat Siang/BISINDO_Selamat Siang_041.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0042,raw_video/Selamat Siang/BISINDO_Selamat Siang_042.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0043,raw_video/Selamat Siang/BISINDO_Selamat Siang_043.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0044,raw_video/Selamat Siang/BISINDO_Selamat Siang_044.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0045,raw_video/Selamat Siang/BISINDO_Selamat Siang_045.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0046,raw_video/Selamat Siang/BISINDO_Selamat Siang_046.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0047,raw_video/Selamat Siang/BISINDO_Selamat Siang_047.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0048,raw_video/Selamat Siang/BISINDO_Selamat Siang_048.mp4,Selamat Siang,1-hand,train
+Selamat Siang__0049,raw_video/Selamat Siang/BISINDO_Selamat Siang_049.mp4,Selamat Siang,1-hand,test
+Selamat Siang__0050,raw_video/Selamat Siang/BISINDO_Selamat Siang_050.mp4,Selamat Siang,1-hand,train
+Selamat Sore__0001,raw_video/Selamat Sore/BISINDO_Selamat Sore_001.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0002,raw_video/Selamat Sore/BISINDO_Selamat Sore_002.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0003,raw_video/Selamat Sore/BISINDO_Selamat Sore_003.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0004,raw_video/Selamat Sore/BISINDO_Selamat Sore_004.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0005,raw_video/Selamat Sore/BISINDO_Selamat Sore_005.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0006,raw_video/Selamat Sore/BISINDO_Selamat Sore_006.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0007,raw_video/Selamat Sore/BISINDO_Selamat Sore_007.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0008,raw_video/Selamat Sore/BISINDO_Selamat Sore_008.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0009,raw_video/Selamat Sore/BISINDO_Selamat Sore_009.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0010,raw_video/Selamat Sore/BISINDO_Selamat Sore_010.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0011,raw_video/Selamat Sore/BISINDO_Selamat Sore_011.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0012,raw_video/Selamat Sore/BISINDO_Selamat Sore_012.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0013,raw_video/Selamat Sore/BISINDO_Selamat Sore_013.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0014,raw_video/Selamat Sore/BISINDO_Selamat Sore_014.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0015,raw_video/Selamat Sore/BISINDO_Selamat Sore_015.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0016,raw_video/Selamat Sore/BISINDO_Selamat Sore_016.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0017,raw_video/Selamat Sore/BISINDO_Selamat Sore_017.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0018,raw_video/Selamat Sore/BISINDO_Selamat Sore_018.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0019,raw_video/Selamat Sore/BISINDO_Selamat Sore_019.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0020,raw_video/Selamat Sore/BISINDO_Selamat Sore_020.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0021,raw_video/Selamat Sore/BISINDO_Selamat Sore_021.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0022,raw_video/Selamat Sore/BISINDO_Selamat Sore_022.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0023,raw_video/Selamat Sore/BISINDO_Selamat Sore_023.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0024,raw_video/Selamat Sore/BISINDO_Selamat Sore_024.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0025,raw_video/Selamat Sore/BISINDO_Selamat Sore_025.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0026,raw_video/Selamat Sore/BISINDO_Selamat Sore_026.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0027,raw_video/Selamat Sore/BISINDO_Selamat Sore_027.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0028,raw_video/Selamat Sore/BISINDO_Selamat Sore_028.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0029,raw_video/Selamat Sore/BISINDO_Selamat Sore_029.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0030,raw_video/Selamat Sore/BISINDO_Selamat Sore_030.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0031,raw_video/Selamat Sore/BISINDO_Selamat Sore_031.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0032,raw_video/Selamat Sore/BISINDO_Selamat Sore_032.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0033,raw_video/Selamat Sore/BISINDO_Selamat Sore_033.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0034,raw_video/Selamat Sore/BISINDO_Selamat Sore_034.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0035,raw_video/Selamat Sore/BISINDO_Selamat Sore_035.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0036,raw_video/Selamat Sore/BISINDO_Selamat Sore_036.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0037,raw_video/Selamat Sore/BISINDO_Selamat Sore_037.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0038,raw_video/Selamat Sore/BISINDO_Selamat Sore_038.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0039,raw_video/Selamat Sore/BISINDO_Selamat Sore_039.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0040,raw_video/Selamat Sore/BISINDO_Selamat Sore_040.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0041,raw_video/Selamat Sore/BISINDO_Selamat Sore_041.mp4,Selamat Sore,1-hand,test
+Selamat Sore__0042,raw_video/Selamat Sore/BISINDO_Selamat Sore_042.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0043,raw_video/Selamat Sore/BISINDO_Selamat Sore_043.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0044,raw_video/Selamat Sore/BISINDO_Selamat Sore_044.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0045,raw_video/Selamat Sore/BISINDO_Selamat Sore_045.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0046,raw_video/Selamat Sore/BISINDO_Selamat Sore_046.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0047,raw_video/Selamat Sore/BISINDO_Selamat Sore_047.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0048,raw_video/Selamat Sore/BISINDO_Selamat Sore_048.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0049,raw_video/Selamat Sore/BISINDO_Selamat Sore_049.mp4,Selamat Sore,1-hand,train
+Selamat Sore__0050,raw_video/Selamat Sore/BISINDO_Selamat Sore_050.mp4,Selamat Sore,1-hand,train
+Senang__0001,raw_video/Senang/BISINDO_Senang_001.mp4,Senang,1-hand,train
+Senang__0002,raw_video/Senang/BISINDO_Senang_002.mp4,Senang,1-hand,train
+Senang__0003,raw_video/Senang/BISINDO_Senang_003.mp4,Senang,1-hand,train
+Senang__0004,raw_video/Senang/BISINDO_Senang_004.mp4,Senang,1-hand,train
+Senang__0005,raw_video/Senang/BISINDO_Senang_005.mp4,Senang,1-hand,train
+Senang__0006,raw_video/Senang/BISINDO_Senang_006.mp4,Senang,1-hand,test
+Senang__0007,raw_video/Senang/BISINDO_Senang_007.mp4,Senang,1-hand,test
+Senang__0008,raw_video/Senang/BISINDO_Senang_008.mp4,Senang,1-hand,train
+Senang__0009,raw_video/Senang/BISINDO_Senang_009.mp4,Senang,1-hand,train
+Senang__0010,raw_video/Senang/BISINDO_Senang_010.mp4,Senang,1-hand,train
+Senang__0011,raw_video/Senang/BISINDO_Senang_011.mp4,Senang,1-hand,test
+Senang__0012,raw_video/Senang/BISINDO_Senang_012.mp4,Senang,1-hand,test
+Senang__0013,raw_video/Senang/BISINDO_Senang_013.mp4,Senang,1-hand,train
+Senang__0014,raw_video/Senang/BISINDO_Senang_014.mp4,Senang,1-hand,train
+Senang__0015,raw_video/Senang/BISINDO_Senang_015.mp4,Senang,1-hand,test
+Senang__0016,raw_video/Senang/BISINDO_Senang_016.mp4,Senang,1-hand,train
+Senang__0017,raw_video/Senang/BISINDO_Senang_017.mp4,Senang,1-hand,train
+Senang__0018,raw_video/Senang/BISINDO_Senang_018.mp4,Senang,1-hand,train
+Senang__0019,raw_video/Senang/BISINDO_Senang_019.mp4,Senang,1-hand,train
+Senang__0020,raw_video/Senang/BISINDO_Senang_020.mp4,Senang,1-hand,train
+Senang__0021,raw_video/Senang/BISINDO_Senang_021.mp4,Senang,1-hand,train
+Senang__0022,raw_video/Senang/BISINDO_Senang_022.mp4,Senang,1-hand,train
+Senang__0023,raw_video/Senang/BISINDO_Senang_023.mp4,Senang,1-hand,test
+Senang__0024,raw_video/Senang/BISINDO_Senang_024.mp4,Senang,1-hand,train
+Senang__0025,raw_video/Senang/BISINDO_Senang_025.mp4,Senang,1-hand,train
+Senang__0026,raw_video/Senang/BISINDO_Senang_026.mp4,Senang,1-hand,train
+Senang__0027,raw_video/Senang/BISINDO_Senang_027.mp4,Senang,1-hand,train
+Senang__0028,raw_video/Senang/BISINDO_Senang_028.mp4,Senang,1-hand,train
+Senang__0029,raw_video/Senang/BISINDO_Senang_029.mp4,Senang,1-hand,test
+Senang__0030,raw_video/Senang/BISINDO_Senang_030.mp4,Senang,1-hand,train
+Senang__0031,raw_video/Senang/BISINDO_Senang_031.mp4,Senang,1-hand,train
+Senang__0032,raw_video/Senang/BISINDO_Senang_032.mp4,Senang,1-hand,test
+Senang__0033,raw_video/Senang/BISINDO_Senang_033.mp4,Senang,1-hand,test
+Senang__0034,raw_video/Senang/BISINDO_Senang_034.mp4,Senang,1-hand,train
+Senang__0035,raw_video/Senang/BISINDO_Senang_035.mp4,Senang,1-hand,train
+Senang__0036,raw_video/Senang/BISINDO_Senang_036.mp4,Senang,1-hand,train
+Senang__0037,raw_video/Senang/BISINDO_Senang_037.mp4,Senang,1-hand,train
+Senang__0038,raw_video/Senang/BISINDO_Senang_038.mp4,Senang,1-hand,train
+Senang__0039,raw_video/Senang/BISINDO_Senang_039.mp4,Senang,1-hand,train
+Senang__0040,raw_video/Senang/BISINDO_Senang_040.mp4,Senang,1-hand,train
+Senang__0041,raw_video/Senang/BISINDO_Senang_041.mp4,Senang,1-hand,train
+Senang__0042,raw_video/Senang/BISINDO_Senang_042.mp4,Senang,1-hand,train
+Senang__0043,raw_video/Senang/BISINDO_Senang_043.mp4,Senang,1-hand,train
+Senang__0044,raw_video/Senang/BISINDO_Senang_044.mp4,Senang,1-hand,train
+Senang__0045,raw_video/Senang/BISINDO_Senang_045.mp4,Senang,1-hand,train
+Senang__0046,raw_video/Senang/BISINDO_Senang_046.mp4,Senang,1-hand,train
+Senang__0047,raw_video/Senang/BISINDO_Senang_047.mp4,Senang,1-hand,test
+Senang__0048,raw_video/Senang/BISINDO_Senang_048.mp4,Senang,1-hand,train
+Senang__0049,raw_video/Senang/BISINDO_Senang_049.mp4,Senang,1-hand,train
+Senang__0050,raw_video/Senang/BISINDO_Senang_050.mp4,Senang,1-hand,train
+Siapa__0001,raw_video/Siapa/BISINDO_Siapa_001.mp4,Siapa,1-hand,train
+Siapa__0002,raw_video/Siapa/BISINDO_Siapa_002.mp4,Siapa,1-hand,train
+Siapa__0003,raw_video/Siapa/BISINDO_Siapa_003.mp4,Siapa,1-hand,train
+Siapa__0004,raw_video/Siapa/BISINDO_Siapa_004.mp4,Siapa,1-hand,train
+Siapa__0005,raw_video/Siapa/BISINDO_Siapa_005.mp4,Siapa,1-hand,train
+Siapa__0006,raw_video/Siapa/BISINDO_Siapa_006.mp4,Siapa,1-hand,train
+Siapa__0007,raw_video/Siapa/BISINDO_Siapa_007.mp4,Siapa,1-hand,train
+Siapa__0008,raw_video/Siapa/BISINDO_Siapa_008.mp4,Siapa,1-hand,test
+Siapa__0009,raw_video/Siapa/BISINDO_Siapa_009.mp4,Siapa,1-hand,train
+Siapa__0010,raw_video/Siapa/BISINDO_Siapa_010.mp4,Siapa,1-hand,train
+Siapa__0011,raw_video/Siapa/BISINDO_Siapa_011.mp4,Siapa,1-hand,train
+Siapa__0012,raw_video/Siapa/BISINDO_Siapa_012.mp4,Siapa,1-hand,test
+Siapa__0013,raw_video/Siapa/BISINDO_Siapa_013.mp4,Siapa,1-hand,train
+Siapa__0014,raw_video/Siapa/BISINDO_Siapa_014.mp4,Siapa,1-hand,train
+Siapa__0015,raw_video/Siapa/BISINDO_Siapa_015.mp4,Siapa,1-hand,test
+Siapa__0016,raw_video/Siapa/BISINDO_Siapa_016.mp4,Siapa,1-hand,test
+Siapa__0017,raw_video/Siapa/BISINDO_Siapa_017.mp4,Siapa,1-hand,train
+Siapa__0018,raw_video/Siapa/BISINDO_Siapa_018.mp4,Siapa,1-hand,test
+Siapa__0019,raw_video/Siapa/BISINDO_Siapa_019.mp4,Siapa,1-hand,train
+Siapa__0020,raw_video/Siapa/BISINDO_Siapa_020.mp4,Siapa,1-hand,train
+Siapa__0021,raw_video/Siapa/BISINDO_Siapa_021.mp4,Siapa,1-hand,train
+Siapa__0022,raw_video/Siapa/BISINDO_Siapa_022.mp4,Siapa,1-hand,train
+Siapa__0023,raw_video/Siapa/BISINDO_Siapa_023.mp4,Siapa,1-hand,train
+Siapa__0024,raw_video/Siapa/BISINDO_Siapa_024.mp4,Siapa,1-hand,test
+Siapa__0025,raw_video/Siapa/BISINDO_Siapa_025.mp4,Siapa,1-hand,test
+Siapa__0026,raw_video/Siapa/BISINDO_Siapa_026.mp4,Siapa,1-hand,train
+Siapa__0027,raw_video/Siapa/BISINDO_Siapa_027.mp4,Siapa,1-hand,test
+Siapa__0028,raw_video/Siapa/BISINDO_Siapa_028.mp4,Siapa,1-hand,train
+Siapa__0029,raw_video/Siapa/BISINDO_Siapa_029.mp4,Siapa,1-hand,train
+Siapa__0030,raw_video/Siapa/BISINDO_Siapa_030.mp4,Siapa,1-hand,train
+Siapa__0031,raw_video/Siapa/BISINDO_Siapa_031.mp4,Siapa,1-hand,train
+Siapa__0032,raw_video/Siapa/BISINDO_Siapa_032.mp4,Siapa,1-hand,train
+Siapa__0033,raw_video/Siapa/BISINDO_Siapa_033.mp4,Siapa,1-hand,train
+Siapa__0034,raw_video/Siapa/BISINDO_Siapa_034.mp4,Siapa,1-hand,train
+Siapa__0035,raw_video/Siapa/BISINDO_Siapa_035.mp4,Siapa,1-hand,test
+Siapa__0036,raw_video/Siapa/BISINDO_Siapa_036.mp4,Siapa,1-hand,train
+Siapa__0037,raw_video/Siapa/BISINDO_Siapa_037.mp4,Siapa,1-hand,train
+Siapa__0038,raw_video/Siapa/BISINDO_Siapa_038.mp4,Siapa,1-hand,train
+Siapa__0039,raw_video/Siapa/BISINDO_Siapa_039.mp4,Siapa,1-hand,train
+Siapa__0040,raw_video/Siapa/BISINDO_Siapa_040.mp4,Siapa,1-hand,train
+Siapa__0041,raw_video/Siapa/BISINDO_Siapa_041.mp4,Siapa,1-hand,train
+Siapa__0042,raw_video/Siapa/BISINDO_Siapa_042.mp4,Siapa,1-hand,train
+Siapa__0043,raw_video/Siapa/BISINDO_Siapa_043.mp4,Siapa,1-hand,train
+Siapa__0044,raw_video/Siapa/BISINDO_Siapa_044.mp4,Siapa,1-hand,train
+Siapa__0045,raw_video/Siapa/BISINDO_Siapa_045.mp4,Siapa,1-hand,train
+Siapa__0046,raw_video/Siapa/BISINDO_Siapa_046.mp4,Siapa,1-hand,train
+Siapa__0047,raw_video/Siapa/BISINDO_Siapa_047.mp4,Siapa,1-hand,train
+Siapa__0048,raw_video/Siapa/BISINDO_Siapa_048.mp4,Siapa,1-hand,train
+Siapa__0049,raw_video/Siapa/BISINDO_Siapa_049.mp4,Siapa,1-hand,test
+Siapa__0050,raw_video/Siapa/BISINDO_Siapa_050.mp4,Siapa,1-hand,train
+Terima Kasih__0001,raw_video/Terima Kasih/BISINDO_Terima Kasih_001.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0002,raw_video/Terima Kasih/BISINDO_Terima Kasih_002.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0003,raw_video/Terima Kasih/BISINDO_Terima Kasih_003.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0004,raw_video/Terima Kasih/BISINDO_Terima Kasih_004.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0005,raw_video/Terima Kasih/BISINDO_Terima Kasih_005.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0006,raw_video/Terima Kasih/BISINDO_Terima Kasih_006.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0007,raw_video/Terima Kasih/BISINDO_Terima Kasih_007.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0008,raw_video/Terima Kasih/BISINDO_Terima Kasih_008.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0009,raw_video/Terima Kasih/BISINDO_Terima Kasih_009.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0010,raw_video/Terima Kasih/BISINDO_Terima Kasih_010.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0011,raw_video/Terima Kasih/BISINDO_Terima Kasih_011.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0012,raw_video/Terima Kasih/BISINDO_Terima Kasih_012.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0013,raw_video/Terima Kasih/BISINDO_Terima Kasih_013.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0014,raw_video/Terima Kasih/BISINDO_Terima Kasih_014.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0015,raw_video/Terima Kasih/BISINDO_Terima Kasih_015.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0016,raw_video/Terima Kasih/BISINDO_Terima Kasih_016.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0017,raw_video/Terima Kasih/BISINDO_Terima Kasih_017.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0018,raw_video/Terima Kasih/BISINDO_Terima Kasih_018.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0019,raw_video/Terima Kasih/BISINDO_Terima Kasih_019.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0020,raw_video/Terima Kasih/BISINDO_Terima Kasih_020.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0021,raw_video/Terima Kasih/BISINDO_Terima Kasih_021.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0022,raw_video/Terima Kasih/BISINDO_Terima Kasih_022.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0023,raw_video/Terima Kasih/BISINDO_Terima Kasih_023.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0024,raw_video/Terima Kasih/BISINDO_Terima Kasih_024.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0025,raw_video/Terima Kasih/BISINDO_Terima Kasih_025.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0026,raw_video/Terima Kasih/BISINDO_Terima Kasih_026.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0027,raw_video/Terima Kasih/BISINDO_Terima Kasih_027.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0028,raw_video/Terima Kasih/BISINDO_Terima Kasih_028.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0029,raw_video/Terima Kasih/BISINDO_Terima Kasih_029.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0030,raw_video/Terima Kasih/BISINDO_Terima Kasih_030.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0031,raw_video/Terima Kasih/BISINDO_Terima Kasih_031.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0032,raw_video/Terima Kasih/BISINDO_Terima Kasih_032.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0033,raw_video/Terima Kasih/BISINDO_Terima Kasih_033.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0034,raw_video/Terima Kasih/BISINDO_Terima Kasih_034.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0035,raw_video/Terima Kasih/BISINDO_Terima Kasih_035.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0036,raw_video/Terima Kasih/BISINDO_Terima Kasih_036.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0037,raw_video/Terima Kasih/BISINDO_Terima Kasih_037.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0038,raw_video/Terima Kasih/BISINDO_Terima Kasih_038.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0039,raw_video/Terima Kasih/BISINDO_Terima Kasih_039.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0040,raw_video/Terima Kasih/BISINDO_Terima Kasih_040.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0041,raw_video/Terima Kasih/BISINDO_Terima Kasih_041.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0042,raw_video/Terima Kasih/BISINDO_Terima Kasih_042.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0043,raw_video/Terima Kasih/BISINDO_Terima Kasih_043.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0044,raw_video/Terima Kasih/BISINDO_Terima Kasih_044.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0045,raw_video/Terima Kasih/BISINDO_Terima Kasih_045.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0046,raw_video/Terima Kasih/BISINDO_Terima Kasih_046.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0047,raw_video/Terima Kasih/BISINDO_Terima Kasih_047.mp4,Terima Kasih,2-hand,test
+Terima Kasih__0048,raw_video/Terima Kasih/BISINDO_Terima Kasih_048.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0049,raw_video/Terima Kasih/BISINDO_Terima Kasih_049.mp4,Terima Kasih,2-hand,train
+Terima Kasih__0050,raw_video/Terima Kasih/BISINDO_Terima Kasih_050.mp4,Terima Kasih,2-hand,train
+Tidur__0001,raw_video/Tidur/BISINDO_Tidur_001.mp4,Tidur,1-hand,train
+Tidur__0002,raw_video/Tidur/BISINDO_Tidur_002.mp4,Tidur,1-hand,train
+Tidur__0003,raw_video/Tidur/BISINDO_Tidur_003.mp4,Tidur,1-hand,test
+Tidur__0004,raw_video/Tidur/BISINDO_Tidur_004.mp4,Tidur,1-hand,train
+Tidur__0005,raw_video/Tidur/BISINDO_Tidur_005.mp4,Tidur,1-hand,train
+Tidur__0006,raw_video/Tidur/BISINDO_Tidur_006.mp4,Tidur,1-hand,test
+Tidur__0007,raw_video/Tidur/BISINDO_Tidur_007.mp4,Tidur,1-hand,train
+Tidur__0008,raw_video/Tidur/BISINDO_Tidur_008.mp4,Tidur,1-hand,train
+Tidur__0009,raw_video/Tidur/BISINDO_Tidur_009.mp4,Tidur,1-hand,test
+Tidur__0010,raw_video/Tidur/BISINDO_Tidur_010.mp4,Tidur,1-hand,train
+Tidur__0011,raw_video/Tidur/BISINDO_Tidur_011.mp4,Tidur,1-hand,test
+Tidur__0012,raw_video/Tidur/BISINDO_Tidur_012.mp4,Tidur,1-hand,train
+Tidur__0013,raw_video/Tidur/BISINDO_Tidur_013.mp4,Tidur,1-hand,train
+Tidur__0014,raw_video/Tidur/BISINDO_Tidur_014.mp4,Tidur,1-hand,train
+Tidur__0015,raw_video/Tidur/BISINDO_Tidur_015.mp4,Tidur,1-hand,train
+Tidur__0016,raw_video/Tidur/BISINDO_Tidur_016.mp4,Tidur,1-hand,train
+Tidur__0017,raw_video/Tidur/BISINDO_Tidur_017.mp4,Tidur,1-hand,train
+Tidur__0018,raw_video/Tidur/BISINDO_Tidur_018.mp4,Tidur,1-hand,train
+Tidur__0019,raw_video/Tidur/BISINDO_Tidur_019.mp4,Tidur,1-hand,train
+Tidur__0020,raw_video/Tidur/BISINDO_Tidur_020.mp4,Tidur,1-hand,train
+Tidur__0021,raw_video/Tidur/BISINDO_Tidur_021.mp4,Tidur,1-hand,train
+Tidur__0022,raw_video/Tidur/BISINDO_Tidur_022.mp4,Tidur,1-hand,train
+Tidur__0023,raw_video/Tidur/BISINDO_Tidur_023.mp4,Tidur,1-hand,train
+Tidur__0024,raw_video/Tidur/BISINDO_Tidur_024.mp4,Tidur,1-hand,train
+Tidur__0025,raw_video/Tidur/BISINDO_Tidur_025.mp4,Tidur,1-hand,train
+Tidur__0026,raw_video/Tidur/BISINDO_Tidur_026.mp4,Tidur,1-hand,train
+Tidur__0027,raw_video/Tidur/BISINDO_Tidur_027.mp4,Tidur,1-hand,train
+Tidur__0028,raw_video/Tidur/BISINDO_Tidur_028.mp4,Tidur,1-hand,train
+Tidur__0029,raw_video/Tidur/BISINDO_Tidur_029.mp4,Tidur,1-hand,train
+Tidur__0030,raw_video/Tidur/BISINDO_Tidur_030.mp4,Tidur,1-hand,train
+Tidur__0031,raw_video/Tidur/BISINDO_Tidur_031.mp4,Tidur,1-hand,train
+Tidur__0032,raw_video/Tidur/BISINDO_Tidur_032.mp4,Tidur,1-hand,train
+Tidur__0033,raw_video/Tidur/BISINDO_Tidur_033.mp4,Tidur,1-hand,train
+Tidur__0034,raw_video/Tidur/BISINDO_Tidur_034.mp4,Tidur,1-hand,train
+Tidur__0035,raw_video/Tidur/BISINDO_Tidur_035.mp4,Tidur,1-hand,train
+Tidur__0036,raw_video/Tidur/BISINDO_Tidur_036.mp4,Tidur,1-hand,train
+Tidur__0037,raw_video/Tidur/BISINDO_Tidur_037.mp4,Tidur,1-hand,train
+Tidur__0038,raw_video/Tidur/BISINDO_Tidur_038.mp4,Tidur,1-hand,train
+Tidur__0039,raw_video/Tidur/BISINDO_Tidur_039.mp4,Tidur,1-hand,test
+Tidur__0040,raw_video/Tidur/BISINDO_Tidur_040.mp4,Tidur,1-hand,test
+Tidur__0041,raw_video/Tidur/BISINDO_Tidur_041.mp4,Tidur,1-hand,train
+Tidur__0042,raw_video/Tidur/BISINDO_Tidur_042.mp4,Tidur,1-hand,test
+Tidur__0043,raw_video/Tidur/BISINDO_Tidur_043.mp4,Tidur,1-hand,train
+Tidur__0044,raw_video/Tidur/BISINDO_Tidur_044.mp4,Tidur,1-hand,test
+Tidur__0045,raw_video/Tidur/BISINDO_Tidur_045.mp4,Tidur,1-hand,test
+Tidur__0046,raw_video/Tidur/BISINDO_Tidur_046.mp4,Tidur,1-hand,train
+Tidur__0047,raw_video/Tidur/BISINDO_Tidur_047.mp4,Tidur,1-hand,train
+Tidur__0048,raw_video/Tidur/BISINDO_Tidur_048.mp4,Tidur,1-hand,train
+Tidur__0049,raw_video/Tidur/BISINDO_Tidur_049.mp4,Tidur,1-hand,test
+Tidur__0050,raw_video/Tidur/BISINDO_Tidur_050.mp4,Tidur,1-hand,train
+Tinggi__0001,raw_video/Tinggi/BISINDO_Tinggi_001.mp4,Tinggi,1-hand,train
+Tinggi__0002,raw_video/Tinggi/BISINDO_Tinggi_002.mp4,Tinggi,1-hand,train
+Tinggi__0003,raw_video/Tinggi/BISINDO_Tinggi_003.mp4,Tinggi,1-hand,test
+Tinggi__0004,raw_video/Tinggi/BISINDO_Tinggi_004.mp4,Tinggi,1-hand,train
+Tinggi__0005,raw_video/Tinggi/BISINDO_Tinggi_005.mp4,Tinggi,1-hand,train
+Tinggi__0006,raw_video/Tinggi/BISINDO_Tinggi_006.mp4,Tinggi,1-hand,train
+Tinggi__0007,raw_video/Tinggi/BISINDO_Tinggi_007.mp4,Tinggi,1-hand,train
+Tinggi__0008,raw_video/Tinggi/BISINDO_Tinggi_008.mp4,Tinggi,1-hand,train
+Tinggi__0009,raw_video/Tinggi/BISINDO_Tinggi_009.mp4,Tinggi,1-hand,train
+Tinggi__0010,raw_video/Tinggi/BISINDO_Tinggi_010.mp4,Tinggi,1-hand,test
+Tinggi__0011,raw_video/Tinggi/BISINDO_Tinggi_011.mp4,Tinggi,1-hand,train
+Tinggi__0012,raw_video/Tinggi/BISINDO_Tinggi_012.mp4,Tinggi,1-hand,train
+Tinggi__0013,raw_video/Tinggi/BISINDO_Tinggi_013.mp4,Tinggi,1-hand,train
+Tinggi__0014,raw_video/Tinggi/BISINDO_Tinggi_014.mp4,Tinggi,1-hand,train
+Tinggi__0015,raw_video/Tinggi/BISINDO_Tinggi_015.mp4,Tinggi,1-hand,train
+Tinggi__0016,raw_video/Tinggi/BISINDO_Tinggi_016.mp4,Tinggi,1-hand,train
+Tinggi__0017,raw_video/Tinggi/BISINDO_Tinggi_017.mp4,Tinggi,1-hand,train
+Tinggi__0018,raw_video/Tinggi/BISINDO_Tinggi_018.mp4,Tinggi,1-hand,test
+Tinggi__0019,raw_video/Tinggi/BISINDO_Tinggi_019.mp4,Tinggi,1-hand,test
+Tinggi__0020,raw_video/Tinggi/BISINDO_Tinggi_020.mp4,Tinggi,1-hand,train
+Tinggi__0021,raw_video/Tinggi/BISINDO_Tinggi_021.mp4,Tinggi,1-hand,train
+Tinggi__0022,raw_video/Tinggi/BISINDO_Tinggi_022.mp4,Tinggi,1-hand,test
+Tinggi__0023,raw_video/Tinggi/BISINDO_Tinggi_023.mp4,Tinggi,1-hand,train
+Tinggi__0024,raw_video/Tinggi/BISINDO_Tinggi_024.mp4,Tinggi,1-hand,train
+Tinggi__0025,raw_video/Tinggi/BISINDO_Tinggi_025.mp4,Tinggi,1-hand,train
+Tinggi__0026,raw_video/Tinggi/BISINDO_Tinggi_026.mp4,Tinggi,1-hand,train
+Tinggi__0027,raw_video/Tinggi/BISINDO_Tinggi_027.mp4,Tinggi,1-hand,train
+Tinggi__0028,raw_video/Tinggi/BISINDO_Tinggi_028.mp4,Tinggi,1-hand,test
+Tinggi__0029,raw_video/Tinggi/BISINDO_Tinggi_029.mp4,Tinggi,1-hand,train
+Tinggi__0030,raw_video/Tinggi/BISINDO_Tinggi_030.mp4,Tinggi,1-hand,train
+Tinggi__0031,raw_video/Tinggi/BISINDO_Tinggi_031.mp4,Tinggi,1-hand,train
+Tinggi__0032,raw_video/Tinggi/BISINDO_Tinggi_032.mp4,Tinggi,1-hand,test
+Tinggi__0033,raw_video/Tinggi/BISINDO_Tinggi_033.mp4,Tinggi,1-hand,train
+Tinggi__0034,raw_video/Tinggi/BISINDO_Tinggi_034.mp4,Tinggi,1-hand,train
+Tinggi__0035,raw_video/Tinggi/BISINDO_Tinggi_035.mp4,Tinggi,1-hand,test
+Tinggi__0036,raw_video/Tinggi/BISINDO_Tinggi_036.mp4,Tinggi,1-hand,train
+Tinggi__0037,raw_video/Tinggi/BISINDO_Tinggi_037.mp4,Tinggi,1-hand,test
+Tinggi__0038,raw_video/Tinggi/BISINDO_Tinggi_038.mp4,Tinggi,1-hand,train
+Tinggi__0039,raw_video/Tinggi/BISINDO_Tinggi_039.mp4,Tinggi,1-hand,train
+Tinggi__0040,raw_video/Tinggi/BISINDO_Tinggi_040.mp4,Tinggi,1-hand,train
+Tinggi__0041,raw_video/Tinggi/BISINDO_Tinggi_041.mp4,Tinggi,1-hand,test
+Tinggi__0042,raw_video/Tinggi/BISINDO_Tinggi_042.mp4,Tinggi,1-hand,train
+Tinggi__0043,raw_video/Tinggi/BISINDO_Tinggi_043.mp4,Tinggi,1-hand,train
+Tinggi__0044,raw_video/Tinggi/BISINDO_Tinggi_044.mp4,Tinggi,1-hand,train
+Tinggi__0045,raw_video/Tinggi/BISINDO_Tinggi_045.mp4,Tinggi,1-hand,train
+Tinggi__0046,raw_video/Tinggi/BISINDO_Tinggi_046.mp4,Tinggi,1-hand,train
+Tinggi__0047,raw_video/Tinggi/BISINDO_Tinggi_047.mp4,Tinggi,1-hand,train
+Tinggi__0048,raw_video/Tinggi/BISINDO_Tinggi_048.mp4,Tinggi,1-hand,train
+Tinggi__0049,raw_video/Tinggi/BISINDO_Tinggi_049.mp4,Tinggi,1-hand,train
+Tinggi__0050,raw_video/Tinggi/BISINDO_Tinggi_050.mp4,Tinggi,1-hand,train

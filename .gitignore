@@ -18,15 +18,26 @@ venv/
 Thumbs.db
 desktop.ini
 
-# Large Raw Datasets & Media (excluded to keep repository lightweight)
+# Large Raw Datasets, Caches & Intermediate Artifacts (excluded to keep repo lightweight)
 *.zip
 *.mp4
 *.avi
 *.mov
+*.npz
 *.csv
+!training/manifests/*.csv
 dataset/
 datasets/
 downloads/
+word_cache_seq10/
+paper_outputs_local/
+bisindo_test_raw_landmarks.json
+sibi_landmarks_v2*.csv
+bisindo_seq10_meta_v2.csv
+sibi_model_v2.json
+bisindo_mlp_fp32_v2.json
+bisindo_mlp_int8_v2.json
+bisindo_companion_bundle_v2.json
 
 # Internal Research Notes (reference only, excluded from public repo)
 rekapan_arsitektur_riset_sibi_bisindo.md
